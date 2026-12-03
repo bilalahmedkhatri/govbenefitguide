@@ -1,0 +1,116 @@
+-- Reference data only: countries, regions, and categories.
+-- No benefits are seeded: publishing requires an official source and a
+-- verification date, which must come from editorial research.
+
+insert into public.countries (name, code, slug, flag_code) values
+  ('United States', 'US', 'united-states', 'us'),
+  ('Canada', 'CA', 'canada', 'ca'),
+  ('United Kingdom', 'GB', 'united-kingdom', 'gb'),
+  ('Australia', 'AU', 'australia', 'au')
+on conflict (code) do nothing;
+
+insert into public.regions (country_id, name, region_type, code, slug)
+select c.id, v.name, v.region_type, v.code, v.slug
+from (values
+  ('united-states', 'Alabama', 'state', 'AL', 'alabama'),
+  ('united-states', 'Alaska', 'state', 'AK', 'alaska'),
+  ('united-states', 'Arizona', 'state', 'AZ', 'arizona'),
+  ('united-states', 'Arkansas', 'state', 'AR', 'arkansas'),
+  ('united-states', 'California', 'state', 'CA', 'california'),
+  ('united-states', 'Colorado', 'state', 'CO', 'colorado'),
+  ('united-states', 'Connecticut', 'state', 'CT', 'connecticut'),
+  ('united-states', 'Delaware', 'state', 'DE', 'delaware'),
+  ('united-states', 'District of Columbia', 'state', 'DC', 'district-of-columbia'),
+  ('united-states', 'Florida', 'state', 'FL', 'florida'),
+  ('united-states', 'Georgia', 'state', 'GA', 'georgia'),
+  ('united-states', 'Hawaii', 'state', 'HI', 'hawaii'),
+  ('united-states', 'Idaho', 'state', 'ID', 'idaho'),
+  ('united-states', 'Illinois', 'state', 'IL', 'illinois'),
+  ('united-states', 'Indiana', 'state', 'IN', 'indiana'),
+  ('united-states', 'Iowa', 'state', 'IA', 'iowa'),
+  ('united-states', 'Kansas', 'state', 'KS', 'kansas'),
+  ('united-states', 'Kentucky', 'state', 'KY', 'kentucky'),
+  ('united-states', 'Louisiana', 'state', 'LA', 'louisiana'),
+  ('united-states', 'Maine', 'state', 'ME', 'maine'),
+  ('united-states', 'Maryland', 'state', 'MD', 'maryland'),
+  ('united-states', 'Massachusetts', 'state', 'MA', 'massachusetts'),
+  ('united-states', 'Michigan', 'state', 'MI', 'michigan'),
+  ('united-states', 'Minnesota', 'state', 'MN', 'minnesota'),
+  ('united-states', 'Mississippi', 'state', 'MS', 'mississippi'),
+  ('united-states', 'Missouri', 'state', 'MO', 'missouri'),
+  ('united-states', 'Montana', 'state', 'MT', 'montana'),
+  ('united-states', 'Nebraska', 'state', 'NE', 'nebraska'),
+  ('united-states', 'Nevada', 'state', 'NV', 'nevada'),
+  ('united-states', 'New Hampshire', 'state', 'NH', 'new-hampshire'),
+  ('united-states', 'New Jersey', 'state', 'NJ', 'new-jersey'),
+  ('united-states', 'New Mexico', 'state', 'NM', 'new-mexico'),
+  ('united-states', 'New York', 'state', 'NY', 'new-york'),
+  ('united-states', 'North Carolina', 'state', 'NC', 'north-carolina'),
+  ('united-states', 'North Dakota', 'state', 'ND', 'north-dakota'),
+  ('united-states', 'Ohio', 'state', 'OH', 'ohio'),
+  ('united-states', 'Oklahoma', 'state', 'OK', 'oklahoma'),
+  ('united-states', 'Oregon', 'state', 'OR', 'oregon'),
+  ('united-states', 'Pennsylvania', 'state', 'PA', 'pennsylvania'),
+  ('united-states', 'Puerto Rico', 'territory', 'PR', 'puerto-rico'),
+  ('united-states', 'Rhode Island', 'state', 'RI', 'rhode-island'),
+  ('united-states', 'South Carolina', 'state', 'SC', 'south-carolina'),
+  ('united-states', 'South Dakota', 'state', 'SD', 'south-dakota'),
+  ('united-states', 'Tennessee', 'state', 'TN', 'tennessee'),
+  ('united-states', 'Texas', 'state', 'TX', 'texas'),
+  ('united-states', 'Utah', 'state', 'UT', 'utah'),
+  ('united-states', 'Vermont', 'state', 'VT', 'vermont'),
+  ('united-states', 'Virginia', 'state', 'VA', 'virginia'),
+  ('united-states', 'Washington', 'state', 'WA', 'washington'),
+  ('united-states', 'West Virginia', 'state', 'WV', 'west-virginia'),
+  ('united-states', 'Wisconsin', 'state', 'WI', 'wisconsin'),
+  ('united-states', 'Wyoming', 'state', 'WY', 'wyoming'),
+
+  ('canada', 'Alberta', 'province', 'AB', 'alberta'),
+  ('canada', 'British Columbia', 'province', 'BC', 'british-columbia'),
+  ('canada', 'Manitoba', 'province', 'MB', 'manitoba'),
+  ('canada', 'New Brunswick', 'province', 'NB', 'new-brunswick'),
+  ('canada', 'Newfoundland and Labrador', 'province', 'NL', 'newfoundland-and-labrador'),
+  ('canada', 'Northwest Territories', 'territory', 'NT', 'northwest-territories'),
+  ('canada', 'Nova Scotia', 'province', 'NS', 'nova-scotia'),
+  ('canada', 'Nunavut', 'territory', 'NU', 'nunavut'),
+  ('canada', 'Ontario', 'province', 'ON', 'ontario'),
+  ('canada', 'Prince Edward Island', 'province', 'PE', 'prince-edward-island'),
+  ('canada', 'Quebec', 'province', 'QC', 'quebec'),
+  ('canada', 'Saskatchewan', 'province', 'SK', 'saskatchewan'),
+  ('canada', 'Yukon', 'territory', 'YT', 'yukon'),
+
+  ('united-kingdom', 'England', 'nation', 'ENG', 'england'),
+  ('united-kingdom', 'Northern Ireland', 'nation', 'NIR', 'northern-ireland'),
+  ('united-kingdom', 'Scotland', 'nation', 'SCT', 'scotland'),
+  ('united-kingdom', 'Wales', 'nation', 'WLS', 'wales'),
+
+  ('australia', 'Australian Capital Territory', 'territory', 'ACT', 'australian-capital-territory'),
+  ('australia', 'New South Wales', 'state', 'NSW', 'new-south-wales'),
+  ('australia', 'Northern Territory', 'territory', 'NT', 'northern-territory'),
+  ('australia', 'Queensland', 'state', 'QLD', 'queensland'),
+  ('australia', 'South Australia', 'state', 'SA', 'south-australia'),
+  ('australia', 'Tasmania', 'state', 'TAS', 'tasmania'),
+  ('australia', 'Victoria', 'state', 'VIC', 'victoria'),
+  ('australia', 'Western Australia', 'state', 'WA', 'western-australia')
+) as v(country_slug, name, region_type, code, slug)
+join public.countries c on c.slug = v.country_slug
+on conflict (country_id, slug) do nothing;
+
+insert into public.categories (name, slug, description, sort_order) values
+  ('Financial Assistance & Cash Benefits', 'financial-assistance', 'Direct payments, cash benefits, and income support.', 1),
+  ('Food & Nutrition Assistance', 'food-nutrition', 'Food benefits, nutrition programs, and food assistance.', 2),
+  ('Housing & Rental Assistance', 'housing-rental', 'Housing support, rental help, and homelessness programs.', 3),
+  ('Utility Bills & Energy Support', 'utility-energy', 'Energy rebates and help with utility bills.', 4),
+  ('Healthcare & Medical Assistance', 'healthcare-medical', 'Public health coverage and medical cost support.', 5),
+  ('Education & Student Support', 'education-student', 'Student finance, education grants, and training support.', 6),
+  ('Employment & Unemployment Support', 'employment-unemployment', 'Unemployment benefits and employment services.', 7),
+  ('Disability Support', 'disability-support', 'Disability benefits, allowances, and support services.', 8),
+  ('Senior Citizens & Retirement', 'seniors-retirement', 'Pensions, retirement support, and senior concessions.', 9),
+  ('Family & Childcare Support', 'family-childcare', 'Child benefits, parental support, and childcare help.', 10),
+  ('Internet & Mobile Phone Assistance', 'internet-mobile', 'Broadband, phone, and connectivity assistance.', 11),
+  ('Business Grants & Startup Support', 'business-grants', 'Government grants and support for businesses and startups.', 12),
+  ('Tax Credits & Rebates', 'tax-credits-rebates', 'Tax credits, rebates, and refundable allowances.', 13),
+  ('Transportation & Travel Concessions', 'transport-travel', 'Transit concessions and travel support.', 14),
+  ('Emergency & Disaster Assistance', 'emergency-disaster', 'Emergency payments and disaster recovery support.', 15),
+  ('Community & Local Support Programs', 'community-local', 'Local and community-level assistance programs.', 16)
+on conflict (slug) do nothing;
