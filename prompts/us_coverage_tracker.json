@@ -1,0 +1,534 @@
+{
+  "prepared_on": "2026-12-04",
+  "scope": "US federal individual-facing programs tracked so far (not an official total)",
+  "counts": {
+    "tracked": 74,
+    "researched": 12,
+    "assigned": 11,
+    "not_started": 51
+  },
+  "state_layer": {
+    "jurisdictions": 56,
+    "note": "50 states, DC and 5 territories (Puerto Rico, Guam, U.S. Virgin Islands, American Samoa, Northern Mariana Islands) plus tribes; 0 state records researched so far"
+  },
+  "programs": [
+    {
+      "category": "food-nutrition",
+      "program": "WIC",
+      "agency": "USDA",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "food-nutrition",
+      "program": "SNAP",
+      "agency": "USDA",
+      "status": "assigned",
+      "note": "batch 2"
+    },
+    {
+      "category": "food-nutrition",
+      "program": "National School Lunch Program",
+      "agency": "USDA",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "food-nutrition",
+      "program": "School Breakfast Program",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "food-nutrition",
+      "program": "Summer EBT (SUN Bucks)",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "food-nutrition",
+      "program": "Child and Adult Care Food Program (CACFP)",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "food-nutrition",
+      "program": "The Emergency Food Assistance Program (TEFAP)",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "food-nutrition",
+      "program": "Commodity Supplemental Food Program (CSFP)",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "food-nutrition",
+      "program": "Senior Farmers’ Market Nutrition Program",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "Public Housing",
+      "agency": "HUD",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "housing-rental",
+      "program": "Housing Choice Voucher (Section 8)",
+      "agency": "HUD",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "housing-rental",
+      "program": "Project-Based Rental Assistance (Section 8)",
+      "agency": "HUD",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "Section 202 Supportive Housing for the Elderly",
+      "agency": "HUD",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "Section 811 Supportive Housing for Persons with Disabilities",
+      "agency": "HUD",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "HUD-VASH (veterans housing vouchers)",
+      "agency": "HUD / VA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "USDA Rural Rental Assistance",
+      "agency": "USDA Rural Development",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "USDA Single Family Housing Direct Home Loans (Section 502)",
+      "agency": "USDA Rural Development",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "housing-rental",
+      "program": "FHA-insured home loans",
+      "agency": "HUD",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Medicare",
+      "agency": "CMS",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Medicaid",
+      "agency": "CMS",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "CHIP",
+      "agency": "CMS",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Medicare Savings Programs",
+      "agency": "CMS / states",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Medicare Part D Extra Help (Low-Income Subsidy)",
+      "agency": "SSA / CMS",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "ACA Marketplace premium tax credits",
+      "agency": "CMS / IRS",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Health Center Program (community health centers)",
+      "agency": "HRSA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Ryan White HIV/AIDS Program",
+      "agency": "HRSA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "Indian Health Service",
+      "agency": "HHS (IHS)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "healthcare-medical",
+      "program": "VA health care",
+      "agency": "VA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "financial-assistance",
+      "program": "TANF",
+      "agency": "HHS (ACF)",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "financial-assistance",
+      "program": "Supplemental Security Income (SSI)",
+      "agency": "SSA",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "financial-assistance",
+      "program": "Social Security Survivors Benefits",
+      "agency": "SSA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "financial-assistance",
+      "program": "Child Support Services",
+      "agency": "HHS (ACF)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "employment-unemployment",
+      "program": "Unemployment Insurance",
+      "agency": "DOL",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "employment-unemployment",
+      "program": "Trade Adjustment Assistance",
+      "agency": "DOL",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "employment-unemployment",
+      "program": "WIOA Adult and Dislocated Worker programs",
+      "agency": "DOL",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "employment-unemployment",
+      "program": "Job Corps",
+      "agency": "DOL",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "employment-unemployment",
+      "program": "Senior Community Service Employment Program (SCSEP)",
+      "agency": "DOL",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "employment-unemployment",
+      "program": "Federal Employees’ Compensation Act benefits",
+      "agency": "DOL",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "seniors-retirement",
+      "program": "Social Security Retirement",
+      "agency": "SSA",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "seniors-retirement",
+      "program": "Older Americans Act nutrition and support services",
+      "agency": "HHS (ACL)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "disability-support",
+      "program": "SSDI",
+      "agency": "SSA",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "disability-support",
+      "program": "VA Disability Compensation",
+      "agency": "VA",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "disability-support",
+      "program": "Black Lung Benefits Program",
+      "agency": "DOL",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "disability-support",
+      "program": "State Vocational Rehabilitation",
+      "agency": "ED (RSA)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "family-childcare",
+      "program": "Head Start",
+      "agency": "HHS (ACF)",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "family-childcare",
+      "program": "Child Care and Development Fund (CCDF)",
+      "agency": "HHS (ACF)",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "family-childcare",
+      "program": "Foster Care and Adoption Assistance (Title IV-E)",
+      "agency": "HHS (ACF)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "education-student",
+      "program": "Federal Pell Grant",
+      "agency": "ED (FSA)",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "education-student",
+      "program": "Federal Supplemental Educational Opportunity Grant (FSEOG)",
+      "agency": "ED (FSA)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "education-student",
+      "program": "Federal Work-Study",
+      "agency": "ED (FSA)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "education-student",
+      "program": "Federal Direct Student Loans",
+      "agency": "ED (FSA)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "education-student",
+      "program": "TEACH Grant",
+      "agency": "ED (FSA)",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "education-student",
+      "program": "Federal TRIO Programs",
+      "agency": "ED",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "education-student",
+      "program": "Post-9/11 GI Bill",
+      "agency": "VA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "internet-mobile",
+      "program": "Lifeline",
+      "agency": "FCC",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "business-grants",
+      "program": "SBIR / STTR",
+      "agency": "SBA + agencies",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "business-grants",
+      "program": "SBA 7(a) loans",
+      "agency": "SBA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "business-grants",
+      "program": "SBA 504 loans",
+      "agency": "SBA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "business-grants",
+      "program": "SBA Microloan Program",
+      "agency": "SBA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "business-grants",
+      "program": "USDA Rural Business Development grants",
+      "agency": "USDA Rural Development",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "tax-credits-rebates",
+      "program": "EITC",
+      "agency": "IRS",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "tax-credits-rebates",
+      "program": "Child Tax Credit",
+      "agency": "IRS",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "tax-credits-rebates",
+      "program": "Child and Dependent Care Credit",
+      "agency": "IRS",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "tax-credits-rebates",
+      "program": "Saver’s Credit",
+      "agency": "IRS",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "tax-credits-rebates",
+      "program": "American Opportunity Tax Credit",
+      "agency": "IRS",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "tax-credits-rebates",
+      "program": "Lifetime Learning Credit",
+      "agency": "IRS",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "utility-energy",
+      "program": "LIHEAP",
+      "agency": "HHS (ACF)",
+      "status": "assigned",
+      "note": "batch 3"
+    },
+    {
+      "category": "utility-energy",
+      "program": "Weatherization Assistance Program",
+      "agency": "DOE",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "emergency-disaster",
+      "program": "FEMA Individual Assistance",
+      "agency": "FEMA",
+      "status": "researched",
+      "note": "batch 1"
+    },
+    {
+      "category": "emergency-disaster",
+      "program": "SBA Disaster Loans",
+      "agency": "SBA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "emergency-disaster",
+      "program": "Disaster SNAP (D-SNAP)",
+      "agency": "USDA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "emergency-disaster",
+      "program": "Crisis Counseling Assistance and Training Program",
+      "agency": "FEMA / SAMHSA",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "community-local",
+      "program": "AmeriCorps",
+      "agency": "AmeriCorps",
+      "status": "not_started",
+      "note": ""
+    },
+    {
+      "category": "community-local",
+      "program": "Community Services Block Grant",
+      "agency": "HHS (ACF)",
+      "status": "not_started",
+      "note": ""
+    }
+  ]
+}

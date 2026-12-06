@@ -1,0 +1,3273 @@
+[
+  {
+    "benefit": {
+      "title": "Temporary Assistance for Needy Families (TANF)",
+      "slug": "temporary-assistance-needy-families-tanf",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "financial-assistance"
+      ],
+      "program_type": "benefit",
+      "summary": "TANF helps families with children that have a low income reach economic security and stability. Federal block grants fund state-run programs.",
+      "audience": "Families with children who have a low income; each state decides the detailed rules.",
+      "administering_agency": "US Department of Health and Human Services (Administration for Children and Families)",
+      "amount_description": "Varies by state; each state decides the type and amount of assistance payments.",
+      "payment_frequency": null,
+      "eligibility_summary": "The federal pages describe TANF as help for families with children and low income. States, territories and tribes set the detailed rules, including income and resource limits, and a federal lifetime limit of 60 months applies to federally funded assistance for a family with an adult.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through your state or territory TANF office; ACF publishes a directory of state TANF contacts.",
+      "official_url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf",
+      "application_url": "https://www.acf.hhs.gov/ofa/map/about/help-families",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "A block grant with local rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Temporary Assistance for Needy Families, or TANF, is built to help families with children who are living on a low income move toward economic security and stability. It is not a single national benefit with one payment schedule. Instead, the federal government gives each state, territory and tribe a block grant, and those governments design and run the programs themselves. HHS sums the result up as time-limited help for families whose parents or other relatives cannot cover the household’s basic needs."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The arrangement goes back to the Personal Responsibility and Work Opportunity Reconciliation Act of 1996. That law ended Aid to Families with Dependent Children, along with the JOBS and Emergency Assistance programs, and replaced them with one cash welfare block grant. The shift changed the deal for states. Under the old system they drew open-ended federal matching funds and had to aid every person in the eligible classes; under TANF the money is capped at $16.5 billion a year and states have broad freedom over how it is spent."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What every state has to honor"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Within that freedom, a handful of federal conditions follow the money everywhere. A family with an adult can receive assistance paid for with federal TANF funds for a lifetime total of five years, or 60 months. States must meet work participation rates that rise over time, and they must keep putting in their own money: at least 75 percent of what they spent in fiscal year 1994 on the programs TANF replaced, or 80 percent if they fall short of the work participation targets. ACF’s own summary is that jurisdictions must satisfy certain work participation and cost-sharing requirements while keeping considerable flexibility over how they use their funds."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The spending has to serve one of four statutory purposes: helping needy families so children can be cared for at home; ending parents’ dependence on government benefits by promoting job preparation, work and marriage; preventing and reducing out-of-wedlock pregnancies; and encouraging two-parent families to form and stay together. Because those purposes are so broad, state programs can reach beyond cash payments into work services and other family supports, although what any one state offers differs."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What that means for a family"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you are wondering what you might receive, the honest federal answer is that it depends on where you live. HHS lists the things each state decides for itself: the design of the program, the type and amount of assistance payments, the range of services, and the rules for determining who qualifies. Income and resource limits, benefit levels and work requirements therefore come from your state or territory, or from a tribe that runs its own program, and not from a federal table."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Starting your application"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The practical first move is to find your state or territory’s TANF office. ACF keeps a directory of state TANF contacts, listed on its TANF page under “TANF Programs by State”, and you can reach it through the "
+              },
+              {
+                "type": "text",
+                "text": "ACF contact directory",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.acf.hhs.gov/ofa/map/about/help-families"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". Once you have the right office, ask what rules apply to your situation, which documents it needs and how it accepts applications, since methods differ and may include online, in-person or mailed forms. Then submit your application as directed and answer any follow-up requests promptly."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "People who want to read the rules behind the program can do so through the Office of Family Assistance, which publishes TANF data and reports (caseloads, expenditures, work participation rates and the reports to Congress), the governing laws and regulations, policy guidance such as program instructions and questions and answers, and reporting instructions for state grantees. It also offers training and technical assistance to state, tribal and local programs."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "One last practical point: TANF participation can help you show income eligibility for other programs. WIC, for example, treats enrollment in TANF as one way to meet its income test."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "family_status",
+        "condition_description": "The program is aimed at families with children who are experiencing low income.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Income and resource limits are set by each state or territory; no single national limit is published on the federal pages.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "Rules for who qualifies are set by the state, territory or tribe that runs the program, so you apply where the program operates.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Federal TANF-funded assistance for a family with an adult is limited to a lifetime total of five years (60 months); states set their own time-limit policies within the framework.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "States must meet work participation rate requirements, so work or work-related activity rules may apply to recipients under state policy.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Find your state TANF office",
+        "description": "Use the ACF directory to find contact details for your state or territory TANF program.",
+        "external_url": "https://www.acf.hhs.gov/ofa/map/about/help-families"
+      },
+      {
+        "step_number": 2,
+        "title": "Check your state’s rules",
+        "description": "Ask the state office for its eligibility rules, payment levels and required documents.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Submit your application",
+        "description": "Apply to the state or territory TANF agency using the method it offers (online, in person or by mail, depending on the state).",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Administration for Children and Families – TANF",
+        "source_url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "HHS – What is TANF?",
+        "source_url": "https://www.hhs.gov/answers/programs-for-families-and-children/what-is-tanf/index.html",
+        "source_type": "government",
+        "published_date": "2023-05-09",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "ASPE (HHS) – AFDC and TANF overview",
+        "source_url": "https://aspe.hhs.gov/aid-families-dependent-children-afdc-and-temporary-assistance-needy-families-tanf-overview-0",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: opened in full – acf.gov TANF page, HHS “What is TANF?”, ASPE AFDC/TANF overview (stored copy 2026-12-04). Table URL acf.hhs.gov/ofa/programs/tanf is bot-blocked; acf.gov is the current host. The 60-month limit, $16.5B cap and 75%/80% maintenance-of-effort figures come from the ASPE overview, which is a general description of the 1996 law; confirm against current ACF/statute text before publishing. application_url is a link on the HHS page that I did not open. ACF-OFA-IM-25-01 (federal public benefit restrictions for non-qualified aliens) appeared in search results and was NOT opened, so no immigration condition is included – review. No legislation page opened (PRWORA 1996). Word count of content is below 1,000 because federal pages do not publish state-level details; state records are needed for amounts and application steps."
+  },
+  {
+    "benefit": {
+      "title": "Unemployment Insurance",
+      "slug": "unemployment-insurance-benefits",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "employment-unemployment"
+      ],
+      "program_type": "benefit",
+      "summary": "Unemployment insurance is a joint state-federal program that pays cash benefits to eligible workers who become unemployed through no fault of their own.",
+      "audience": "Workers who lost their job through no fault of their own and meet their state’s work and wage requirements.",
+      "administering_agency": "US Department of Labor (programs run by each state)",
+      "amount_description": "Varies by state; each state runs its own program under federal guidelines.",
+      "payment_frequency": null,
+      "eligibility_summary": "Each state sets its own rules. In general you must be unemployed through no fault of your own and meet your state’s wage or work-time requirements over a base period.",
+      "required_documents": [],
+      "processing_time": "Generally two to three weeks after filing to receive the first benefit check (per DOL).",
+      "application_deadline": null,
+      "application_method": "File a claim with the unemployment insurance program of the state where you worked; depending on the state, in person, by phone or online.",
+      "official_url": "https://www.dol.gov/general/topic/unemployment-insurance",
+      "application_url": null,
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 60,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who the program is meant to help"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Unemployment insurance is a partnership between the states and the federal government. Each state runs its own program under guidelines set in federal law, and the payments are meant as temporary financial help for workers who lose a job through no fault of their own. Because state law decides who is eligible, how much is paid and for how long, everything below is a general picture. The agency in the state where you worked has the final word."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Do you qualify?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Two tests matter in almost every state. The first is about your recent work history: you must have earned enough wages, or worked enough time, during a “base period”, which in most states means the first four of the last five completed calendar quarters before you file. The second is the reason you are out of work. You need to be unemployed through no fault of your own, which in most states means you separated from your last job because of a lack of available work. If you left for some other reason, the state makes a determination about whether you can be paid. States may add requirements of their own, and some direct claimants to register with the State Employment Service."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What the payments look like"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Benefits are generally calculated as a percentage of what you earned over a recent 52-week period, up to a maximum the state sets. In most states they can be paid for up to 26 weeks, and extra weeks may become available in periods of high unemployment through Extended Benefits. Some states offer additional benefits for particular purposes. The money counts as taxable income at the federal level, so you will report it on your tax return, though you can ask the state to withhold tax for you. In most states the program is funded by a tax on employers; three states require minimal contributions from employees."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Filing a claim"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Speed helps. The Department of Labor advises contacting your state’s program as soon as possible after you become unemployed, and filing in the state where you worked. If you worked in another state or in several, the agency in the state where you now live can explain how to file with the others. Depending on the state you may file in person, by phone or online."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Expect to be asked for details such as the addresses and dates of your former employment, and give them completely and correctly so the claim is not delayed. DOL says it generally takes two to three weeks after filing to receive a first benefit check. Some states add a one-week waiting period, in which case the second week you claim becomes the first week of payment, provided you are otherwise eligible."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Keeping payments going"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Approval is not the end of the paperwork. You will need to file weekly or biweekly claims after each week ends, answer questions about whether you still qualify, and report any earnings and any job offers or refusals of work from that week. If the state schedules an interview or asks you to visit a claims or employment office, attend at the stated time, because missing one can lead to denial of benefits. Even if you are not required to register with the State Employment Service, you can use its free services, which include job referrals, training referrals, and testing and counseling when openings in your field are limited."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "If your claim is denied"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "A denial can be appealed. The state’s determination will explain your appeal rights, and you must file within the time frame it sets. Employers have the same right to appeal if they disagree with a decision in your favor."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Related programs"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "DOL points to several neighboring programs for specific situations: Disaster Unemployment Assistance for people who lose work as a direct result of a presidentially declared major disaster; benefits for former civilian federal employees and for ex-service members; Trade Readjustment Allowances for people whose jobs were affected by foreign imports and who have exhausted unemployment compensation; and Self-Employment Assistance for dislocated workers seeking early re-employment. For general questions about job loss, layoffs or benefits, DOL’s call center is 1-877-US-2JOBS (TTY 1-877-889-5627)."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "Varies by state. In general benefits are a percentage of your earnings over a recent 52-week period, up to a state maximum, and can be paid for a maximum of 26 weeks in most states."
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "employment",
+        "condition_description": "Must be unemployed through no fault of your own; in most states this means you separated from your last job due to a lack of available work.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "Must meet the state’s wage or time-worked requirements for a base period (usually the first four of the last five completed calendar quarters before filing).",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "The claim is generally filed with the state where you worked; the state where you live can explain how to file with other states.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "To keep receiving payments you must file weekly or biweekly claims, report earnings and job offers, and report to the claims or employment office when scheduled.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Each state may set additional eligibility requirements, and some require registration with the State Employment Service.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Find your state’s program",
+        "description": "Identify the unemployment insurance program in the state where you worked and check whether it takes claims online, by phone or in person.",
+        "external_url": null
+      },
+      {
+        "step_number": 2,
+        "title": "Gather employment details",
+        "description": "Collect the addresses and dates of your former employment so you can give complete and correct information.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "File your claim as soon as possible",
+        "description": "File with the state program right after you become unemployed. If you worked in several states, ask the agency in your home state how to file.",
+        "external_url": null
+      },
+      {
+        "step_number": 4,
+        "title": "Keep claiming each week",
+        "description": "File weekly or biweekly claims, report earnings and job offers, and attend any scheduled interviews so payments are not interrupted.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "US Department of Labor – How Do I File for Unemployment Insurance?",
+        "source_url": "https://www.dol.gov/general/topic/unemployment-insurance",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "DOL Employment & Training Administration – State Unemployment Insurance Benefits",
+        "source_url": "https://oui.doleta.gov/unemploy/uifactsheet.asp",
+        "source_type": "government",
+        "published_date": "2026-09-11",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: opened in full – dol.gov topic page and the ETA fact sheet (oui.doleta.gov, “Updated September 11, 2026”). Amounts, durations and waiting periods are state-level; create state-specific records for exact numbers. The 26-week maximum is “in most States” per DOL. Pages link to careeronestop.org and servicelocator.org (not allowed domains), so no application_url or step external_url. The DOL topic page still has a COVID-19 flexibilities section, which was ignored as outdated."
+  },
+  {
+    "benefit": {
+      "title": "Retirement benefits",
+      "slug": "social-security-retirement-benefits",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "seniors-retirement"
+      ],
+      "program_type": "benefit",
+      "summary": "Social Security Retirement pays monthly benefits, typically starting at age 62, to people who worked and paid Social Security taxes for 10 years or more.",
+      "audience": "People who have worked and paid Social Security taxes, typically from age 62.",
+      "administering_agency": "Social Security Administration",
+      "amount_description": "Monthly payment; the amount varies by person. SSA provides tools to estimate your benefit.",
+      "payment_frequency": "monthly",
+      "eligibility_summary": "You can typically get monthly Retirement benefits from age 62 if you have worked and paid Social Security taxes for 10 years or more (40 credits). In most cases you can apply while still working.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through SSA; SSA’s apply page covers the options for retirement benefits.",
+      "official_url": "https://www.ssa.gov/retirement",
+      "application_url": "https://www.ssa.gov/apply?benefits=retirement&age=adult",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 180,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The timing question"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Few financial decisions are as consequential as the age at which you start Social Security retirement benefits, and the Social Security Administration (SSA) is direct about the trade-off. You can claim as early as 62, but the monthly payment will be lower than your full retirement benefit. Wait until your full retirement age and you receive the full amount. Wait longer, up to age 70, and you earn delayed retirement credits that raise the monthly check further. SSA’s own framing is that early claiming gives you more months of payments at a smaller size, while waiting gives you fewer months at a larger size, and each person’s circumstances are different."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The size of the adjustment is spelled out in SSA’s examples. Take someone whose full retirement age is 66 and whose benefit at that age would be $1,000. Starting at 62 cuts it by 25 percent, to $750; the reduction is 20 percent at 63, 13⅓ percent at 64 and 6⅔ percent at 65. For people turning 62 in 2025 whose full retirement age is 67, SSA says the benefit would be about 30 percent lower than at full retirement age. In the other direction, SSA’s example shows a benefit at 70 that is 32 percent higher than at a full retirement age of 66. No credits accrue after 70. Full retirement age falls between 66 and 67 depending on the year you were born."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who qualifies"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eligibility rests on your work record. You typically qualify from age 62 if you have worked and paid Social Security taxes for 10 years or more, which SSA counts as 40 credits, earned at a maximum of four a year. Until you have the required credits, SSA cannot pay retirement benefits. The amount itself is based on how much you earned over your career, and if you kept working, higher-earning years can replace lower ones in the calculation. SSA says Social Security covers about 96 percent of American workers."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Sometimes another person’s record works in your favor. Family and survivor benefits based on a relative’s work may be available, and some can begin before 62. When you are entitled to more than one benefit, you receive whichever pays the most."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Working while you collect"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You can usually apply while still employed. If you work before reaching full retirement age, you are required to report changes in your earnings and other changes in your situation to SSA. After you reach full retirement age, SSA says you can work and receive full retirement benefits no matter how much you earn. At the other end of the spectrum, stopping work between 62 and full retirement age is allowed, but years without earnings can leave a lower benefit because the formula draws on your earnings history."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying, and a few related points"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Start by "
+              },
+              {
+                "type": "text",
+                "text": "planning for retirement",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/retirement/plan-for-retirement"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " with SSA’s estimator, which can show projected amounts under different starting ages, and look at "
+              },
+              {
+                "type": "text",
+                "text": "how timing affects your first payment",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/retirement/timing-first-payment"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". When you are ready, "
+              },
+              {
+                "type": "text",
+                "text": "apply through SSA",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/apply?benefits=retirement&age=adult"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Two other details are worth knowing. Benefits are adjusted for inflation through cost-of-living increases and last for as long as you live. And if you delay retirement benefits because you are still working, SSA advises signing up for Medicare three months before you turn 65 regardless. Finally, anyone receiving Social Security disability benefits at full retirement age is moved automatically onto retirement benefits at the same amount."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "Monthly payment; the amount varies by person and by the age you start. Starting before full retirement age reduces the benefit; delaying past it (up to age 70) increases it."
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "age",
+        "condition_description": "Typically must be age 62 or older to receive monthly Retirement benefits.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "Must have worked and paid Social Security taxes for 10 years or more (about 40 credits); SSA cannot pay retirement benefits until the required credits are earned.",
+        "is_required": true
+      },
+      {
+        "condition_type": "age",
+        "condition_description": "Starting before full retirement age (66 to 67, depending on birth year) reduces the monthly amount; delaying up to age 70 increases it.",
+        "is_required": false
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "If you work before full retirement age you must report changes in your earnings and situation to SSA.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Estimate your benefit",
+        "description": "Use SSA’s retirement planning information to estimate your benefit and decide when to apply.",
+        "external_url": "https://www.ssa.gov/retirement/plan-for-retirement"
+      },
+      {
+        "step_number": 2,
+        "title": "Time your first payment",
+        "description": "Check how application timing affects when your first payment arrives.",
+        "external_url": "https://www.ssa.gov/retirement/timing-first-payment"
+      },
+      {
+        "step_number": 3,
+        "title": "Apply with SSA",
+        "description": "Start your Retirement application on SSA’s apply page.",
+        "external_url": "https://www.ssa.gov/apply?benefits=retirement&age=adult"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Social Security Administration – Retirement benefits",
+        "source_url": "https://www.ssa.gov/retirement",
+        "source_type": "government",
+        "published_date": "2025-05-27",
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SSA – Retirement Benefits publication (05-10035)",
+        "source_url": "https://www.ssa.gov/pubs/EN-05-10035.pdf",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SSA – When To Start Receiving Retirement Benefits (05-10147)",
+        "source_url": "https://www.ssa.gov/pubs/EN-05-10147.pdf",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: ssa.gov/retirement opened in full. The publications and planner pages (age reduction, delayed credits, 40 credits, Medicare timing) were read as search excerpts, not full opens; the reduction percentages are SSA’s examples for a full retirement age of 66. An unsourced fraud sentence was removed from the content. Sub-pages plan-for-retirement and timing-first-payment are linked but unopened. “Born later = 67” is from the publication; check the exact birth-year chart before publishing. Dollar benefit amounts are personal, so none are stated."
+  },
+  {
+    "benefit": {
+      "title": "Head Start",
+      "slug": "head-start",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "family-childcare"
+      ],
+      "program_type": "service",
+      "summary": "Head Start and Early Head Start support early learning, health and family well-being for children from birth to age 5 and for expectant families.",
+      "audience": "Families with low income who have children from birth to age 5, and pregnant women (through Early Head Start).",
+      "administering_agency": "US Department of Health and Human Services (Administration for Children and Families, Office of Head Start)",
+      "amount_description": "Services delivered by local Head Start programs; varies by program.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Income at or below the federal poverty guidelines, or participation in certain public assistance programs, or homelessness. Local programs confirm eligibility.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Contact the Head Start or Early Head Start program serving your community; there is no single national application.",
+      "official_url": "https://www.acf.hhs.gov/ohs",
+      "application_url": null,
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 180,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "A two-generation program"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Head Start is easiest to understand as a program for the whole family and not only for the child enrolled. It supports children from birth to age 5 in three connected areas, early learning and development, health, and family well-being, and it expects parents to be involved at every stage, because the Office of Head Start treats family participation as central to good outcomes. For eligible families the services are free."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The program has two main branches. Head Start Preschool works with children ages 3 to 5. Early Head Start serves children from birth to 3 and many programs also work with expectant families, and plenty of local programs run both. Since 1965 the program has reached about 40 million children and their families, according to the Office of Head Start."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What children and families actually get"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "On the learning side, staff focus on building strong relationships and use play, creative expression and guided activities to support growth in five areas: approaches to learning, social and emotional development, language and literacy, cognition, and physical development. Children are screened and assessed on an ongoing basis so staff can tell whether each child is making progress, and programs support children with disabilities by building on their strengths."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Health is treated as part of the job. Programs serve breakfast, lunch and snacks, encourage physical activity indoors and out, and make sure children receive medical, dental, hearing, vision and behavioral screening. They help families understand their child’s health needs, assist with mental health services when needed, and work to build resilience for children and families recovering from trauma. For parents, the program offers parenting support, links to community services during pregnancy, connections to community and federal assistance, and help setting goals around money, housing, work and education. The Office of Head Start notes that roughly a quarter of program staff are former Head Start parents, and parents can serve in leadership roles on the program’s Policy Council."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who is eligible"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Services are open to children from birth to compulsory school age, to pregnant women and to expectant families. A child generally qualifies when the family’s income is at or below the federal poverty guidelines, or when the family takes part in TANF, SSI or SNAP. Children in foster care and children experiencing homelessness also qualify. Programs have some room for families outside those categories: the Office of Head Start’s FAQ says up to 10 percent of enrolled children may come from families above the poverty guidelines, and a program may serve up to another 35 percent whose incomes are above the guidelines but below 130 percent of the poverty line, if certain conditions are met. The detailed rules are in federal regulation 45 CFR 1302.12."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Two specialized branches have their own rules. Migrant and Seasonal Head Start serves children from birth to 5 in families doing agricultural work, seasonally or across regions. American Indian and Alaska Native programs enroll children from federally recognized tribes and others in their communities. Every program enrolls children with disabilities and welcomes children who speak another language at home."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Where services are delivered"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Each program picks its settings based on a community needs assessment. Center-based care is the most common: more than half of Head Start children attend a center five days a week for at least six hours a day. Home-based services, delivered mostly in the family’s own home with planned group activities, reach more than a third of Early Head Start children. Some programs use family child care homes, and others mix the options. Programs either provide transportation or help families arrange it."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Enrolling"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Because funding flows to local organizations such as school districts, nonprofits, tribal councils and faith-based groups, there is no single national application. You contact the program serving your community, and the Office of Head Start can point you in the right direction at 1-866-763-6481 or HeadStart@eclkc.info. Expect a waiting list: there are generally more eligible children than funded places, so each program keeps a list ordered by its own selection criteria and offers a spot as one opens."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "age",
+        "condition_description": "Children from birth to compulsory school age; Head Start Preschool serves ages 3 to 5 and Early Head Start serves birth to 3. Pregnant women and expectant families may be served by Early Head Start.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Family income at or below the federal poverty guidelines, with limited enrollment of over-income families (up to 10%, and up to an additional 35% below 130% of the poverty line, if conditions are met).",
+        "is_required": true
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Children whose families participate in TANF, SSI or SNAP, children in foster care, and children experiencing homelessness are also eligible.",
+        "is_required": false
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "You apply to the local program serving your community; Migrant and Seasonal and AIAN programs have their own eligibility rules.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check the poverty guidelines",
+        "description": "Compare your household size and income with the current HHS poverty guidelines.",
+        "external_url": null
+      },
+      {
+        "step_number": 2,
+        "title": "Find your local program",
+        "description": "Contact the Head Start or Early Head Start program serving your community.",
+        "external_url": "https://www.acf.hhs.gov/ohs"
+      },
+      {
+        "step_number": 3,
+        "title": "Apply with the local program",
+        "description": "Ask the program for its enrollment steps and apply with it directly.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Head Start – The Head Start Approach",
+        "source_url": "https://headstart.gov/programs/article/head-start-approach",
+        "source_type": "government",
+        "published_date": "2025-06-10",
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "Office of Head Start (ACF)",
+        "source_url": "https://www.acf.hhs.gov/ohs",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "Head Start – FAQs about Head Start",
+        "source_url": "https://eclkc.ohs.acf.hhs.gov/about-us/article/faqs-about-head-start",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "45 CFR 1302.12 – Determining, verifying and documenting eligibility",
+        "source_url": "https://headstart.gov/policy/45-cfr-chap-xiii/1302-12-determining-verifying-documenting-eligibility",
+        "source_type": "legislation",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: headstart.gov “Head Start Approach” opened in full (modified 2025-06-10). The 10%/35% over-income rule is from an OHS FAQ excerpt and the CFR page excerpt; re-open before publishing. The table URL acf.hhs.gov/ohs returned only a partial stored copy; search results show ACF moved to acf.gov/ohs. SNAP appears as a qualifying program on the official page. Dollar amounts: none published (service is free for eligible families per the page). Check ACF notices on federal public benefit restrictions that may affect Head Start; not verified here. application_url left null (no single national application; headstart.gov/how-apply was seen only as a link/excerpt)."
+  },
+  {
+    "benefit": {
+      "title": "Lifeline",
+      "slug": "lifeline-program",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "internet-mobile"
+      ],
+      "program_type": "discount",
+      "summary": "Lifeline is an FCC program that makes phone and internet service more affordable for eligible low-income consumers through a monthly discount.",
+      "audience": "Low-income consumers, including people who participate in certain federal assistance programs.",
+      "administering_agency": "Federal Communications Commission (administered by USAC)",
+      "amount_description": "Up to $9.25 per month off phone, internet or bundled service; up to $34.25 per month for eligible residents of Tribal lands (figures from the FCC page copy I could read; re-verify).",
+      "payment_frequency": "monthly",
+      "eligibility_summary": "Income at or below 135% of the Federal Poverty Guidelines, or participation in certain federal programs. One Lifeline benefit per household.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through the National Verifier or through a participating Lifeline service provider; California, Oregon and Texas have state-specific processes.",
+      "official_url": "https://www.fcc.gov/lifeline-consumers",
+      "application_url": null,
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What Lifeline is"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Lifeline is the Federal Communications Commission’s program for making phone and internet service more affordable for people with low incomes. Rather than sending money to the household, it reduces the monthly bill from a participating provider, whether the service is telephone, broadband internet or a voice-and-data bundle, wireline or wireless. The Universal Service Administrative Company (USAC) runs the day-to-day work of enrollment help, data and payments. The program is available in every state, commonwealth and territory, and on Tribal lands."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The standard discount is up to $9.25 a month. Eligible residents of Tribal lands can receive up to $34.25, which combines the standard amount with up to $25 in enhanced support. Some states add their own discounts on top."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Qualifying by income or by program"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "There are two ways in. You can qualify on income if your household earns at or below 135 percent of the Federal Poverty Guidelines. Or you can qualify through participation in certain federal assistance programs, including SNAP, Medicaid, Federal Public Housing Assistance, Supplemental Security Income, the Veterans and Survivors Pension Benefit and certain Tribal programs. Either way, your eligibility has to be verifiable, whether through a database check against a program or through documents you submit."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The limits you should know about"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Lifeline is deliberately narrow. A household gets one Lifeline benefit, and the FCC defines a household as people who live at the same address and function as one economic unit, meaning the adults who share income and expenses. People in group living facilities can qualify, and may show at enrollment that other Lifeline recipients at their address are a separate household. Within that one benefit, you may put the discount on either a wireline or a wireless service, never both. A household found to have more than one Lifeline-discounted service must drop the extras right away or face penalties."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying and staying enrolled"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Applications go through the National Verifier, a centralized system the FCC created and USAC operates. You can reach it through USAC or through a phone or internet company that participates in Lifeline, and the FCC offers a tool for finding providers if you would rather have one guide you through. The system tries to confirm your eligibility automatically; if it cannot, you may be asked to upload documents. California, Oregon and Texas work differently, since most consumers there follow state-specific processes, and the FCC notes that broadband-only applicants in California apply through the National Verifier."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Enrollment is not permanent. Every year you must recertify your eligibility and respond to requests from the National Verifier or your state administrator, and subscribers who fail to do so are removed. The FCC has also issued temporary waivers at various times, for example during the pandemic and for people receiving federal disaster assistance after hurricanes, so it is worth checking the current page for anything in force."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Help, and reporting problems"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "People with disabilities who need help applying can contact the Lifeline Support Center, and the FCC’s Disability Rights Office handles questions about whether service and equipment are accessible. To report suspected fraud, the FCC Enforcement Bureau runs a tip line at 1-855-4LL-TIPS (1-855-455-8477). Each year, in the first full week after Labor Day, the FCC joins state regulators and consumer advocates in National Lifeline Awareness Week to promote the program."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Household income at or below 135% of the Federal Poverty Guidelines.",
+        "is_required": false
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Alternatively, participation in a qualifying program such as SNAP, Medicaid, Federal Public Housing Assistance, SSI or the Veterans and Survivors Pension Benefit, or certain Tribal programs.",
+        "is_required": false
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Only one Lifeline benefit is allowed per household, and only one service (wireline or wireless) at a time.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Subscribers must recertify eligibility every year.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Review the eligibility rules",
+        "description": "Check the income or program-participation routes on the FCC Lifeline page.",
+        "external_url": "https://www.fcc.gov/lifeline-consumers"
+      },
+      {
+        "step_number": 2,
+        "title": "Choose where to apply",
+        "description": "Apply through the National Verifier or a participating Lifeline provider; check your state’s process (California, Oregon and Texas differ).",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Submit your application",
+        "description": "Complete the application and upload documents if the system cannot verify you automatically.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "FCC – Lifeline consumer information",
+        "source_url": "https://www.fcc.gov/lifeline-consumers",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "FCC – Lifeline public service announcements",
+        "source_url": "https://www.fcc.gov/general/lifeline-public-service-announcements-psas",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION WARNING: the stored copy of fcc.gov/lifeline-consumers that opened is dated 2020; the figures ($9.25, $34.25, 135%, qualifying programs) come from it. Newer FCC excerpts (search) confirm the National Verifier, USAC, annual recertification, the California/Oregon/Texas note and a disaster-related waiver, but not the dollar figures; the live FCC page and a second page (fcc.gov/general/lifeline-public-service-announcements-psas, bot-blocked) must be re-opened before publishing. USAC (usac.org), lifelinesupport.org and the Tribal Link Up details were not used (non-.gov or unverified). required_documents is [] because the document FAQ is collapsed on the page. Content is under 1,000 words because the readable official pages are short; padding would require unverified facts."
+  },
+  {
+    "benefit": {
+      "title": "SBIR/STTR – America’s Seed Fund",
+      "slug": "small-business-innovation-research-sbir",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "business-grants"
+      ],
+      "program_type": "grant",
+      "summary": "SBIR and STTR provide non-dilutive funding to small businesses to develop technology and move it toward commercialization.",
+      "audience": "Technology-focused small businesses and startups; the SBIR page’s self-check lists businesses with fewer than 500 employees.",
+      "administering_agency": "US Small Business Administration (awards are made by participating federal agencies)",
+      "amount_description": "Phase I (proof of concept, 6–12 months): $50,000–$275,000. Phase II (technology development, 24 months): $750,000–$1.8 million. Phase III is commercialization.",
+      "payment_frequency": "one_time",
+      "eligibility_summary": "Small businesses (the program’s self-check says fewer than 500 employees) with technology that could support government missions.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Identify an opportunity from a participating agency, register your company and apply under that agency’s solicitation.",
+      "official_url": "https://www.sbir.gov",
+      "application_url": "https://www.sbir.gov/apply",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Funding without giving up ownership"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Small Business Innovation Research program, together with its sibling the Small Business Technology Transfer program, is branded “America’s Seed Fund” and is powered by the Small Business Administration. Its pitch to technology-focused founders is simple: federal money to develop an idea, with the government taking no equity and no ownership of your intellectual property. The SBA coordinates the effort, but the awards themselves come from participating federal agencies, each of which writes its own topics and solicitations."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Three phases"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Funding moves in stages. Phase I is a proof-of-concept stage lasting roughly six to twelve months, with awards of $50,000 to $275,000. Phase II continues the work over 24 months and typically goes to Phase I awardees. Phase III is where the business takes its product to the commercial market or into the federal contracting marketplace, and no SBIR or STTR money is awarded at that point."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "One discrepancy deserves a flag. SBIR.gov’s home page gives the Phase II range as $750,000 to $1.8 million, while its apply page lists $400,000 to $1.8 million. Both are official, so treat the specific agency solicitation as the authority for the range that applies to you."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "SBIR or STTR?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The difference is partnership. SBIR leaves collaboration optional. STTR requires the small business to team formally with a research institution, which must be non-profit, owned and operated exclusively for scientific or educational purposes, and located in the United States; a non-profit college or university is the typical example."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who can apply"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "SBIR.gov says your company is eligible if it is a for-profit entity located in the United States with fewer than 500 employees and is owned and controlled by U.S. citizens or permanent residents. It adds that most applicants have fewer than ten employees. The program’s eligibility FAQ is more specific: the conditions must be met on the date of award for both Phase I and Phase II, the 500-employee count includes affiliates, and the company must be more than 50 percent owned by citizens or permanent residents, by other qualifying small businesses, or by a mix of the two. A company can also qualify if another small business with 500 or fewer employees owns at least 51 percent of it, provided that parent is itself at least 51 percent owned by U.S. citizens or permanent residents. The site’s quick self-check asks three questions: are you a small business under 500 employees, could your technology support government missions, and do you want equity-free funding?"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "From idea to proposal"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Begin with the "
+              },
+              {
+                "type": "text",
+                "text": "program overview",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.sbir.gov/about"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " and the list of "
+              },
+              {
+                "type": "text",
+                "text": "participating agencies",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.sbir.gov/participating-agencies"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ", then look for opportunities that match what you are building. SBIR.gov suggests getting help from organizations that support technology entrepreneurs. You will need to "
+              },
+              {
+                "type": "text",
+                "text": "register your company",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://app.www.sbir.gov/company-registration/overview"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ", and the "
+              },
+              {
+                "type": "text",
+                "text": "apply page",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.sbir.gov/apply"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " walks through the next steps. The proposal itself is submitted to the participating agency under its open solicitation, so read that solicitation closely for deadlines and requirements."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "A program back on firm footing"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Anyone researching the program in the past year may have seen it described as lapsed, and that was true for a while. The previous authorization expired on September 30, 2025, pausing new awards and solicitations across agencies. On April 13, 2026, the SBA announced that S. 3971 reauthorizes SBIR and STTR through September 30, 2031, along with reforms aimed at program integrity, protection against foreign adversaries and wider access for new businesses. A caution on the home page: its impact statistics date from 2021 and should not be read as current figures."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "Phase I (proof of concept, about 6–12 months): $50,000–$275,000. Phase II (technology development, 24 months): the sbir.gov home page says $750,000–$1.8 million; the sbir.gov apply page says $400,000–$1.8 million. Phase III is commercialization without SBIR/STTR funding."
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "other",
+        "condition_description": "Must be a for-profit business located in the United States with fewer than 500 employees, including affiliates.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must be owned and controlled by U.S. citizens or permanent residents (more than 50% under the FAQ; qualifying parent small businesses can also satisfy this).",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "The proposed technology should be able to support government missions, per the program’s self-check.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "For STTR, the small business must formally partner with a non-profit research institution located in the United States.",
+        "is_required": false
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Phase II awards typically go to Phase I awardees.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Read the program overview",
+        "description": "Review how SBIR and STTR work and whether the self-check fits your business.",
+        "external_url": "https://www.sbir.gov/about"
+      },
+      {
+        "step_number": 2,
+        "title": "Find an agency opportunity",
+        "description": "Review participating agencies and their opportunities.",
+        "external_url": "https://www.sbir.gov/participating-agencies"
+      },
+      {
+        "step_number": 3,
+        "title": "Register your company",
+        "description": "Create the company registration and start the application process.",
+        "external_url": "https://app.www.sbir.gov/company-registration/overview"
+      },
+      {
+        "step_number": 4,
+        "title": "Submit your proposal",
+        "description": "Submit to the participating agency under its open solicitation, following that agency’s instructions.",
+        "external_url": "https://www.sbir.gov/apply"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "SBIR.gov – America’s Seed Fund",
+        "source_url": "https://www.sbir.gov",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SBIR.gov – Apply",
+        "source_url": "https://www.sbir.gov/apply",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SBIR.gov – Eligibility requirements FAQ",
+        "source_url": "https://www.sbir.gov/faq/eligibility-requirements",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SBA – Administrator Loeffler applauds SBIR/STTR reauthorization",
+        "source_url": "https://www.sba.gov/article/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization",
+        "source_type": "agency",
+        "published_date": "2026-04-13",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: sbir.gov home page opened in full; the apply page, eligibility FAQ and tutorial were read as search excerpts; the SBA release was read as an excerpt. CONFLICT: Phase II minimum is $750,000 on the home page and $400,000 on the apply page – both reported, not resolved. Reauthorization (S. 3971, P.L. 119-83, through 2031) is from the SBA release; no statute page opened, so no legislation source. Agency-specific eligibility (for example size rules and research-institution percentages) differs by agency and is not stated. No deadline is published nationally."
+  },
+  {
+    "benefit": {
+      "title": "Individual Assistance",
+      "slug": "fema-individual-assistance",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "emergency-disaster"
+      ],
+      "program_type": "benefit",
+      "summary": "FEMA’s Individuals and Households Program gives financial help and direct services to people affected by a declared disaster who have uninsured or underinsured needs.",
+      "audience": "Individuals and households affected by a declared disaster with uninsured or underinsured necessary expenses and serious needs.",
+      "administering_agency": "Federal Emergency Management Agency",
+      "amount_description": "Varies; assistance types include housing and other needs assistance, subject to financial maximums set by FEMA.",
+      "payment_frequency": "one_time",
+      "eligibility_summary": "General conditions include being a U.S. citizen, non-citizen national or qualified non-citizen, and having needs directly caused by a declared disaster.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply online at DisasterAssistance.gov, through the FEMA app, by phone at 800-621-3362, or in person at a Disaster Recovery Center.",
+      "official_url": "https://www.fema.gov/assistance/individual",
+      "application_url": "https://www.disasterassistance.gov/",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "When insurance is not enough"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "FEMA’s Individuals and Households Program exists for the gap between what a disaster costs and what insurance or other programs will cover. It provides money and direct services to eligible individuals and households with uninsured or underinsured necessary expenses and serious needs. FEMA is clear that it cannot replace insurance; its job is to help survivors begin recovery. Beginning with disasters declared on or after March 22, 2024, the agency says it made its most significant changes to disaster assistance in about twenty years, with flexible funding sent directly to survivors, broader eligibility and a simpler application."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The ground rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "To be eligible you must be a U.S. citizen, a non-citizen national or a qualified non-citizen, and your expenses and needs must be a direct result of a declared disaster, which is why assistance is always tied to a specific declaration. Needs must also be uninsured or underinsured, and for some kinds of help FEMA expects you to have accepted assistance from other sources first, such as insurance or a U.S. Small Business Administration disaster loan. For several categories, including serious needs, displacement and personal property, FEMA must confirm certain details before paying."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Help with housing"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Housing assistance has several pieces. Rental assistance pays for a house, apartment, manufactured home, recreational vehicle or other readily fabricated dwelling, and lodging expense reimbursement covers short-term stays; neither has a financial maximum. Where rentals are not available, FEMA may provide housing directly, again with no maximum. Home repair or replacement help applies to an owner-occupied primary residence damaged by the disaster and can extend to mold, wells, septic systems, privately owned roads, bridges or docks that provide the only access to a home, and some hazard mitigation measures. That category, unlike the others, is subject to a financial maximum."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Money for everything else"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Other Needs Assistance covers losses that housing help does not. Serious needs payments are for life-sustaining items such as water, food, first aid, prescriptions, infant formula, diapers, consumable medical supplies and fuel for transportation. Displacement assistance helps with immediate housing costs if you cannot return home, whether that means a hotel or a stay with family or friends. FEMA can also help with medical and dental expenses caused by the disaster, funeral and burial costs, repair or replacement of a vehicle when you have no other, personal property such as furnishings, appliances and clothing, items needed for school or work including self-employment, child care, and moving and storage. In some cases FEMA may buy a Group Flood Insurance Policy that provides three years of coverage. Items in this category fall under a financial maximum."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How to apply, and what follows"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You can apply at "
+              },
+              {
+                "type": "text",
+                "text": "DisasterAssistance.gov",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.disasterassistance.gov/"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ", through the FEMA app, by calling the helpline at 800-621-3362, or in person at a Disaster Recovery Center. If you use a relay service such as video relay or captioned telephone, give FEMA that number. Before you start, read the "
+              },
+              {
+                "type": "text",
+                "text": "eligibility page",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.fema.gov/assistance/individual/program/eligibility"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " and gather what you will need to prove your identity and describe your losses."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "After you apply, FEMA sends a letter, by mail or electronically, giving its decision and the reason for it, and you can follow your status online. The agency may contact you to verify information or schedule a home inspection. If you disagree with the decision you can appeal by uploading a letter and documents to your DisasterAssistance.gov account, mailing them to the Individuals and Households Program, National Processing Service Center, P.O. Box 10055, Hyattsville, MD 20782-8055, or faxing them to 800-827-8112."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "If you need something today"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "FEMA cannot meet every urgent need. For a medical emergency dial 9-1-1. For shelter, the agency points to the American Red Cross and the Salvation Army, to texting “SHELTER” and your ZIP code to 43362, and to the FEMA app. Local 2-1-1 services, emergency management officials and voluntary agencies may fill other gaps, and the Disaster Distress Helpline is available for people struggling emotionally after a disaster. Deadlines to apply are set disaster by disaster, so check the dates tied to your declaration."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "Varies by disaster and by documented needs. Rental assistance, lodging expense reimbursement and direct housing have no financial maximum; home repair or replacement assistance and Other Needs Assistance are subject to an annual FEMA maximum."
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "residency",
+        "condition_description": "Needs must be caused by a disaster that has been declared for your area.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must be a U.S. citizen, non-citizen national or qualified non-citizen.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Necessary expenses and serious needs must be directly caused by the declared disaster.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Expenses must be uninsured or underinsured; assistance does not duplicate insurance or other available help.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "FEMA must confirm certain details before paying for items such as serious needs, displacement and personal property.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Review FEMA’s eligibility rules",
+        "description": "Read the general eligibility conditions for the Individuals and Households Program.",
+        "external_url": "https://www.fema.gov/assistance/individual/program/eligibility"
+      },
+      {
+        "step_number": 2,
+        "title": "Prepare identity and loss information",
+        "description": "Be ready to verify your identity and describe your disaster-caused losses and any insurance.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Apply to FEMA",
+        "description": "Apply online, through the FEMA app, by phone at 800-621-3362, or at a Disaster Recovery Center.",
+        "external_url": "https://www.disasterassistance.gov/"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "FEMA – Individual Assistance",
+        "source_url": "https://www.fema.gov/assistance/individual",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "FEMA – IHP eligibility",
+        "source_url": "https://fema.gov/assistance/individual/program/eligibility",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "FEMA – Individuals and Households Program fact sheet",
+        "source_url": "https://www.fema.gov/fact-sheet/individuals-and-households-program",
+        "source_type": "government",
+        "published_date": "2024-03-22",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "FEMA – Individuals and Households Program fact sheet (March 2025)",
+        "source_url": "https://fema.gov/sites/default/files/documents/fema_ia_individuals-and-households-program-fact-sheet_032025.pdf",
+        "source_type": "government",
+        "published_date": "2025-03-01",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: the Individual Assistance landing page opened in full. The assistance types, financial-maximum rules, appeals address/fax and Oregon/Tennessee/Florida fact-sheet details were read as FEMA search excerpts (fema.gov print/PDF pages), not as a single opened page; the dollar maximums were not captured, so none are stated. Re-open the March 2025 IHP fact sheet to add current maximums. Deadlines vary by disaster, so application_deadline is null. List of acceptable identity documents not captured; required_documents is []."
+  },
+  {
+    "benefit": {
+      "title": "Earned Income Tax Credit (EITC)",
+      "slug": "earned-income-tax-credit-eitc",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "tax-credits-rebates"
+      ],
+      "program_type": "benefit",
+      "summary": "The EITC is a tax credit for low- to moderate-income workers and families that can reduce the tax you owe and may increase your refund.",
+      "audience": "Low- to moderate-income workers and families, with or without qualifying children.",
+      "administering_agency": "Internal Revenue Service",
+      "amount_description": "Varies with income, filing status and number of qualifying children; see the IRS earned income and credit tables.",
+      "payment_frequency": "annual",
+      "eligibility_summary": "Based on earned income, investment income limits, a valid Social Security number, citizenship or residency, and other IRS rules.",
+      "required_documents": [
+        "Valid Social Security numbers for the taxpayer, a spouse filing jointly, and any qualifying child"
+      ],
+      "processing_time": "By law the IRS must wait until mid-February to issue refunds to taxpayers who claim the EITC.",
+      "application_deadline": null,
+      "application_method": "Claim the credit on your federal income tax return; IRS lists free tax preparation and free filing options.",
+      "official_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+      "application_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/how-to-claim-the-earned-income-tax-credit-eitc",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "A credit that rewards work"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Earned Income Tax Credit is one of the main tax breaks aimed at working people with low to moderate incomes. It lowers the tax you owe and, because it can exceed what you owe, it may increase your refund. How much you receive depends on your income, your filing status and how many qualifying children you claim, if any. Military members and clergy have special rules, and the IRS warns that using the credit may affect other government benefits for them."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The tests you must pass"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The basics are straightforward. You need earned income, and your investment income has to stay at or below the limit, which is $12,200 for tax year 2026. You must be a U.S. citizen or resident alien all year, and you cannot file Form 2555 for foreign earned income. If you are married but separated and not filing jointly, you can still claim the credit if a qualifying child lived with you more than half the year and either you lived apart from your spouse for the last six months or you were legally separated under state law and not sharing a household at year-end. A nonresident alien can qualify only if married filing jointly to a citizen or resident alien and electing to be treated as a resident."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Social Security number rule trips people up. You, your spouse if filing jointly, and any child you claim must all have a valid number issued on or before the return’s due date, including extensions. A number does not count if it was issued solely so you could receive a federally funded benefit like Medicaid and does not authorize work. If a card is stamped “Not valid for employment” but your status has since changed to citizen or permanent resident, you can ask SSA for a replacement without the legend."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Filers without a qualifying child can still claim the credit, provided they lived in the United States for more than half the year, cannot be claimed as someone else’s qualifying child or dependent, and are at least 25 but under 65 at year-end (for joint filers, one spouse meeting the age rule is enough). The IRS counts the 50 states, the District of Columbia and U.S. military bases as the United States, but not Guam, the Virgin Islands or Puerto Rico."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The 2026 numbers"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "For tax year 2026 the IRS lists maximum credits of $664 with no qualifying children, $4,427 with one, $7,316 with two and $8,231 with three or more. Income caps rise with family size and filing status. For example, adjusted gross income must be below $58,629, or $65,899 if married filing jointly, with two qualifying children, and below $62,974, or $70,244 jointly, with three. The IRS’s earned income and credit tables give every figure, including earlier years."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Claiming the credit"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The IRS’s "
+              },
+              {
+                "type": "text",
+                "text": "EITC Assistant",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " is the quickest way to find out whether you qualify. Check the "
+              },
+              {
+                "type": "text",
+                "text": "credit tables",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " for your situation, confirm everyone’s Social Security number, and then claim the credit on your federal return, following the "
+              },
+              {
+                "type": "text",
+                "text": "IRS’s how-to guidance",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/how-to-claim-the-earned-income-tax-credit-eitc"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". Free help is available from IRS-certified volunteers, and IRS Free File covers people who want to prepare their own return."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Things that can slow you down"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Refund timing is the first. By law the IRS cannot issue refunds to people claiming the EITC until mid-February, and the agency publishes a page on when to expect yours. The second is a change for tax year 2026: you may have to complete Schedule 3-A, Federal Public Benefit, if you claim the credit. If a claim is questioned, the IRS has pages for responding to a letter or audit and for what to do after a denial, as well as a list of common errors. Publication 596 contains the complete rules."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "For tax year 2026 the IRS lists maximum credits of $664 (no qualifying children), $4,427 (one), $7,316 (two) and $8,231 (three or more). The actual credit depends on income, filing status and children."
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Must have earned income, with adjusted gross income below the IRS limit for your filing status and number of qualifying children, and investment income at or below the limit ($12,200 for tax year 2026).",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "You, a spouse filing jointly, and any qualifying child must have a valid Social Security number issued by the return due date (including extensions) that authorizes work.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "Must be a U.S. citizen or resident alien all year; some nonresident aliens married filing jointly to a citizen or resident may qualify if they elect to be treated as residents.",
+        "is_required": true
+      },
+      {
+        "condition_type": "age",
+        "condition_description": "Without a qualifying child: must be at least 25 and under 65 at the end of the year (at least one spouse if joint), live in the U.S. more than half the year and not be claimed as a dependent by another person.",
+        "is_required": false
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Separated spouses not filing jointly must meet a special rule (for example, a qualifying child lived with you for over half the year and you lived apart from your spouse for the last 6 months).",
+        "is_required": false
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must not file Form 2555, and beginning with tax year 2026 you may have to complete Schedule 3-A, Federal Public Benefit.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check if you qualify",
+        "description": "Use the IRS EITC Assistant and the “Who qualifies” page.",
+        "external_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant"
+      },
+      {
+        "step_number": 2,
+        "title": "Review income limits and tables",
+        "description": "Check the earned income and credit tables for your filing situation.",
+        "external_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables"
+      },
+      {
+        "step_number": 3,
+        "title": "Confirm Social Security numbers",
+        "description": "Make sure everyone on the claim has a valid SSN for EITC purposes.",
+        "external_url": null
+      },
+      {
+        "step_number": 4,
+        "title": "File your tax return",
+        "description": "Claim the credit on your federal tax return, including any required schedules.",
+        "external_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/how-to-claim-the-earned-income-tax-credit-eitc"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "IRS – Earned Income Tax Credit (EITC)",
+        "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "IRS – Who qualifies for the EITC",
+        "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "IRS – Earned income and EITC tables",
+        "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: EITC landing page and “Who qualifies” page opened in full (last reviewed 16-Nov-2026 and 13-Nov-2026). The 2026 amounts and AGI limits come from IRS search excerpts of the EITC tables page (irs.gov/node/150381 and the earned-income page); the $8,231 three-child maximum appears in an IRS excerpt in sequence with the 2025 ($8,046) and 2024 ($7,830) values – re-open the tables page and confirm all numbers (and the zero/one-child AGI limits, which I did not state). Third-party sites quote the same figures but were not used as sources. Filing deadline is not on these pages, so application_deadline is null."
+  },
+  {
+    "benefit": {
+      "title": "Disability (Social Security Disability Insurance)",
+      "slug": "social-security-disability-insurance-ssdi",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "disability-support"
+      ],
+      "program_type": "benefit",
+      "summary": "SSDI provides monthly payments to people who have a disability that stops or limits their ability to work and who have enough work history.",
+      "audience": "People with a disability or blindness who have enough work history.",
+      "administering_agency": "Social Security Administration",
+      "amount_description": "Monthly payment based on your work history before the disability began; benefits may also include Medicare.",
+      "payment_frequency": "monthly",
+      "eligibility_summary": "A disability or blindness plus enough work history. The disability must last a year or more or result in death.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through SSA’s apply page for Disability benefits.",
+      "official_url": "https://www.ssa.gov/disability",
+      "application_url": "https://www.ssa.gov/apply?benefits=disability&age=adult",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 180,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Two tests: the medical one and the work one"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Social Security Disability Insurance pays monthly benefits to people whose disability stops or limits their ability to work, but only if they have also paid into the system through jobs covered by Social Security. That is why SSA describes eligibility as two requirements that both have to be met: a disability or blindness, and enough work history."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The medical test is demanding. The condition has to affect your ability to work for a year or more, or be expected to result in death. If you keep working, your earnings must stay below what SSA calls substantial gainful activity, which is $1,690 a month in 2026, or $2,830 if you are considered blind; self-employed people are measured differently. The work-history test generally asks for at least 5 of the last 10 years, and people under 24 may not need as many. SSA lets you check by signing in to your account and looking under “More Benefits”."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How a decision gets made"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "After SSA confirms you are not working above the earnings threshold, a state agency called Disability Determination Services reviews the medical case in steps. It asks first whether the condition is severe, meaning it significantly limits basic work activities such as lifting, standing, walking, sitting or remembering for at least 12 consecutive months. It then asks whether you can still do the work you did before, and if not, whether there is other work you could do despite your impairment. SSA stresses that Social Security pays only for total disability, never for partial or short-term disability."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "When benefits begin, and what comes with them"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Approval does not mean immediate payment. In general there is a five-month waiting period, and entitlement starts in the sixth full month after the date SSA finds your disability began. People with ALS approved on or after July 23, 2020 have no waiting period. SSA may also pay for up to 12 months before the date you applied if you had a disability then and meet all other requirements."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The monthly amount is based on your lifetime average earnings covered by Social Security and is usually adjusted each year for cost of living. Other unearned income or resources do not change it, but workers’ compensation, including Black Lung payments, and some public disability benefits can reduce it. Dependents such as minor children can receive benefits on your record, and a spouse, ex-spouse or child may qualify for family benefits. Medicare follows later: SSA enrolls you automatically in Original Medicare, Parts A and B, after you have received disability benefits for two years, and sooner for ALS. If you have limited income and resources, your state may help with Medicare premiums and you may qualify for Extra Help with drug costs."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying and staying in the program"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Review "
+              },
+              {
+                "type": "text",
+                "text": "who can get Disability",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/disability/eligibility"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " and "
+              },
+              {
+                "type": "text",
+                "text": "what you could get",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/disability/amount"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ", check your work history, and then "
+              },
+              {
+                "type": "text",
+                "text": "start your application",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/apply?benefits=disability&age=adult"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". Be ready to respond when SSA or the state agency asks for medical or other information."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Approval brings continuing obligations. You must report changes in work, income and personal information, and SSA sometimes reviews whether you still have a disability, which requires you to complete a report. Returning to work does not always end benefits, since SSA has work incentives that let some people try working without losing them, and benefits that ended can sometimes be restarted. When you reach full retirement age, disability benefits convert automatically to retirement benefits in the same amount."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Not to be confused with SSI"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "SSA runs a second disability program, Supplemental Security Income, which is based on limited income and resources instead of work history and is paid from general tax revenues. Many people qualify for both; SSA calls that concurrent eligibility."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "Monthly payment based on your lifetime average earnings covered by Social Security; benefits may also include Medicare. Amounts are individual and adjusted for cost-of-living changes.",
+      "processing": null
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "disability",
+        "condition_description": "Must have a disability or blindness that affects your ability to work for a year or more, or will result in death.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "Generally must have worked at least 5 of the last 10 years; people under 24 may not need as much work history.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "If you continue to work, your earnings must stay at or below the substantial gainful activity amount ($1,690 per month in 2026, $2,830 if blind).",
+        "is_required": true
+      },
+      {
+        "condition_type": "disability",
+        "condition_description": "The condition must be severe, meaning it significantly limits basic work activities for at least 12 consecutive months, and you cannot do your past work or adjust to other work.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "After approval you must report changes in work, income and personal information and take part in reviews.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Review who can get Disability",
+        "description": "Check the disability and work history rules.",
+        "external_url": "https://www.ssa.gov/disability/eligibility"
+      },
+      {
+        "step_number": 2,
+        "title": "Check your work history",
+        "description": "Sign in to your SSA account and look under “More Benefits” to see whether you have worked long enough.",
+        "external_url": "https://secure.ssa.gov/RIL/SiView.action"
+      },
+      {
+        "step_number": 3,
+        "title": "Apply with SSA",
+        "description": "Start the Disability application on SSA’s apply page.",
+        "external_url": "https://www.ssa.gov/apply?benefits=disability&age=adult"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "SSA – Disability",
+        "source_url": "https://www.ssa.gov/disability",
+        "source_type": "government",
+        "published_date": "2025-12-18",
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SSA – Who can get Disability",
+        "source_url": "https://www.ssa.gov/disability/eligibility",
+        "source_type": "government",
+        "published_date": "2026-01-26",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SSA – When your benefits start (SSDI approval)",
+        "source_url": "https://www.ssa.gov/benefits/disability/approval.html",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SSA – How does someone become eligible?",
+        "source_url": "https://www.ssa.gov/benefits/disability/qualify.html",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "SSA Red Book – Overview of our disability programs",
+        "source_url": "https://www.ssa.gov/redbook/eng/overview-disability.htm",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: ssa.gov/disability and /disability/eligibility opened in full. The approval, “how does someone become eligible” and Red Book pages were read as search excerpts; re-open them to confirm the waiting-period, Medicare and workers’ compensation wording. SGA figures are for 2026 and change yearly. Payment amount pages (/disability/amount) not opened, so no dollar benefit figure is given. Medical evidence documents are not listed on the pages read, so required_documents is []."
+  },
+  {
+    "benefit": {
+      "title": "Medicare",
+      "slug": "medicare",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "healthcare-medical"
+      ],
+      "program_type": "benefit",
+      "summary": "Medicare is health insurance for people age 65 or older who meet citizenship or residency rules, and for some younger people with disabilities.",
+      "audience": "People 65 or older, and some younger people with a disability, End-Stage Renal Disease (ESRD) or ALS.",
+      "administering_agency": "Centers for Medicare & Medicaid Services",
+      "amount_description": "Health insurance coverage; costs vary by part and plan (see Medicare’s costs page).",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Age 65 or older with citizenship or residency requirements met; earlier eligibility is possible with a disability, ESRD or ALS.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Some people are enrolled automatically; others sign up, depending on whether they receive Social Security retirement or disability benefits before 65.",
+      "official_url": "https://www.medicare.gov",
+      "application_url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 180,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who gets Medicare, and how it starts"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Medicare is federal health insurance for people 65 or older who meet citizenship or residency requirements. Younger people can qualify earlier if they have a disability, End-Stage Renal Disease or ALS. Whether you are enrolled automatically or must sign up yourself depends on Social Security: if you are already receiving retirement or disability benefits from SSA before 65, the path differs from the one for people who wait until 65 or later to take retirement benefits. Medicare’s “Get started” page lays out both, plus separate guidance for ESRD and less common situations."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Understanding the parts"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Original Medicare is Part A, which covers hospital care, and Part B, which covers doctors and outpatient services. Part C, called Medicare Advantage, is a way to receive your care through a private plan approved by Medicare, and Part D adds prescription drug coverage, which most Medicare Advantage plans already include. Separately, Medigap policies supplement Original Medicare. For both Medicare Advantage and Medigap, you must have Part B and keep paying its premium."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What it costs in 2026"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most people pay nothing for Part A because they paid Medicare taxes while working. When hospital stays run long, though, costs build: after the Part A deductible you pay $0 for days 1 to 60, $434 a day for days 61 to 90, $868 a day for days 91 to 150 while drawing on your 60 lifetime reserve days, and everything after day 150."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Part B is the one most people think of as the Medicare premium. CMS set the 2026 standard monthly premium at $202.90, up from $185.00 in 2025, and the annual deductible is $283. After the deductible you generally pay 20 percent of the cost of each covered service or item. Higher earners pay an income-related adjustment based on the income reported on a tax return from two years earlier."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Part C and Part D premiums vary by plan and can change every year, and Part D enrollees may owe more depending on income. The Part D out-of-pocket cap is $2,100 in 2026, counting your deductible, your own spending and certain payments made on your behalf such as through Extra Help. Original Medicare has no yearly cap on what you pay unless you add Medigap or join a Medicare Advantage plan. If you have limited income and resources, your state may pay your premiums and some other costs, and Medicare publishes guidance on avoiding late enrollment penalties."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Signing up"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Begin with "
+              },
+              {
+                "type": "text",
+                "text": "Get started with Medicare",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.medicare.gov/basics/get-started-with-medicare"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " and pick the path that fits you, then check "
+              },
+              {
+                "type": "text",
+                "text": "when you can sign up",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " and follow the steps to "
+              },
+              {
+                "type": "text",
+                "text": "enroll",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". If you want a Medicare Advantage or drug plan, you can "
+              },
+              {
+                "type": "text",
+                "text": "compare plans",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.medicare.gov/plan-compare"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " online."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Questions can go to 1-800-MEDICARE (1-800-633-4227); TTY users can call 1-877-486-2048. Medicare.gov also has tools for finding providers, equipment suppliers and Medigap policies, paying premiums and reporting fraud. Because costs reset each year, confirm the current year’s figures before you plan around them. And a note for people on disability: SSA enrolls them in Original Medicare automatically after two years of benefits."
+              }
+            ]
+          }
+        ]
+      },
+      "amount": "Coverage, not a cash payment. In 2026 the standard Part B premium is $202.90 per month; most people pay no Part A premium. Other costs vary by plan and service (see content)."
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "age",
+        "condition_description": "Generally age 65 or older.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "Must meet Medicare’s citizenship or residency requirements.",
+        "is_required": true
+      },
+      {
+        "condition_type": "disability",
+        "condition_description": "You may be eligible before 65 if you have a disability, End-Stage Renal Disease or ALS.",
+        "is_required": false
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Whether you are enrolled automatically depends on whether you receive Social Security retirement or disability benefits before age 65.",
+        "is_required": false
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "To join a Medicare Advantage plan or keep a Medigap policy you must have Part B and keep paying your Part B premium.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Get started with Medicare",
+        "description": "Choose the path that matches your Social Security situation.",
+        "external_url": "https://www.medicare.gov/basics/get-started-with-medicare"
+      },
+      {
+        "step_number": 2,
+        "title": "Check when you can sign up",
+        "description": "Find out your sign-up window.",
+        "external_url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare"
+      },
+      {
+        "step_number": 3,
+        "title": "Sign up",
+        "description": "Follow Medicare’s steps to sign up for Medicare.",
+        "external_url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Medicare.gov – Welcome to Medicare",
+        "source_url": "https://www.medicare.gov",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "Medicare.gov – Get started with Medicare",
+        "source_url": "https://www.medicare.gov/basics/get-started-with-medicare",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "Medicare.gov – What does Medicare cost?",
+        "source_url": "https://www.medicare.gov/basics/costs/medicare-costs",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "CMS – 2026 Medicare Parts A & B premiums and deductibles",
+        "source_url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+        "source_type": "government",
+        "published_date": "2025-11-14",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "Idaho Department of Insurance – Medicare premiums (Part B deductible)",
+        "source_url": "https://doi.idaho.gov/shiba/new-to-medicare/medicare-premiums",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: medicare.gov home and “Get started” pages opened in full; the costs page and CMS fact sheet were read as search excerpts. The $283 Part B deductible comes from an Idaho state .gov page (not the CMS excerpt) – confirm on CMS. The $2,100 cap is shown on Medicare.gov as the 2026 Part D out-of-pocket amount. 2026 figures go stale on 1 Jan 2027; update review_interval accordingly. Open Enrollment (ends Dec 7 per the home page on 2026-12-04) is time-sensitive and not in content. Sign-up sub-pages not opened."
+  },
+  {
+    "benefit": {
+      "title": "WIC: USDA’s Special Supplemental Nutrition Program for Women, Infants, and Children",
+      "slug": "wic-women-infants-children",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "food-nutrition"
+      ],
+      "program_type": "benefit",
+      "summary": "WIC provides healthy foods, nutrition education, breastfeeding support and referrals for pregnant, postpartum and breastfeeding women, infants and children under 5.",
+      "audience": "Women who are pregnant, recently pregnant or breastfeeding, and infants and children up to age 5.",
+      "administering_agency": "US Department of Agriculture (Food and Nutrition Administration)",
+      "amount_description": "Healthy foods at no cost through an eWIC card, plus services; the food package varies by participant and state.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Eligible categories of women, infants and children who meet income rules (or are on Medicaid, SNAP or TANF) and complete a nutrition assessment.",
+      "required_documents": [
+        "Proof of enrollment in SNAP, Medicaid or TANF, if you use that to show income eligibility",
+        "Proof of income such as recent paychecks, your latest tax return, or a letter or note from your employer"
+      ],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through a WIC agency in your area; options may include online.",
+      "official_url": "https://www.fna.usda.gov/wic",
+      "application_url": "https://www.fna.usda.gov/wic/apply",
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 60,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "More than groceries"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "WIC, formally the Special Supplemental Nutrition Program for Women, Infants, and Children, runs from the moment you learn you are pregnant until your child turns five. It provides healthy foods, nutrition education tailored to your family, breastfeeding support and referrals to other services. The USDA’s Food and Nutrition Administration, which was formerly called the Food and Nutrition Service, oversees the program, and state and Tribal WIC agencies deliver it locally."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The food part is generous in scope: fruits and vegetables, baby food, milk, eggs, beans, cheese and more, at no cost to you. USDA says soy-based beverages, tofu, whole-wheat bread and other whole-grain options were added to better meet participants’ nutritional needs. Benefits arrive on an eWIC card that works like a debit card at WIC-approved grocery stores and farmers’ markets, and a separate Farmers’ Market Nutrition Program, established in 1992, provides extra coupons for fresh produce at participating markets. Beyond food, staff offer one-on-one nutrition counseling, help with food allergies and kid-friendly meal planning, individual breastfeeding support, and help connecting to medical, dental, mental health and community services."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who can enroll"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "WIC serves pregnant women, postpartum women for up to six months after a pregnancy ends, breastfeeding women until the infant’s first birthday, infants, and children up to age five. Parents, foster parents and anyone else raising children under five can apply for the children in their care. You apply through a WIC agency in your area, and there may be several options, including online. Military families stationed overseas should contact the WIC Overseas Program."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How income is counted"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you or the children in your care already receive Medicaid, SNAP or TANF, you may be income eligible without further calculation. Otherwise your household’s income must be at or below the WIC limits for your household size, which USDA presents in a chart you can filter by size and state. USDA defines your household as everyone you live with and share income and expenses with, including children, unrelated people, students away at college and service members even when on active duty. If someone in the household is pregnant, add one to the household size for each expected birth."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Income is counted before taxes and deductions and includes wages and tips, Social Security, child support and alimony, unemployment benefits, workers’ compensation, retirement payments and disability benefits. Loans and AmeriCorps income are left out, as are certain military items such as the housing allowance, combat pay, the Family Subsistence Supplemental Allowance, the Filipino Veterans Equity Compensation Fund and overseas cost-of-living and housing allowances. Depending on the location of your agency, other military items may also be excludable. If you are unsure how something counts, ask the local agency."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Your first appointment"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Start with the "
+              },
+              {
+                "type": "text",
+                "text": "eligibility tool",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.fna.usda.gov/wic/eligibility-tool"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " on the WIC site, then use "
+              },
+              {
+                "type": "text",
+                "text": "Find WIC near you",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.fna.usda.gov/wic/locator"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " to locate your state or Tribal agency, and follow the "
+              },
+              {
+                "type": "text",
+                "text": "application steps",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.fna.usda.gov/wic/apply"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ". The local office will tell you who needs to attend and what to bring. That may include proof that you are enrolled in SNAP, Medicaid or TANF, and proof of income, such as recent paychecks, your latest tax return or a letter or note from your employer."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Every applicant also receives a free, simple health check from WIC staff before enrollment, which the staff use to personalize the foods and services you get. USDA adds a useful reminder: circumstances change, and you may qualify now even if you did not before, whether because of a new baby, a foster placement or a change in income."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "family_status",
+        "condition_description": "Must be a pregnant, postpartum (up to 6 months), or breastfeeding (up to the infant’s first birthday) woman, an infant, or a child up to age 5.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Household income at or below WIC limits for your household size, unless you or the children receive Medicaid, SNAP or TANF.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "Must apply through a WIC agency in your area (state or Tribal agency).",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "All applicants must complete a free nutrition and health assessment by WIC staff before enrollment.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check your eligibility",
+        "description": "Use the WIC eligibility tool and income chart.",
+        "external_url": "https://www.fna.usda.gov/wic/eligibility-tool"
+      },
+      {
+        "step_number": 2,
+        "title": "Find your local WIC agency",
+        "description": "Choose your state or Tribe to find a local WIC office.",
+        "external_url": "https://www.fna.usda.gov/wic/locator"
+      },
+      {
+        "step_number": 3,
+        "title": "Apply and complete the health check",
+        "description": "Apply through the agency (online options may exist) and complete the nutrition assessment.",
+        "external_url": "https://www.fna.usda.gov/wic/apply"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "USDA Food and Nutrition Administration – WIC",
+        "source_url": "https://www.fna.usda.gov/wic",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "USDA Food and Nutrition Administration – WIC Eligibility",
+        "source_url": "https://www.fna.usda.gov/wic/eligibility",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "USDA – WIC: How to Apply",
+        "source_url": "https://www.fns.usda.gov/wic/apply",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "USDA – WIC FAQs",
+        "source_url": "https://www.fna.usda.gov/wic/faqs",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: the WIC home and eligibility pages opened in full (updated 2026-11-06). The apply page and FAQs were read as search excerpts. An extra sentence from a state page was removed so the content uses federal wording only. Income limits by household size load dynamically and were not captured; state pages mention 185% of poverty but that figure was not on the federal pages I opened, so it is not stated. Agency renamed from FNS to FNA; the older fns.usda.gov apply page still shows. Food package contents differ by state."
+  },
+  {
+    "benefit": {
+      "title": "Public Housing",
+      "slug": "hud-public-housing",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "housing-rental"
+      ],
+      "program_type": "benefit",
+      "summary": "Public housing provides decent, safe rental housing for eligible low-income families, older adults and people with disabilities, managed by local housing agencies.",
+      "audience": "Low-income families, the elderly, and persons with disabilities.",
+      "administering_agency": "US Department of Housing and Urban Development (local public housing agencies manage the housing)",
+      "amount_description": "Subsidized rent. Tenant rent is the highest of 30% of monthly adjusted income, 10% of monthly income, welfare rent if applicable, or a minimum rent of $25 (a local agency may set a higher minimum, up to $50).",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "A local housing agency decides eligibility based on annual gross income, whether you are elderly, a person with a disability or a family, and U.S. citizenship or eligible immigration status.",
+      "required_documents": [
+        "Documents the housing agency requests to verify your application, such as birth certificates and tax returns",
+        "Information on household members, current and prior landlords, anticipated income and employers or banks"
+      ],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Contact your local public housing agency (HA); the application is in writing and HAs keep waiting lists.",
+      "official_url": "https://www.hud.gov/helping-americans/public-housing",
+      "application_url": null,
+      "last_verified_at": "2026-12-04",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How public housing works"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Public housing was created to provide decent, safe rental housing for eligible low-income families, older adults and people with disabilities. It comes in many forms, from scattered single-family houses to high-rise apartment buildings for seniors. HUD does not manage the buildings itself. It sends federal aid to local housing agencies, roughly 3,300 of them according to its page, which together oversee about 970,000 households, and it provides technical and professional help with planning, developing and managing the properties. The household count changes daily, so treat those numbers as approximate."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Eligibility and income limits"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Your local housing agency decides whether you qualify, looking at three things: your annual gross income, whether you count as elderly, a person with a disability or a family, and your U.S. citizenship or eligible immigration status. If you pass, the agency checks references to be confident you will be a good tenant, and it can deny admission to anyone whose habits and practices could harm other tenants or the property."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Income limits come from HUD and are tied to your area. Lower-income limits are set at 80 percent of the county or metropolitan median income, and very low-income limits at 50 percent. Since medians differ widely, you might qualify at one agency and not at another. The agency can tell you the figures for your area and household size, or you can look them up in HUD’s income limits data."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The application and the waiting list"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Applications are written. You or an agency representative fills one out, and the agency typically needs the names, sexes, birth dates and relationships of everyone who would live in the unit; your current address and phone number; any family characteristics or circumstances that might earn a selection preference, such as veteran status or living in substandard housing; the names and addresses of current and previous landlords; an estimate of your income for the next twelve months and its sources; and the names and addresses of employers, banks and others who can verify your income and family makeup. The agency may also visit your home to see how you maintain it."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Expect to produce paperwork, such as birth certificates and tax returns, and to sign a release so the agency can verify details directly with employers and others. Once it has everything, the agency should explain the program’s requirements and answer your questions. It must then notify you in writing. Eligible applicants go on a waiting list unless help is available right away, and the agency contacts you when your name is reached. If it finds you ineligible, it must explain why, and you may ask for an informal hearing."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Waiting can be long. Demand usually exceeds the housing available, and an agency may close its list when more families are on it than it can help in the near future. Agencies also have discretion to set preferences that reflect local needs, and these are written into their policy manuals, so ask which ones the agency honors."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How your rent is calculated"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Rent in public housing is called the Total Tenant Payment. It starts from your family’s anticipated gross annual income, which counts all sources received by the family head, the spouse and each other family member 18 or older, minus allowable deductions. As HUD’s page describes, agencies may exclude $480 for each dependent, $400 for an elderly family or a person with a disability, and some medical deductions for households headed by an elderly person or person with a disability. The payment is then the highest of 30 percent of monthly adjusted income, 10 percent of monthly income, welfare rent where it applies, or a minimum rent of $25, which an agency may raise to as much as $50."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Living there"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you accept a unit you will sign a lease with the agency and may pay a security deposit; HUD suggests reviewing the lease together so you understand both sides’ responsibilities. The agency reexamines family income at least every twelve months, may move families to fix over- or under-crowding or to make repairs, can end leases when necessary, sets charges such as excess utilities or damage, and must keep the development decent, safe and sanitary. Some agencies also offer homeownership opportunities, job training and support programs for older residents."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "In general you can stay as long as you follow the lease. If a reexamination shows your income is high enough to rent privately, the agency may decide whether you should remain. To begin, check the "
+              },
+              {
+                "type": "text",
+                "text": "HUD income limits",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.huduser.gov/portal/datasets/il.html"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " for your area, find your "
+              },
+              {
+                "type": "text",
+                "text": "local housing agency",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.hud.gov/contactus/public-housing-contacts"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": ", and contact the "
+              },
+              {
+                "type": "text",
+                "text": "HUD field office",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.hud.gov/contactus/local"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " if you have trouble reaching it."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Annual gross income must be within the HUD income limits for your area (lower income is 80% and very low income is 50% of the area median).",
+        "is_required": true
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Must qualify as elderly, a person with a disability, or a family.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must have U.S. citizenship or eligible immigration status.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "The housing agency checks references and may deny admission if habits and practices could harm other tenants or the property.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "After admission the agency reexamines income at least every 12 months, and may determine whether you should stay if your income is enough for private-market housing.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check area income limits",
+        "description": "Look up HUD income limits for your county or metro area.",
+        "external_url": "https://www.huduser.gov/portal/datasets/il.html"
+      },
+      {
+        "step_number": 2,
+        "title": "Find your local housing agency",
+        "description": "Use HUD’s public housing contacts to find the agency serving your area.",
+        "external_url": "https://www.hud.gov/contactus/public-housing-contacts"
+      },
+      {
+        "step_number": 3,
+        "title": "Gather your information",
+        "description": "Collect household member details, landlord history, expected income and employer or bank details.",
+        "external_url": null
+      },
+      {
+        "step_number": 4,
+        "title": "Submit a written application",
+        "description": "Complete the application with the housing agency and give the documents it requests; ask about preferences and waiting-list status.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "HUD – HUD’s Public Housing Program",
+        "source_url": "https://www.hud.gov/helping-americans/public-housing",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-04"
+      },
+      {
+        "source_name": "USAGov – Public housing",
+        "source_url": "https://www.usa.gov/public-housing",
+        "source_type": "government",
+        "published_date": "2026-04-27",
+        "is_primary": false,
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "research_notes": "VERIFICATION: HUD Public Housing page opened in full (stored copy 2026-12-03); the usa.gov page was read as an excerpt. Table URL hud.gov/topics/public-housing returned a client error. The rent formula, $480/$400 allowances and $25–$50 minimum rent are HUD page wording; check against current regulation before publishing because HUD rules can change. The household count (about 970,000) and agency count (about 3,300) are as stated on the page and change daily."
+  }
+]

@@ -4,14 +4,14 @@ import type { BenefitDetail, BenefitListItem } from "@/types/content";
 
 const LIST_FIELDS = `
   id, title, slug, summary, program_type, published_at, last_verified_at,
+  administering_agency, amount_description,
   country:countries(name, slug),
   categories:benefit_categories(category:categories(name, slug)),
   regions:benefit_regions(region:regions(name, slug))
 `;
 
 const DETAIL_FIELDS = `
-  content, administering_agency, eligibility_summary, amount_description,
-  application_method, application_url, official_url,
+  content, eligibility_summary, application_method, application_url, official_url,
   sources(id, source_name, source_url, source_type, is_primary, checked_at),
   eligibility_conditions(condition_type, condition_description, is_required),
   application_steps(step_number, title, description, external_url)

@@ -1,0 +1,2772 @@
+[
+  {
+    "benefit": {
+      "title": "SNAP Eligibility",
+      "slug": "supplemental-nutrition-assistance-program-snap",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "food-nutrition"
+      ],
+      "program_type": "benefit",
+      "summary": "SNAP gives eligible households monthly benefits on an EBT card to buy groceries. States run the application process under federal rules.",
+      "audience": "Low-income households, including working families, older adults and people with disabilities, that meet income, resource and other federal rules.",
+      "administering_agency": "US Department of Agriculture (Food and Nutrition Administration)",
+      "amount_description": "Monthly benefit; for a household of four in the 48 contiguous states and DC the maximum is $1,023 a month (Oct. 1, 2026 to Sept. 30, 2027). Alaska, Hawaii, Guam and the U.S. Virgin Islands differ.",
+      "payment_frequency": "monthly",
+      "eligibility_summary": "Households generally must meet gross and net income tests, a resource limit and non-financial rules such as work requirements, student rules and citizenship or eligible non-citizen status. Households with an elderly or disabled member meet only the net income test.",
+      "required_documents": [],
+      "processing_time": "In most cases the state agency sends a notice within 30 days; some households can receive benefits within 7 days.",
+      "application_deadline": null,
+      "application_method": "Apply in the state where you live through your state SNAP agency, which may offer online, in-person or phone options.",
+      "official_url": "https://www.fna.usda.gov/snap/recipient/eligibility",
+      "application_url": "https://www.fna.usda.gov/snap/state-directory",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 60,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "SNAP in brief"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Supplemental Nutrition Assistance Program, known as SNAP, helps eligible households buy food. If a state agency finds you eligible, benefits arrive on an Electronic Benefit Transfer (EBT) card that works like a debit card and is loaded automatically each month, and you use it at authorized food stores and retailers. The USDA’s Food and Nutrition Administration (FNA) sets the national rules, but it does not take applications or see case files; you deal with your state agency for that. USDA’s eligibility page, updated on November 3, 2026, covers the period from October 1, 2026 through September 30, 2027, and it says a 2025 law, which it calls the Working Families Tax Cuts, changes certain eligibility factors, including work requirements and non-citizen eligibility. FNA adds that it is still updating the page to reflect those changes, so confirm the current rules with your state."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who is in the household"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "SNAP counts everyone who lives together and buys and prepares meals together as one household. Some people are grouped together even if they eat separately, such as spouses and most children under 22. A person 60 or older who cannot buy and prepare meals separately because of a permanent disability may be treated as a separate household when the others they live with have very little income, no more than 165 percent of the poverty level. People are normally not eligible if an institution provides most of their meals, though elderly and disabled people have exceptions."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The income tests"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most households must pass both a gross and a net income test. Gross income is total non-excluded income before deductions; net income is gross income minus allowable deductions. For the 48 contiguous states, DC, Guam and the U.S. Virgin Islands, the gross monthly limit is 130 percent of poverty and the net monthly limit is 100 percent. For one person that works out to $1,729 gross and $1,330 net a month, for two people $2,345 and $1,804, for three $2,960 and $2,277, and for four $3,575 and $2,750. A household of eight is limited to $6,037 gross and $4,644 net, and each additional member adds $616 and $474. Alaska and Hawaii have higher limits. A household with an elderly or disabled member has to meet only the net income test, and households in which everyone receives TANF or SSI, or in some places general assistance, may be treated as categorically eligible."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most states also use broad-based categorical eligibility, an option that lets them align SNAP income and resource limits with their TANF-funded programs. Even under that option you must still meet the non-financial rules and have an income low enough to receive benefits."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Resources and vehicles"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Households may have $3,000 in countable resources such as cash or bank accounts, or $4,750 if at least one member is 60 or older or has a disability. A home and lot do not count, nor do the resources of people receiving SSI or TANF, and most retirement and pension plans are excluded. Vehicles are treated as a resource, and states decide how they count. Licensed vehicles are not counted in several situations, for example when they produce income, are needed for long-distance work travel, carry most of the household’s fuel or water, or are needed to transport a disabled household member; otherwise the fair market value over $4,650 counts, and an equity test also applies."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How the benefit is calculated"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Net income is built from gross income by subtracting a 20 percent earned income deduction, a standard deduction of $217 for households of one to three people, a dependent care deduction when needed for work, training or education, medical expenses above $35 a month for elderly or disabled members, child support in some states, and excess shelter costs. The shelter deduction is capped at $769 unless someone in the household is elderly or disabled. The allotment is then the maximum for your household size minus 30 percent of net income, because SNAP households are expected to spend about 30 percent of their own resources on food."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The maximum monthly allotments are $306 for one person, $562 for two, $808 for three, $1,023 for four, $1,217 for five, $1,463 for six, $1,616 for seven and $1,841 for eight. From nine to seventeen people it adds $225 per additional person, and households of eighteen or more are capped at $3,887."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Work, student and non-citizen rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most people must meet general work requirements: registering for work, not voluntarily quitting a job or cutting hours, taking a job if offered, and joining an employment and training program if the state assigns one. People already working 30 hours a week are not subject to the general requirement. Able-bodied adults without dependents face an additional rule: they must work or take part in a work program for at least 20 hours a week to receive benefits for more than 3 months in a 36-month period, with exemptions for groups such as children, seniors, veterans, people experiencing homelessness, pregnant women and people exempt for physical or mental health reasons. Students aged 18 through 49 enrolled at least half time generally are not eligible unless they meet a specific exemption."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Non-citizens must meet additional rules. Undocumented non-citizens have never been eligible, and USDA says the categories of eligible non-citizens have changed substantially, so check the agency’s current non-citizen policy page. If some household members are ineligible, the state still determines eligibility for the remaining members."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You apply in the state where you currently live, and because each state has its own form and process, a household member must contact the state agency directly, whether through the local office, the state website or a toll-free SNAP hotline. If you cannot go to or call the office, you can name an authorized representative in writing. After you submit, the agency completes an eligibility interview, usually by phone or in person, and asks for proof of what you reported. In most cases it sends a notice within 30 days. Some households can receive benefits within 7 days, for example when they have less than $100 in liquid resources and $150 in monthly gross income, or when their combined monthly gross income and liquid resources are less than their monthly rent or mortgage and utilities. If you are found eligible, benefits date back to the day you applied."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "After approval"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Your approval notice states a certification period, and before it ends you will receive a notice to recertify. If you disagree with a decision, you can request a fair hearing within 90 days, by phone, in writing or in person at the local SNAP office. A hearing cannot change the law, but it can make sure the decision in your case was made correctly."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Most households must have gross monthly income at or below 130% of poverty and net monthly income at or below 100% (for example $1,729 gross and $1,330 net for one person, Oct. 1, 2026 to Sept. 30, 2027); households with an elderly or disabled member meet only the net test.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Countable resources must be $3,000 or less, or $4,750 if a member is 60 or older or disabled, unless the state uses broad-based categorical eligibility.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "Work requirements apply: registering for work, not quitting a job voluntarily, taking a job if offered, and for able-bodied adults without dependents working or training at least 20 hours a week to receive benefits beyond 3 months in 36.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "You must apply in the state where you currently live.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Members must be U.S. citizens or eligible non-citizens, and students aged 18 to 49 enrolled at least half time generally need an exemption.",
+        "is_required": true
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Everyone who lives together and buys and prepares meals together is counted as one household.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check the current federal rules",
+        "description": "Review USDA’s SNAP eligibility page for the current income limits, resource limits and work and non-citizen rules.",
+        "external_url": "https://www.fna.usda.gov/snap/recipient/eligibility"
+      },
+      {
+        "step_number": 2,
+        "title": "Find your state SNAP agency",
+        "description": "Use the state directory to find the office, website or hotline for the state where you live.",
+        "external_url": "https://www.fna.usda.gov/snap/state-directory"
+      },
+      {
+        "step_number": 3,
+        "title": "Submit your state application",
+        "description": "Apply with your state agency; each state has its own form and process, and an authorized representative can apply for you if named in writing.",
+        "external_url": null
+      },
+      {
+        "step_number": 4,
+        "title": "Complete the interview and verification",
+        "description": "Take part in the eligibility interview and provide proof of the information you reported, usually within the 30-day processing period.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "USDA Food and Nutrition Administration – SNAP Eligibility",
+        "source_url": "https://www.fna.usda.gov/snap/recipient/eligibility",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "USDA FNA – Elderly and disabled special rules",
+        "source_url": "https://www.fna.usda.gov/snap/eligibility/elderly-disabled-special-rules",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: SNAP eligibility page opened in full (stored copy retrieved 2026-12-04; page updated 2026-11-03). The FNA page says it is still being updated for the 2025 law (“Working Families Tax Cuts”), so work-requirement and non-citizen details may be incomplete; re-check before publishing. Non-citizen rules page and state directory were not opened. Income limits and allotments are for Oct 1 2026 to Sep 30 2027 and expire Sept 30 2027. The elderly/disabled special rules page was seen only as an excerpt. required_documents is [] because the page says states ask for verification but lists no specific documents. State records are needed for application forms and state options."
+  },
+  {
+    "benefit": {
+      "title": "Medicaid",
+      "slug": "medicaid",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "healthcare-medical"
+      ],
+      "program_type": "benefit",
+      "summary": "Medicaid is a joint federal and state program that provides health coverage to low-income children, pregnant women, parents, seniors and people with disabilities.",
+      "audience": "Low-income people, including children, pregnant women, parents, adults in states that expanded Medicaid, people 65 or older, and people who are blind or disabled.",
+      "administering_agency": "Centers for Medicare & Medicaid Services (with state Medicaid agencies)",
+      "amount_description": "Health coverage; covered services and costs are set by each state within federal rules.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Federal law requires coverage of certain groups and states may cover others. Income is generally counted with MAGI rules, and people who are 65 or older, blind or disabled are generally assessed using SSI methods. Residency and citizenship or qualified non-citizen status also apply.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through your state Medicaid agency or through the HealthCare.gov Marketplace application; state Medicaid agencies can also be reached through Medicaid.gov.",
+      "official_url": "https://www.medicaid.gov/medicaid/eligibility",
+      "application_url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "A joint program with state variation"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Medicaid and the Children’s Health Insurance Program together provide health coverage to over 77.9 million Americans, according to Medicaid.gov, and Medicaid is described there as the single largest source of health coverage in the United States. Because the program is run jointly, federal law sets the broad rules while each state decides how to run its own program, including what counts as income and resources, who qualifies, which services are covered and what services cost. Some states use their own names, such as Medi-Cal in California or TennCare in Tennessee."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who is covered"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "To take part in Medicaid, states must cover certain groups: low-income families, qualified pregnant women and children, and individuals receiving Supplemental Security Income (SSI) are examples of these mandatory groups. States can add optional groups, such as people receiving home and community-based services and children in foster care who are not otherwise eligible. The Affordable Care Act of 2010 let states expand Medicaid to nearly all low-income Americans under 65. Children’s eligibility rose to at least 133 percent of the federal poverty level in every state, though most cover children at higher levels, and states may extend coverage to adults at or below 133 percent. Most states have expanded to adults, and those that have not may do so at any time."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Some groups do not require the Medicaid agency to determine income at all, because coverage rests on enrollment in another program such as SSI or the breast and cervical cancer treatment program. Children with an adoption assistance agreement under title IV-E are automatically eligible, and young adults who meet the former foster care requirements are eligible at any income."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How income is counted"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Financial eligibility for most children, pregnant women, parents and adults rests on Modified Adjusted Gross Income (MAGI), which looks at taxable income and tax-filing relationships. MAGI is also used for CHIP and for Marketplace premium tax credits and cost-sharing reductions. It does not allow income disregards that vary by state or eligibility group, and it does not include an asset or resource test. People whose eligibility rests on blindness, disability or age 65 and older are exempt from MAGI and are generally assessed using the income methods of the SSI program; a group of states known as 209(b) states use somewhat more restrictive criteria while still largely applying SSI methods. The Medicare Savings Programs, through which Medicaid pays Medicare premiums, deductibles or coinsurance for people who qualify for both programs, also use SSI methods."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Other eligibility rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Beyond income, beneficiaries generally must live in the state where they receive Medicaid and be either U.S. citizens or certain qualified non-citizens, such as lawful permanent residents. Some groups are limited by age, pregnancy or parenting status. States may also run a medically needy program for people with significant health needs whose income is too high otherwise; they can become eligible by spending down the income above the state’s medically needy standard on medical expenses they have no insurance for. Thirty-six states and DC use spend-down programs, either as medically needy programs or as 209(b) states."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "When coverage starts"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Once someone is found eligible, coverage starts on the date of application or the first day of the month of application, and it may reach back up to three months before the application month if the person would have been eligible then. Coverage generally ends at the close of the month in which a person no longer meets the requirements."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Long-term care and other special rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Medicaid.gov lists several related rules for people who need long-term services and supports. Spousal impoverishment protections shield the spouse of an applicant from becoming impoverished. Trusts created with an individual’s funds can be counted as available. Transfers of assets for less than fair market value in the five years before applying can lead to denial of long-term care coverage. States must also recover certain benefit costs from an enrollee’s estate, including nursing facility and home and community-based services, and Medicaid pays only the portion of a cost that a liable third party, such as Medicare or other insurance, does not cover. States can seek waivers to cover groups beyond the traditional ones, and some run state-only programs with no federal funds."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying and appealing"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "To begin, visit HealthCare.gov or select your state on the Medicaid map to be sent to your state’s enrollment portal and contact information, and contact your state for state-specific questions. If you are denied, or the state does not act with reasonable promptness, states must give you the chance to request a fair hearing; each state structures its appeals process, which may be handled by the Medicaid agency, the Exchange or another state agency."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "residency",
+        "condition_description": "Generally must be a resident of the state where you receive Medicaid.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must be a U.S. citizen or certain qualified non-citizen, such as a lawful permanent resident.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Most children, pregnant women, parents and adults are assessed with MAGI income rules, with no asset test; states set the levels, and children are covered to at least 133% of the federal poverty level in every state.",
+        "is_required": true
+      },
+      {
+        "condition_type": "age",
+        "condition_description": "People 65 or older, or who are blind or disabled, are generally assessed using SSI income methods.",
+        "is_required": false
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Some groups are limited by age or by pregnancy or parenting status; mandatory groups include low-income families, qualified pregnant women and children, and people receiving SSI.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Review the federal rules",
+        "description": "Read Medicaid.gov’s eligibility overview to see the groups and income methods.",
+        "external_url": "https://www.medicaid.gov/medicaid/eligibility"
+      },
+      {
+        "step_number": 2,
+        "title": "Find your state program",
+        "description": "Use Medicaid.gov’s state contact information to reach your state Medicaid agency.",
+        "external_url": "https://www.medicaid.gov/about-us/where-can-people-get-help-medicaid-chip"
+      },
+      {
+        "step_number": 3,
+        "title": "Submit an application",
+        "description": "Apply through your state’s enrollment portal or the HealthCare.gov Marketplace application and respond to any requests for information.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Medicaid.gov – Eligibility",
+        "source_url": "https://www.medicaid.gov/medicaid/eligibility",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "Medicaid.gov – Eligibility policy",
+        "source_url": "https://www.medicaid.gov/medicaid/eligibility-policy",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "CMS – Medicaid: Getting Started (publication 11409)",
+        "source_url": "https://www.medicare.gov/media/4966",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "Benefits.gov – Medicaid",
+        "source_url": "https://www.benefits.gov/news/article/497",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: Medicaid.gov eligibility page opened in full (stored copy). Other pages were read as search excerpts. Income limits are state-specific; no dollar limits are stated. The page predates some recent immigration-related law changes, so re-check the non-citizen rule on the live page and on CMS guidance. required_documents is [] (not listed on the page). 77.9 million figure is as stated on the page. State records are needed for application steps and amounts."
+  },
+  {
+    "benefit": {
+      "title": "Supplemental Security Income (SSI)",
+      "slug": "supplemental-security-income-ssi",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "disability-support"
+      ],
+      "program_type": "benefit",
+      "summary": "SSI pays monthly benefits to people who are 65 or older, blind or disabled and who have limited income and resources.",
+      "audience": "People who are 65 or older, blind or disabled with limited income and resources, including children with qualifying disabilities.",
+      "administering_agency": "Social Security Administration",
+      "amount_description": "In 2026 the federal benefit rate is $994 a month for an individual and $1,491 for a couple; countable income reduces the payment.",
+      "payment_frequency": "monthly",
+      "eligibility_summary": "You must be 65 or older, blind or have a qualifying disability, have limited income and resources, be a U.S. citizen, national or qualifying non-citizen, and live in the 50 states, DC or the Northern Mariana Islands.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through the Social Security Administration.",
+      "official_url": "https://www.ssa.gov/ssi",
+      "application_url": "https://www.ssa.gov/apply",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What SSI is"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Supplemental Security Income is a federal program for people with limited income and resources who are 65 or older, blind or disabled. It replaced the older state-run adult assistance programs and set one national standard. SSI is based on financial need, which separates it from Social Security Disability Insurance, a work-history program. SSA says some people qualify for both."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The basic conditions"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "SSA lists the full set of conditions on its eligibility page. You must be aged 65 or older, blind or have a qualifying disability, and have limited income and limited resources. You must be a U.S. citizen or national, or a non-citizen in one of the categories DHS recognizes. You must live in one of the 50 states, DC or the Northern Mariana Islands, and not be absent from them for a full calendar month or 30 consecutive days or more. You cannot be confined to an institution at the government’s expense, and you must apply for any other benefits you may be entitled to, such as pensions or Social Security, give SSA permission to contact financial institutions about your records and file an application."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Blindness and disability"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "SSI uses two definitions. Blindness means central visual acuity of 20/200 or less in your better eye with the best correction, or a visual field limitation where the widest diameter is no greater than 20 degrees; there is no duration requirement for blindness. For an adult, disability means a medically determinable physical or mental impairment that leaves you unable to do any substantial gainful activity and that can be expected to result in death or has lasted, or is expected to last, at least 12 continuous months. A child under 18 may qualify if an impairment causes marked and severe functional limitations and meets the same duration test. SSA’s Compassionate Allowances list speeds up decisions for certain serious conditions, such as some cancers and rare childhood disorders."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Income and resource limits"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "For 2026 the federal benefit rate is $994 a month for an individual and $1,491 for a couple. Countable income reduces the payment, and income includes earnings, Social Security, workers’ compensation, unemployment benefits, pensions, VA benefits and help from friends or relatives, though SSA does not count every item. Since September 30, 2024, food no longer counts in in-kind support and maintenance calculations, so the value of food no longer reduces the SSI payment. Resources are things you own that could be converted to cash for food or shelter, and the limit on countable resources is $2,000 for an individual or child and $3,000 for a couple. If your countable resources exceed the limit at the start of a month, you cannot receive SSI for that month, although in some cases you may receive SSI while trying to sell excess resources. SSA also lists a student earned income exclusion of $2,410 a month and $9,730 a year for 2026."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Non-citizen rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most non-citizens must be in one of seven qualified alien categories, which include lawful permanent residents, refugees and people granted asylum, and must also meet one of several conditions, such as having been on SSI and lawfully in the U.S. on August 22, 1996, having 40 qualifying quarters of earnings, having a military connection, or being within seven years of receiving refugee, asylee or similar status. People who entered on or after August 22, 1996 may not be eligible for the first five years as a lawful permanent resident. SSA’s page also covers certain other groups, including victims of severe human trafficking, certain Iraqi and Afghan special immigrants and certain citizens of the Compact of Free Association states."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Situations that stop payment"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "An unsatisfied felony or arrest warrant for escape, flight to avoid prosecution or confinement, or flight-escape."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Time in prison or jail, for any full calendar month of incarceration."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A full month in a public institution, unless an exception applies such as a public emergency shelter for homelessness."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Giving away or selling a resource for less than it is worth to get under the resource limit, which can cause ineligibility for up to 36 months."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Losing eligible non-citizen status, for example because of an active deportation or removal warrant."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Being outside the United States for a full calendar month or 30 consecutive days or more."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You apply through the Social Security Administration. SSA’s "
+              },
+              {
+                "type": "text",
+                "text": "apply page",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.ssa.gov/apply"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " is the starting point, and SSA also offers a benefit eligibility screening tool for other programs you may qualify for. SSA publications note that you may also be able to receive benefits from the Supplemental Nutrition Assistance Program and Medicaid if you qualify for SSI."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "age",
+        "condition_description": "Must be age 65 or older, or blind, or have a qualifying disability that has lasted or is expected to last at least 12 continuous months or result in death.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Countable income must be below the federal benefit rate ($994 a month for an individual and $1,491 for a couple in 2026); countable income reduces the payment.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Countable resources must be no more than $2,000 for an individual or child and $3,000 for a couple.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "Must live in the 50 states, DC or the Northern Mariana Islands and not be absent for a full calendar month or 30 consecutive days.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must be a U.S. citizen or national, or a non-citizen in a qualifying category who meets a further condition.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must apply for other benefits you may be entitled to and give SSA permission to contact financial institutions.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Review SSI eligibility",
+        "description": "Read SSA’s SSI eligibility requirements for the income, resource, residency and non-citizen rules.",
+        "external_url": "https://www.ssa.gov/ssi/text-eligibility-ussi.htm"
+      },
+      {
+        "step_number": 2,
+        "title": "Gather information about income and resources",
+        "description": "Collect details of your income, bank accounts and other resources, since SSA asks about these.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Apply with SSA",
+        "description": "Start your SSI application through SSA’s apply page and respond to SSA requests.",
+        "external_url": "https://www.ssa.gov/apply"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "SSA – Supplemental Security Income (SSI)",
+        "source_url": "https://www.ssa.gov/ssi",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "SSA – SSI Eligibility Requirements (2026 edition)",
+        "source_url": "https://www.ssa.gov/ssi/text-eligibility-ussi.htm",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "SSA – 2026 Cost-of-Living Adjustment Fact Sheet",
+        "source_url": "https://www.ssa.gov/cola/factsheets/2026.html",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "SSA Office of the Chief Actuary – 2026 SSI Annual Report",
+        "source_url": "https://www.ssa.gov/OACT/ssir/SSI26/III_ProgramDescription.html",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: SSI eligibility page opened in full (2026 edition). The ssa.gov/ssi landing page, COLA fact sheet and SSI annual report were read as excerpts. $994/$1,491 and $2,000/$3,000 confirmed in the COLA fact sheet and the annual report. The apply page was linked but not opened. required_documents is [] because the pages read list none. Noncitizen rules are summarized; the full eligibility page has more detail and recent immigration law changes may apply, so re-check."
+  },
+  {
+    "benefit": {
+      "title": "Housing Choice Voucher Program (Section 8)",
+      "slug": "housing-choice-voucher-section-8",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "housing-rental"
+      ],
+      "program_type": "benefit",
+      "summary": "The Housing Choice Voucher Program helps low-income families, older adults, veterans and people with disabilities afford private-market housing through a rent subsidy paid to the landlord.",
+      "audience": "Low-income families, elderly persons, veterans and people with disabilities.",
+      "administering_agency": "US Department of Housing and Urban Development (administered by local public housing agencies)",
+      "amount_description": "Rent subsidy paid to the landlord; your portion is usually 30% of adjusted monthly income and may be as high as 40%.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Eligibility depends on annual income and family size, with families generally needing to be extremely low-income or very low-income; applicants must be U.S. citizens or eligible non-citizens, and the head of household must have a valid Social Security number.",
+      "required_documents": [
+        "Income paperwork such as pay stubs and bank information",
+        "Paperwork for other public assistance such as SSI or SNAP, if applicable",
+        "Proof of citizenship and Social Security cards"
+      ],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through a local public housing agency; HUD maintains a directory of agencies.",
+      "official_url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+      "application_url": "https://www.hud.gov/contactus/public-housing-contacts",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How the voucher works"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "A Housing Choice Voucher, widely called Section 8, lets a family rent a home on the private market and have part of the rent covered by a subsidy paid directly to the landlord. Participants can choose any eligible unit, from single-family homes and townhouses to apartments. HUD funds the program, and about 2,000 local public housing agencies (PHAs) administer it. The relationship is therefore with your local agency, not with HUD directly."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who qualifies"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "A family’s annual income and size determine eligibility, and HUD says families generally must be extremely low-income or very low-income. HUD publishes income limits by location. Applicants must be U.S. citizens or eligible non-citizens as HUD defines them, and the head of household must have a valid Social Security number. Some crimes may make an applicant ineligible, and HUD’s guidebook chapter on eligibility and denial of assistance explains the details. A HUD fact sheet adds that by law a PHA must give 75 percent of its vouchers to applicants whose incomes do not exceed 30 percent of area median income."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying and waiting"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You apply to a local PHA; HUD’s directory helps find the agencies near you. Because demand is high and waiting lists are long, HUD says you may need to apply to several lists. You do not have to live in the jurisdiction where you apply, although a PHA may require a family that lived elsewhere at the time of application to live in its jurisdiction for the first 12 months of assistance. Documents vary by agency but typically include income paperwork such as pay stubs, bank information, proof of other public assistance, proof of citizenship and Social Security cards."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you are found eligible, your name is typically placed on a waiting list. Your place depends on the number of vouchers available, when you applied and any selection preferences you indicated, such as veteran or disabled. Keep the PHA informed of changes to your address, phone number or household size, since failing to do so may get you removed from the list. When your name comes up, the agency verifies your documents and income, you attend a voucher orientation, and a voucher may be issued with a search period of 60 to 120 days set by the PHA. HUD says families have at least 60 days to search and can ask for an extension."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Finding a unit"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The search is the family’s responsibility, and vouchers expire. When you find a home you complete a Request for Tenancy Approval with the landlord. The PHA then inspects the unit to confirm it meets health and safety standards and decides whether the rent is reasonable compared with similar unassisted units, and it may negotiate with the landlord. Once rent is agreed, you, the landlord and the PHA sign the tenancy documents. Inspections happen at the start and then periodically, usually every one to two years, with special inspections after complaints; safety problems must be fixed within 24 hours and other problems typically within 30 days."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What you pay"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The PHA works out your Family Rent Portion, also called the Total Tenant Payment, which is usually 30 percent of adjusted monthly income but can reach 40 percent. The PHA also sets a payment standard, the most it can pay toward rent and utilities for a unit of a given size, and it pays a housing assistance payment equal to the payment standard minus your portion, directly to the landlord. The payment standard is not a rent limit: you can choose a pricier unit but pay the difference. A minimum rent of $25 to $50 applies, and a family that cannot afford it can request a hardship exemption, which the PHA must grant temporarily starting the month after the request while it reviews the case."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Keeping the voucher"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Family obligations include following the lease and program rules, living in the unit as a primary residence, letting inspectors in, reporting changes in income and household members and plans to move, and completing an annual recertification. You can move with your voucher under portability rules, though families who did not live in the PHA’s area when they applied must lease inside that area for the first twelve months. For disputes, HUD describes a grievance process with a written request for an informal review or hearing, typically within 10 to 14 days of the PHA’s notice, and it points to protections for survivors of domestic violence and rules against source-of-income discrimination."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Annual income and family size must fall within HUD limits for your area; families generally must be extremely low-income or very low-income.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Applicants must be U.S. citizens or eligible non-citizens as HUD defines them.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "The head of household must have a valid Social Security number.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Some crimes may make an applicant ineligible under HUD guidance.",
+        "is_required": false
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "Each PHA keeps a waiting list and may apply selection preferences such as veteran or disabled status.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check HUD income limits",
+        "description": "Look up HUD income limits for your location to see whether your income qualifies.",
+        "external_url": "https://www.huduser.gov/portal/datasets/il/il2024/select_Geography.odn"
+      },
+      {
+        "step_number": 2,
+        "title": "Find local housing agencies",
+        "description": "Use HUD’s Public Housing Agency Directory to find the agencies you can apply to; consider applying to more than one.",
+        "external_url": "https://www.hud.gov/contactus/public-housing-contacts"
+      },
+      {
+        "step_number": 3,
+        "title": "Gather documents and apply",
+        "description": "Collect income paperwork, bank information, proof of citizenship and Social Security cards, and submit the PHA’s application.",
+        "external_url": null
+      },
+      {
+        "step_number": 4,
+        "title": "Wait for the voucher and orientation",
+        "description": "When your name reaches the top of the waiting list, attend the voucher orientation and then begin your housing search.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "HUD – Housing Choice Voucher Tenants",
+        "source_url": "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "HUD – Housing Choice Vouchers Fact Sheet",
+        "source_url": "https://hud.gov/topics/housing_choice_voucher_program_section_8",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: HUD tenants page opened in full (stored copy 2026-12-04). The 75%/30% area median income rule comes from a HUD fact sheet excerpt, not an opened page. The Section 8 topic page returned empty. Income-limit tables are year-specific and not stated; the link given on the page points to 2024 data, so use HUD’s current page. Federal law on immigration status for housing aid may have changed recently; confirm the current citizenship rule on HUD’s live page."
+  },
+  {
+    "benefit": {
+      "title": "Low Income Home Energy Assistance Program (LIHEAP)",
+      "slug": "low-income-home-energy-assistance-program-liheap",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "utility-energy"
+      ],
+      "program_type": "benefit",
+      "summary": "LIHEAP helps low-income households pay heating and cooling bills and gives crisis assistance; states, tribes and territories run the application process.",
+      "audience": "Low-income households that struggle to pay energy bills, with priority set by each state.",
+      "administering_agency": "US Department of Health and Human Services (Administration for Children and Families, Office of Community Services)",
+      "amount_description": "Varies by state, household income, household size and energy costs; each grantee sets its own benefit amounts.",
+      "payment_frequency": null,
+      "eligibility_summary": "Federal rules cap state income limits at the greater of 150% of the federal poverty guidelines or 60% of state median income, with a floor of 110% of poverty; each state sets its own limit within that range.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through your state, tribal or territory LIHEAP office or its local intake provider.",
+      "official_url": "https://acf.gov/ocs/programs/liheap",
+      "application_url": null,
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 60,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "A block grant that reaches you through your state"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Low Income Home Energy Assistance Program is a federal block grant that helps households with low incomes keep their homes at safe temperatures. States, federally recognized tribes and tribal organizations, including Alaska native villages, and territories apply for direct LIHEAP awards and then provide assistance to households in need. That structure explains why the federal pages describe the program but send you elsewhere to apply: the application, the benefit amount and the deadlines belong to your state, tribal or territory program."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What it can pay for"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most states use LIHEAP to help with energy bills for heating or cooling and offer extra help in an energy crisis, and a number also offer weatherization services. The fact sheet from the Office of Community Services lists the assistance types as heating, cooling, crisis and weatherization help. Grant recipients must provide crisis energy assistance through at least March 15, and they have the option to provide home cooling, weatherization, or low-cost repairs or replacements of home energy equipment. Funds can be used for heating or cooling costs, and up to 15 percent of a grantee’s funding, or 25 percent with a waiver, can go to weatherization."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "For a sense of scale, ACF’s fiscal year 2023 figures show about 751 thousand households receiving cooling assistance, 106 thousand receiving summer crisis assistance and 50 thousand receiving weatherization assistance."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who qualifies"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Each grantee sets its own income eligibility within a federal range. A state may not set its limit above the greater of 150 percent of the federal poverty guidelines or 60 percent of state median income, and it may not set it below 110 percent of the federal poverty guidelines. Within that range grantees also decide benefit amounts, which they build from household income, household size and energy costs. Because the cap is a ceiling and not a guarantee, a household that meets the federal range may still need to meet the state’s own application rules and priorities."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Where to apply"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The ACF page and its FAQ for consumers direct you to a local office search tool to find the intake provider near you, and ACF publishes a directory of state and territory LIHEAP contacts. Start there to learn the state’s income limits, application dates and documents, and whether it offers cooling, crisis or weatherization help."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Rules behind the program"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "LIHEAP runs under the Low Income Home Energy Assistance Act and federal regulations at 45 CFR Part 96, Subpart H. Grantees must submit an annual plan to HHS that sets out eligibility criteria and how the program will run, which is why details differ between states. ACF’s policy guidance library contains action transmittals, information memoranda and Dear Colleague notices for people who want the technical rules."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Household income must meet the grantee’s limit, which may not exceed the greater of 150% of the federal poverty guidelines or 60% of state median income and may not be below 110% of poverty.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "You apply through the state, tribe or territory that runs the LIHEAP program covering where you live.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Benefit amounts depend on household income, household size and energy costs, as set by each grantee.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Find your LIHEAP office",
+        "description": "Use ACF’s LIHEAP page and its local office search to find your state, tribal or territory program and local intake provider.",
+        "external_url": "https://acf.gov/ocs/programs/liheap"
+      },
+      {
+        "step_number": 2,
+        "title": "Check your program’s rules",
+        "description": "Ask for the income limit, benefit types offered (heating, cooling, crisis, weatherization) and the application period.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Submit your application",
+        "description": "Apply through the local intake provider in the way it directs, with the documents it requests.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "ACF Office of Community Services – LIHEAP",
+        "source_url": "https://acf.gov/ocs/programs/liheap",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "ACF – LIHEAP Fact Sheet",
+        "source_url": "https://acf.gov/ocs/fact-sheet/liheap-fact-sheet",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "ACF – LIHEAP FAQs for Consumers",
+        "source_url": "https://acf.gov/ocs/faq/liheap-faqs-consumers",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: all ACF LIHEAP pages were read as search excerpts only (the acf.gov/ocs/programs/liheap page returned a short excerpt); re-open them before publishing. The fiscal-year 2023 figures come from the fact sheet and are not current. Applications and dates are state-specific, so create state records. The “local office search tool” URL was not available, so application_url is null. LIHWAP (water) and DOE Weatherization are separate and not covered."
+  },
+  {
+    "benefit": {
+      "title": "Federal Pell Grant",
+      "slug": "federal-pell-grant",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "education-student"
+      ],
+      "program_type": "grant",
+      "summary": "A Federal Pell Grant helps eligible undergraduate students with financial need pay for college, career school or trade school and generally does not have to be repaid.",
+      "audience": "Undergraduate students with financial need who have not earned a bachelor’s, graduate or professional degree.",
+      "administering_agency": "US Department of Education (Federal Student Aid)",
+      "amount_description": "The maximum Pell Grant for the 2026–27 award year is $7,395; some students may receive up to 150% of their yearly award through year-round Pell.",
+      "payment_frequency": "annual",
+      "eligibility_summary": "Eligibility depends on financial need calculated from the FAFSA, undergraduate status and a lifetime limit of about six years.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Complete the Free Application for Federal Student Aid (FAFSA) each year; your school determines your award.",
+      "official_url": "https://studentaid.gov/articles/dont-miss-out-on-pell-grants/",
+      "application_url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 60,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What the grant is"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "A Federal Pell Grant helps pay for school at eligible two-year community colleges, career schools, trade schools, online schools and four-year colleges. Federal Student Aid describes it as typically awarded to undergraduate students who display exceptional financial need. Unlike federal student loans, it does not have to be paid back except under certain circumstances. The program began in 1972 and is described as the single largest source of grant aid for college, career school and trade school."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How much you can receive"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The federal government updates the maximum award each year. For the 2026–27 award year, July 1, 2026 through June 30, 2027, the maximum is $7,395, and the 2027–28 maximum will be announced in early 2027. Your actual award depends on your own FAFSA information, and your school decides the amount. Some students can receive up to 150 percent of their yearly award, often called year-round Pell, if they attend an additional term in the same award year. In Federal Student Aid’s example, a student with a $3,000 award would likely get $1,500 in each of fall and spring and might qualify for up to $1,500 more in summer. The Department of Education’s Dear Colleague letter for 2026–27 confirms the $7,395 maximum and the 150 percent rule, and notes that Congress could change the award level, in which case revised amounts will be published."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who is eligible"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Any undergraduate student, regardless of age, who has not earned a bachelor’s, graduate or professional degree may be eligible if they have financial need and meet the program’s basic requirements. People confined in a federal or state facility may be eligible if they are enrolled in an approved prison education program. Financial need rests on more than income: the federal government also considers family size, tax filing status and the federal poverty guidelines. The Student Aid Index (SAI) calculated from the FAFSA helps determine eligibility, and you are considered for a Pell Grant automatically when you complete the form."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Lifetime limit"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "A student can receive Pell Grants for about six years in total, which equals 12 full-time semesters, and the years do not have to be consecutive. The Dear Colleague letter ties the limit to section 401(d)(5) of the Higher Education Act. A student who leaves school and returns years later may still qualify if they have eligibility left."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How to apply"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "There is no separate Pell application. You complete the "
+              },
+              {
+                "type": "text",
+                "text": "FAFSA form",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://studentaid.gov/h/apply-for-aid/fafsa"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": " each year, which is always free, and the Department of Education and the schools you list calculate your financial need. If you are unsure you qualify, Federal Student Aid advises submitting the FAFSA anyway, because it will not give any aid if you do not. The Federal Student Aid Estimator can give you an estimate before you apply, and your school’s financial aid office or the FAFSA help page can help with questions. Aid offers arrive from the schools that accept you."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "other",
+        "condition_description": "Must be an undergraduate student who has not earned a bachelor’s, graduate or professional degree (with limited exceptions such as certain teacher certification programs).",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Must demonstrate financial need based on the Student Aid Index calculated from the FAFSA, which considers family size, tax filing status and poverty guidelines.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Lifetime eligibility is limited to about six years, the equivalent of 12 full-time semesters.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Must complete the FAFSA each year you want to be considered.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Estimate your aid",
+        "description": "Use the Federal Student Aid Estimator to see roughly how much Pell Grant funding you may qualify for.",
+        "external_url": "https://studentaid.gov/aid-estimator"
+      },
+      {
+        "step_number": 2,
+        "title": "Complete the FAFSA",
+        "description": "Fill out the free FAFSA form for each award year and list the schools you are considering.",
+        "external_url": "https://studentaid.gov/h/apply-for-aid/fafsa"
+      },
+      {
+        "step_number": 3,
+        "title": "Review your aid offers",
+        "description": "Check the Pell Grant award on your FAFSA Submission Summary and in the offers you receive from your schools.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Federal Student Aid – Don’t Miss Out on Federal Pell Grants",
+        "source_url": "https://studentaid.gov/articles/dont-miss-out-on-pell-grants/",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "Federal Student Aid – 2026–27 Pell Grant Maximum and Minimum Award Amounts (GEN-26-01)",
+        "source_url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+        "source_type": "government",
+        "published_date": "2026-01-30",
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: the StudentAid.gov article was opened in full (stored copy 2026-12-05); the Dear Colleague letter was read as an excerpt. The Pell program page (studentaid.gov/understand-aid/types/grants/pell) is linked but was not opened, so it may carry additional details such as the minimum award; a minimum of $740 appears only on a non-government document and is not stated. A 2025 law reportedly set a maximum Student Aid Index for Pell eligibility starting 2026–27; I could not confirm this on an official page, so it is not stated. Pell Grants are typically a one-time award per award year, so payment_frequency is annual."
+  },
+  {
+    "benefit": {
+      "title": "Children’s Health Insurance Program (CHIP)",
+      "slug": "childrens-health-insurance-program-chip",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "healthcare-medical",
+        "family-childcare"
+      ],
+      "program_type": "benefit",
+      "summary": "CHIP provides low-cost or free health coverage to uninsured children in families with incomes too high for Medicaid; some states also cover pregnant women.",
+      "audience": "Uninsured children and teens under 19, and in some states pregnant women, in families with incomes above Medicaid limits.",
+      "administering_agency": "Centers for Medicare & Medicaid Services (with state agencies)",
+      "amount_description": "Health coverage; states may charge modest premiums or cost-sharing, which vary by state and income.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Children must be under 19, uninsured, U.S. citizens or meet immigration requirements, and residents of the state; state income rules vary.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply any time through HealthCare.gov or directly with your state Medicaid or CHIP agency; online, phone, mail or in person options exist.",
+      "official_url": "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+      "application_url": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Coverage for children above the Medicaid line"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Children’s Health Insurance Program covers medical and dental care for uninsured children and teens up to age 19 whose families earn too much to qualify for Medicaid. HealthCare.gov says that in certain states CHIP also covers pregnant women, and that each state offers CHIP and works closely with its Medicaid program. CHIP is a federal-state partnership, so details such as income cutoffs and costs are decided by each state."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who qualifies"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Medicaid.gov’s description of targeted low-income children lists four basics: the child must be under 19, uninsured (determined ineligible for Medicaid and not covered through a group health plan or creditable insurance), a U.S. citizen or meet immigration requirements, and a resident of the state. The program is not an adults’ program in general, although some states cover pregnant women. Federal rules require Medicaid or CHIP coverage of children under 19 up to at least 200 percent of the federal poverty level in each state, and Medicaid coverage of pregnant women up to at least 185 percent, and many states go higher. Financial eligibility is determined with MAGI rules, the same method used for Medicaid and Marketplace tax credits."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "HealthCare.gov carries a notice that, because of a law change, only certain immigration statuses are now eligible for these programs, so families with immigrant members should read the current notice and their state’s rules."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What families pay"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Many families get free coverage, and others pay modest amounts depending on income and state rules. States may require premiums or cost-sharing, and Medicaid.gov explains that a hardship exemption applies when a family’s annual premiums and cost-sharing would exceed five percent of income. Out-of-pocket costs cannot be imposed on preventive services for children, emergency services, family planning or pregnancy-related services."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "There is no special enrollment period for Medicaid or CHIP, so you can apply any time. You can apply online, by phone, by mail or in person, either through the HealthCare.gov application or directly with your state’s Medicaid or CHIP agency. If you apply to your state agency for Medicaid, the agency also checks whether your children qualify for CHIP, and if they do you do not need to buy a plan to cover them. If you use the Marketplace and someone qualifies, the Marketplace sends the information to the state agency. InsureKidsNow.gov and its phone line, 1-877-KIDS-NOW (1-877-543-7669), can point you to your state’s program, and some states offer 12-month continuous eligibility for children."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "age",
+        "condition_description": "The child must be under 19 years of age.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "The child must be uninsured: determined ineligible for Medicaid and not covered through a group health plan or creditable health insurance.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "The child must be a U.S. citizen or meet the program’s immigration requirements, which changed under a recent law.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "The child must be a resident of the state where coverage is sought.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Income is assessed with MAGI rules and varies by state, with Medicaid or CHIP covering children up to at least 200% of the federal poverty level in every state.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check your state’s rules",
+        "description": "Use Medicaid.gov, InsureKidsNow.gov or HealthCare.gov to find your state’s CHIP income levels and program name.",
+        "external_url": "https://www.insurekidsnow.gov/find-coverage-your-family/frequently-asked-questions"
+      },
+      {
+        "step_number": 2,
+        "title": "Choose where to apply",
+        "description": "Apply through the HealthCare.gov application or directly with your state’s Medicaid or CHIP agency; there is no special enrollment period.",
+        "external_url": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/"
+      },
+      {
+        "step_number": 3,
+        "title": "Submit the application",
+        "description": "Complete the application online, by phone, by mail or in person and respond to any follow-up from the state agency.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "Medicaid.gov – CHIP eligibility and enrollment",
+        "source_url": "https://www.medicaid.gov/chip/chip-eligibility-enrollment",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "HealthCare.gov – Children’s Health Insurance Program",
+        "source_url": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "InsureKidsNow.gov – Frequently asked questions",
+        "source_url": "https://www.insurekidsnow.gov/find-coverage-your-family/frequently-asked-questions",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "CMS – CHIP fact sheet",
+        "source_url": "https://www.cms.gov/files/document/chip-fact-sheet.pdf",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: all CHIP pages were read as search excerpts only; none was opened in full, so re-open them before publishing. The 200% and 185% federal minimums are from the Medicaid.gov excerpt. The HealthCare.gov immigration notice is summarized as a warning only; read its exact wording. InsureKidsNow.gov FAQ includes income figures for a family of four ($80,000 in that excerpt, $60,000 in an older CMS fact sheet), which conflict, so no dollar figure is stated. required_documents is [] (not listed)."
+  },
+  {
+    "benefit": {
+      "title": "National School Lunch Program (NSLP)",
+      "slug": "national-school-lunch-program-nslp",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "food-nutrition",
+        "family-childcare"
+      ],
+      "program_type": "benefit",
+      "summary": "The National School Lunch Program provides free and reduced-price lunches to eligible children at participating schools.",
+      "audience": "Children whose households meet federal income guidelines or automatically qualify through other programs, enrolled at participating schools.",
+      "administering_agency": "US Department of Agriculture (Food and Nutrition Administration)",
+      "amount_description": "Free or reduced-price school meals; eligibility is set at 130% of the federal poverty guidelines for free meals and 185% for reduced-price meals.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Households earning at or below the Income Eligibility Guidelines can apply through their school or district; participation in SNAP, TANF and certain other programs provides automatic eligibility.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Contact your school or school district to complete a school meal application; applications are reviewed locally.",
+      "official_url": "https://www.fna.usda.gov/nslp/household",
+      "application_url": null,
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 60,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Free and reduced-price lunches"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The National School Lunch Program makes lunches available at participating schools, and families whose income is low enough can receive them free or at a reduced price. USDA’s page for families and caregivers, updated in May 2026, explains that if you earn at or below the current Income Eligibility Guidelines you are encouraged to contact your school or district to fill out a school meal application. Local school or district officials review applications before they grant benefits, so the program is handled at the school level."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Automatic eligibility"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Some households do not need to prove income. USDA says that if you receive Supplemental Nutrition Assistance Program benefits, all of your children who attend school automatically qualify for free school meals, and participation in other federal assistance programs, including TANF, also provides automatic eligibility. Contact your school to find out whether you still need to submit an application. If you are eligible for unemployment compensation or WIC, you may also be eligible for free or reduced-price meals, and state workforce agencies are asked to tell households seeking unemployment benefits about school meals."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Income guidelines for 2026–27"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Income Eligibility Guidelines for July 1, 2026 through June 30, 2027 were published in a Federal Register notice on April 9, 2026. USDA sets the free-meal limit by multiplying the 2026 federal poverty guidelines by 1.30 and the reduced-price limit by 1.85, rounding up to the next dollar, and states the limits by household size for annual, monthly, twice-monthly, every-two-weeks and weekly income. The notice says the figure for a family of four in the 48 contiguous states, DC, Guam and the territories rose 2.6 percent from the prior year. The chart itself is in the notice, so check it for your household size."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "For these guidelines, income means income before deductions such as income and Social Security taxes, insurance premiums and charitable contributions. It includes wages, salary and commissions, net self-employment income, Social Security, interest and dividends, net rental income, public assistance, unemployment compensation, retirement and veterans payments, alimony and child support, regular contributions from people outside the household, net royalties and other cash income."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying"
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "attrs": {
+              "start": 1
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Check the current Income Eligibility Guidelines for your household size."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Contact your school or school district to ask where to get the meal application, and whether your children are already approved through SNAP, TANF or another program."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Complete the application and return it to the school or district; an adult household member signs it."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "USDA also publishes a prototype household application and a flyer that encourages families to apply, but it states that the electronic prototype is not for direct household use and that families should contact the school to find where to access their application."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Related programs"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The same Income Eligibility Guidelines are used for the School Breakfast Program, the Special Milk Program, the Child and Adult Care Food Program, the Summer Food Service Program and Summer EBT, so approval for one can point to benefits in others. Each of those programs has its own USDA page."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "income",
+        "condition_description": "Household income must be at or below the Income Eligibility Guidelines: 130% of the federal poverty guidelines for free meals and 185% for reduced-price meals.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Children in households that receive SNAP, and households in other programs such as TANF, automatically qualify for free meals; the school can say whether an application is still needed.",
+        "is_required": false
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "The child must attend a school or institution that participates in the National School Lunch Program.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Applications are reviewed by local school or district officials, and an adult household member must sign the application.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check the income guidelines",
+        "description": "Look up USDA’s Income Eligibility Guidelines for the school year and your household size.",
+        "external_url": "https://www.fna.usda.gov/schoolmeals/fr-040926"
+      },
+      {
+        "step_number": 2,
+        "title": "Ask your school or district",
+        "description": "Contact your school or district to find where to get the application and whether your children are already approved through SNAP or another program.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Submit the school meal application",
+        "description": "Complete the application, have an adult household member sign it and return it to the school or school nutrition office.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "USDA Food and Nutrition Administration – NSLP Families/Caregivers",
+        "source_url": "https://www.fna.usda.gov/nslp/household",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "USDA FNA – Child Nutrition Programs: Income Eligibility Guidelines (2026–2027)",
+        "source_url": "https://www.fna.usda.gov/schoolmeals/fr-040926",
+        "source_type": "government",
+        "published_date": "2026-04-09",
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: both USDA pages opened in full (stored copies). The dollar guideline table sits in the Federal Register notice (federalregister.gov/d/2026-06842), which I did not open, so no dollar limits are stated. State education pages quote the 2025–26 table; they were not used. The NSLP landing page (fna.usda.gov/nslp) was not opened. Guidelines expire June 30, 2027."
+  },
+  {
+    "benefit": {
+      "title": "Child Care and Development Fund (CCDF)",
+      "slug": "child-care-and-development-fund-ccdf",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "family-childcare"
+      ],
+      "program_type": "benefit",
+      "summary": "The Child Care and Development Fund provides funding to states, territories and tribes to help families with low incomes pay for child care so parents can work or attend school or training.",
+      "audience": "Families with low incomes whose parents are working or in education or training and who have children under 13 (or under 19 with a disability).",
+      "administering_agency": "US Department of Health and Human Services (Administration for Children and Families, Office of Child Care)",
+      "amount_description": "Subsidy for child care; copayments and payment rates are set by each state, territory or tribe.",
+      "payment_frequency": "ongoing",
+      "eligibility_summary": "Federal rules set the outer limits: children generally under 13, parents working or in education or training, and family income at or below 85% of state median income.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "Apply through your state, territory or tribal child care subsidy program, which has its own name and application.",
+      "official_url": "https://acf.gov/occ/fact-sheet",
+      "application_url": null,
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How CCDF reaches families"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Child Care and Development Fund is the main federal source of funding to help families pay for child care. ACF’s Office of Child Care (OCC) awards the money to state lead agencies, territories and tribes, and they use it to run child care subsidy programs for families with low incomes. Families therefore never apply to the federal government. They apply to a state program under a state name, such as Alabama’s Child Care Subsidy Program, Alaska’s PASS (Parents Achieving Self Sufficiency) or Arizona’s CCAP (Child Care Assistance Program), according to a 2026 policy brief."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Federal eligibility rules"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Federal rules set the outer limits that states work within. The child must be under age 13, or under age 19 if the child has a disability or is in foster care. The child’s parents must be working, searching for work, or taking part in education or training activities. And family income may not exceed 85 percent of the state median income for a family of the same size. The Congressional Research Service adds that family assets cannot exceed $1 million. States may set stricter limits, and ACF notes that lead agencies have flexibility in how they put these rules into practice, so many states use lower income cutoffs or prioritize some families."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "ACF publishes a table of family income eligibility levels by state, showing for each state the eligibility as a percentage of state median income and the monthly income threshold for a family of three. That table is the quickest way to compare your state against the federal ceiling."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The 2024 rule and later changes"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "A 2024 CCDF final rule updated the regulations at 45 CFR Part 98 to help working families afford child care and to support quality and accessibility. OCC’s fact sheet on the rule describes steps such as requiring states and territories to post consumer education information online. Check ACF’s current guidance on which provisions remain in force."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Applying"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Start by finding your state or tribal subsidy program. The ACF Office of Child Care can be reached at (202) 690-5600. Ask your program for its income limit, its priorities, its waiting list or enrollment status, the documents it needs to verify work or school and income, and the copayment you would owe. Then submit the application as the program directs. Programs may serve families on a waiting list when demand exceeds funding."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "age",
+        "condition_description": "The child must be under age 13, or under age 19 if the child has a disability or is in foster care.",
+        "is_required": true
+      },
+      {
+        "condition_type": "employment",
+        "condition_description": "The child’s parents must be working, looking for work, or taking part in education or training activities.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "Family income must be at or below 85% of the state median income for a family of the same size; states may set lower limits.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Family assets must not exceed $1 million under federal rules.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "You apply through the state, territory or tribe that runs the subsidy program where you live.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Find your state or tribal program",
+        "description": "Look for your state’s child care subsidy program, which may have its own name; ACF’s Office of Child Care can help at (202) 690-5600.",
+        "external_url": "https://acf.gov/occ/fact-sheet"
+      },
+      {
+        "step_number": 2,
+        "title": "Check your state’s income limit",
+        "description": "Use ACF’s table of family income eligibility levels by state to compare your income with your state’s threshold.",
+        "external_url": "https://acf.gov/sites/default/files/documents/occ/CCDF-Family-Income-Eligibility-Levels-by-State.pdf"
+      },
+      {
+        "step_number": 3,
+        "title": "Submit your state application",
+        "description": "Apply with the state or tribal program with documents showing work, school or training and income, and ask about waiting lists and copayments.",
+        "external_url": null
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "ACF Office of Child Care – OCC Fact Sheet",
+        "source_url": "https://acf.gov/occ/fact-sheet",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "ACF – CCDF Family Income Eligibility Levels by State",
+        "source_url": "https://acf.gov/sites/default/files/documents/occ/CCDF-Family-Income-Eligibility-Levels-by-State.pdf",
+        "source_type": "government",
+        "published_date": "2025-01-01",
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "ASPE (HHS) – CCDF eligibility and receipt (FY22)",
+        "source_url": "https://aspe.hhs.gov/sites/default/files/documents/423242373901e0901d36fc56c3d55a21/CCDF%20Eligibility%20and%20Receipt_FY22.pdf",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "Congressional Research Service – Child Care and Development Fund (R47312)",
+        "source_url": "https://www.congress.gov/crs-product/R47312",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: all pages were read as search excerpts only; the OCC fact sheet page returned almost no text in my copy. The 85% of state median income, age under 13/19 and $1 million asset rules come from ASPE and CRS excerpts (older fiscal years), not from a current ACF page; re-verify on acf.gov before publishing. The 2024 final rule’s current status was not checked, and it may have been changed. State program names come from a non-government 2026 brief (Zero to Three) and are given only as examples; confirm each on the state’s official site. Create state records for amounts and application steps."
+  },
+  {
+    "benefit": {
+      "title": "Child Tax Credit and Credit for Other Dependents",
+      "slug": "child-tax-credit-ctc",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "tax-credits-rebates",
+        "family-childcare"
+      ],
+      "program_type": "benefit",
+      "summary": "The Child Tax Credit reduces federal tax for families with qualifying children, and part of it, the Additional Child Tax Credit, can be refundable.",
+      "audience": "Taxpayers with qualifying children under 17, and, through a smaller credit, taxpayers with other dependents.",
+      "administering_agency": "Internal Revenue Service",
+      "amount_description": "Up to $2,200 per qualifying child; the refundable Additional Child Tax Credit is up to $1,700 per qualifying child. The Credit for Other Dependents is up to $500 per dependent.",
+      "payment_frequency": "annual",
+      "eligibility_summary": "You and each qualifying child must have a Social Security number valid for employment, and the child must meet age, relationship, support, residency and citizenship tests. The full credit applies at income up to $200,000 ($400,000 joint).",
+      "required_documents": [],
+      "processing_time": "The IRS cannot issue refunds that include the EITC or the Additional Child Tax Credit before mid-February.",
+      "application_deadline": null,
+      "application_method": "Claim the credit on your federal income tax return using Schedule 8812; free tax preparation help is available.",
+      "official_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "application_url": "https://www.irs.gov/forms-pubs/about-schedule-8812-form-1040",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Three credits in one page"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The IRS page on the Child Tax Credit actually explains three related tax breaks. The Child Tax Credit (CTC) is non-refundable, meaning it reduces the tax you owe. The Additional Child Tax Credit (ACTC) is the refundable part of the CTC, which lets certain people receive a refund when the CTC is larger than their tax. The Credit for Other Dependents (ODC) is a non-refundable credit for dependents who do not qualify for the CTC or ACTC. You may be able to claim them even if you do not normally file a tax return."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The Social Security number rule"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Before looking at amounts, check the number requirement, which is the first thing the IRS lists. To qualify for the CTC, you or your spouse if filing jointly and each qualifying child must have a Social Security number that is valid for employment in the United States and issued before the due date of the return, including extensions."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who counts as a qualifying child"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "For tax year 2026 the IRS says a child generally must be under 17 at the end of the year; be your son, daughter, stepchild, eligible foster child, sibling or step- or half-sibling, or a descendant of one of these, such as a grandchild, niece or nephew; not provide more than half of their own support; have lived with you for more than half the year; be claimed as your dependent; not file a joint return, except to claim a refund of tax withheld; and be a U.S. citizen, U.S. national or U.S. resident alien."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What the credit is worth"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The CTC is worth up to $2,200 per qualifying child. If you owe little or no federal income tax, you may qualify for the ACTC, up to $1,700 per qualifying child depending on income. You generally need earned income of at least $2,500 to qualify for the ACTC, although families with three or more qualifying children may qualify even with less. You get the full credit for each child if you meet all the eligibility factors and your annual income is not more than $200,000, or $400,000 for a joint return; higher-income parents may still claim a partial credit."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Credit for Other Dependents"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you do not meet the CTC criteria, you may qualify for the ODC for a child or other dependent who is claimed as a dependent on your return, is a U.S. citizen, national or resident alien, and has a Social Security number, an Individual Taxpayer Identification Number or an Adoption Taxpayer Identification Number. The maximum is $500 per dependent, and it starts to shrink when adjusted gross income exceeds $200,000, or $400,000 for joint filers."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "How to claim"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The IRS recommends starting with its Interactive Tax Assistant to see whether you qualify. If you do, list your children and other dependents on Form 1040 and attach a completed Schedule 8812. If you are claiming the ACTC you may also have to complete Schedule 3-A, Federal Public Benefit. Free tax preparation help is available, and the IRS has pages for choosing a tax professional and gathering your documents."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Refund timing and problems"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you claimed the Earned Income Tax Credit or the ACTC, the IRS cannot issue those refunds before mid-February, and this applies to the entire refund, even the portion unrelated to the credits. The IRS points to its refund tracker, app and hotline in mid-to-late February for a personal refund date. If the IRS audits or denies a claim, it has pages explaining how to respond to a letter and what to do after a denial, and it lists common CTC, ACTC and ODC errors to avoid. If you qualify for the CTC you may also qualify for the Child and Dependent Care Credit, the Earned Income Tax Credit, the Adoption Credit or education credits."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "other",
+        "condition_description": "You or your spouse if filing jointly, and each qualifying child, must have a Social Security number valid for employment issued before the return due date (including extensions).",
+        "is_required": true
+      },
+      {
+        "condition_type": "age",
+        "condition_description": "A qualifying child must be under 17 at the end of the tax year.",
+        "is_required": true
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "The child must be your son, daughter, stepchild, eligible foster child, sibling or step- or half-sibling, or a descendant of one of these, who lived with you for more than half the year and is claimed as your dependent.",
+        "is_required": true
+      },
+      {
+        "condition_type": "income",
+        "condition_description": "The full credit applies at income up to $200,000 ($400,000 joint); higher incomes get a partial credit, and the ACTC generally requires earned income of at least $2,500.",
+        "is_required": true
+      },
+      {
+        "condition_type": "residency",
+        "condition_description": "The child must be a U.S. citizen, U.S. national or U.S. resident alien.",
+        "is_required": true
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Check whether you qualify",
+        "description": "Use the IRS Interactive Tax Assistant to see whether you can claim the CTC, ACTC or ODC.",
+        "external_url": "https://www.irs.gov/help/ita/does-my-childdependent-qualify-for-the-child-tax-credit-or-the-credit-for-other-dependents"
+      },
+      {
+        "step_number": 2,
+        "title": "Confirm Social Security numbers",
+        "description": "Make sure you, your spouse if filing jointly, and each qualifying child have valid Social Security numbers for the credit.",
+        "external_url": null
+      },
+      {
+        "step_number": 3,
+        "title": "Complete Schedule 8812",
+        "description": "Fill out Schedule 8812 and, if claiming the ACTC, Schedule 3-A (Federal Public Benefit) if required.",
+        "external_url": "https://www.irs.gov/forms-pubs/about-schedule-8812-form-1040"
+      },
+      {
+        "step_number": 4,
+        "title": "File your tax return",
+        "description": "List your dependents on Form 1040 and attach the schedules when you file your federal return.",
+        "external_url": "https://www.irs.gov/forms-pubs/about-form-1040"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "IRS – Child Tax Credit and Credit for Other Dependents",
+        "source_url": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "IRS – Child Tax Credit (ctc)",
+        "source_url": "https://www.irs.gov/ctc",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: the IRS page was opened in full (last reviewed 18-Nov-2026). Non-government sources (Kiplinger, TurboTax, CBPP) mention a $2,300 / $1,800 amount for tax year 2027 and a SSN requirement change; they were not used, but the 2027 figures may change the credit for later years. The $2,500 earned-income rule and amounts are as shown on the IRS page for the current filing season. Filing deadline is not on the page, so application_deadline is null."
+  },
+  {
+    "benefit": {
+      "title": "VA Disability Compensation",
+      "slug": "va-disability-compensation",
+      "country_code": "US",
+      "regions": [],
+      "categories": [
+        "disability-support"
+      ],
+      "program_type": "benefit",
+      "summary": "VA disability compensation provides tax-free monthly payments to Veterans for service-connected conditions.",
+      "audience": "Veterans with an illness or injury caused or made worse by active military service.",
+      "administering_agency": "US Department of Veterans Affairs",
+      "amount_description": "Tax-free monthly payment that varies by disability rating and dependents; a higher payment may apply with a combined rating of at least 30% and a qualifying dependent. See VA’s published rate tables.",
+      "payment_frequency": "monthly",
+      "eligibility_summary": "You need a current illness or injury and service on active duty, active duty for training or inactive duty training, plus a link between the condition and service or a presumptive condition.",
+      "required_documents": [],
+      "processing_time": null,
+      "application_deadline": null,
+      "application_method": "File a claim online, by mail, in person or with the help of an accredited representative.",
+      "official_url": "https://www.va.gov/disability/eligibility/",
+      "application_url": "https://www.va.gov/disability/how-to-file-claim/",
+      "last_verified_at": "2026-12-06",
+      "review_interval_days": 90,
+      "content": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What VA compensation pays for"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "VA disability compensation provides tax-free monthly payments to Veterans who got sick or injured while serving, and to Veterans whose service made an existing condition worse. A service-connected condition is an illness or injury caused by, or made worse by, active military service. VA says the benefit covers physical conditions such as chronic illness or injury, and mental health conditions such as PTSD that developed before, during or after service. The amount depends on the disability rating and on dependents, and VA publishes rate tables you can check by rating and household."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "The basic eligibility test"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "VA’s eligibility page, updated on November 10, 2026, sets out two things that must both be true: you have a current illness or injury that affects your mind or body, and you served on active duty, active duty for training or inactive duty training. At least one of three must also be true: you got sick or injured during service and can link the condition to it, which VA calls an in-service claim; you had an illness or injury before joining and service made it worse, a pre-service claim; or you have a disability related to active-duty service that did not appear until after you left, a post-service claim."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Presumptive conditions"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "For some conditions, VA presumes service caused the condition, so you only need to meet the service requirements for the presumption. VA lists three families of presumption: chronic illnesses that appear within one year after discharge, such as high blood pressure, arthritis, diabetes or peptic ulcers; illnesses caused by contact with toxic chemicals or other hazardous materials, including Agent Orange, burn pits and other toxic exposures under the PACT Act, asbestos, Camp Lejeune water contamination, radiation and Gulf War exposures; and illnesses tied to time as a prisoner of war. The PACT Act expanded access for Veterans exposed to burn pits and other toxic substances, and VA says it added more than 20 burn pit and other toxic exposure presumptive conditions, including several cancers. If your condition or service location is not listed, you can still apply but will need to submit more evidence."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Discharge status"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If you received an other than honorable, bad conduct or dishonorable discharge, you may not be eligible. VA describes two routes to try to qualify: applying for a discharge upgrade, or asking for a Character of Discharge review."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Payments for dependents"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You may be eligible for a higher monthly payment if you have a combined disability rating of at least 30 percent and have one of these dependents: a spouse; a child under 18; a child between 18 and 23 who attends school; a child over 18 who became permanently incapable of self-support before turning 18; or a dependent parent."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Conditions that can qualify"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "VA gives examples including chronic back pain with a current diagnosed back disability, breathing problems from a lung condition, severe hearing loss, scar tissue, loss of range of motion, ulcers, and cancers or other conditions caused by contact with toxic chemicals. It also lists anxiety, depression, mental or physical conditions related to military sexual trauma, PTSD and traumatic brain injury. VA decides each case on its own facts."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Filing a claim"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "You can file online now, or by mail, in person or with a trained professional. VA’s file-a-claim section covers when to file, the evidence needed, fully developed and standard claims, a pre-discharge option and additional forms, and its after-you-file pages cover what happens next and what to do if you disagree. VA also lists help with accredited representatives, claim exams and appeals. If your service-connected condition limits your ability to work, ask about Veteran Readiness and Employment services."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "eligibility_conditions": [
+      {
+        "condition_type": "disability",
+        "condition_description": "You must have a current illness or injury (condition) that affects your mind or body.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "You must have served on active duty, active duty for training or inactive duty training.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "The condition must be linked to service: it began or worsened during service, or appeared after service, or is a presumptive condition under VA rules.",
+        "is_required": true
+      },
+      {
+        "condition_type": "other",
+        "condition_description": "Other than honorable, bad conduct or dishonorable discharges may limit eligibility; a discharge upgrade or Character of Discharge review is available.",
+        "is_required": false
+      },
+      {
+        "condition_type": "family_status",
+        "condition_description": "A higher monthly payment may apply with a combined rating of at least 30% and a qualifying dependent.",
+        "is_required": false
+      }
+    ],
+    "application_steps": [
+      {
+        "step_number": 1,
+        "title": "Review eligibility",
+        "description": "Read VA’s eligibility page, including presumptive conditions and discharge status guidance.",
+        "external_url": "https://www.va.gov/disability/eligibility/"
+      },
+      {
+        "step_number": 2,
+        "title": "Prepare your claim",
+        "description": "Gather the evidence VA lists for your claim type and consider help from an accredited representative.",
+        "external_url": "https://www.va.gov/disability/how-to-file-claim/"
+      },
+      {
+        "step_number": 3,
+        "title": "File your claim",
+        "description": "File online, by mail or in person; a pre-discharge claim option exists for those still serving.",
+        "external_url": "https://www.va.gov/disability/how-to-file-claim/"
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "VA – Eligibility for VA disability benefits",
+        "source_url": "https://www.va.gov/disability/eligibility/",
+        "source_type": "government",
+        "published_date": "2026-11-10",
+        "is_primary": true,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "VA – VA disability compensation",
+        "source_url": "https://www.va.gov/disability/",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      },
+      {
+        "source_name": "VA – Exposure to burn pits and other specific environmental hazards",
+        "source_url": "https://www.va.gov/disability/eligibility/hazardous-materials-exposure/specific-environmental-hazards/",
+        "source_type": "government",
+        "published_date": null,
+        "is_primary": false,
+        "checked_at": "2026-12-06"
+      }
+    ],
+    "research_notes": "VERIFICATION: VA eligibility page opened in full (stored copy; page updated 2026-11-10). The VA landing page and PACT Act pages were read as excerpts. Monthly rates were not opened (VA rate tables at va.gov/disability/compensation-rates/veteran-rates), so no dollar figures are stated; a county government page quoted a range but is not an allowed source. Processing time and required documents were not on the pages read."
+  }
+]

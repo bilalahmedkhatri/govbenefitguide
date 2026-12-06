@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-label="Ontario Trillium Benefit">
+  <rect x="0.5" y="0.5" width="239" height="139" rx="14" fill="#fdf3ec" stroke="#f0ddce" />
+  <circle cx="120" cy="58" r="27" fill="#9a3412" />
+  <circle cx="120" cy="46" r="8" fill="#ffffff" />
+  <circle cx="110" cy="62" r="8" fill="#ffffff" />
+  <circle cx="130" cy="62" r="8" fill="#ffffff" />
+  <text x="120" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="0.5" fill="#9a3412">Trillium</text>
+</svg>

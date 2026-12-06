@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-label="Social Security Disability Insurance">
+  <rect x="0.5" y="0.5" width="239" height="139" rx="14" fill="#eef4f5" stroke="#d6e3e6" />
+  <path d="M120 28 L150 40 V62 C150 80 136 92 120 98 C104 92 90 80 90 62 V40 Z" fill="#0f4c5c" />
+  <path d="M120 74 C120 74 106 65 106 56 C106 51 110 48 114 48 C117 48 119 50 120 52 C121 50 123 48 126 48 C130 48 134 51 134 56 C134 65 120 74 120 74 Z" fill="#ffffff" />
+  <text x="120" y="118" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="0.5" fill="#0f4c5c">SSDI</text>
+</svg>

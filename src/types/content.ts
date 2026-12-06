@@ -33,6 +33,8 @@ export type BenefitListItem = {
   program_type: string;
   published_at: string | null;
   last_verified_at: string | null;
+  administering_agency: string | null;
+  amount_description: string | null;
   country: { name: string; slug: string };
   categories: { category: { name: string; slug: string } }[];
   regions: { region: { name: string; slug: string } }[];
@@ -49,9 +51,7 @@ export type Source = {
 
 export type BenefitDetail = BenefitListItem & {
   content: unknown;
-  administering_agency: string | null;
   eligibility_summary: string | null;
-  amount_description: string | null;
   application_method: string | null;
   application_url: string | null;
   official_url: string | null;

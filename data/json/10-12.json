@@ -1,0 +1,1043 @@
+[
+    {
+        "benefit": {
+            "title": "Temporary Assistance for Needy Families (TANF)",
+            "slug": "temporary-assistance-for-needy-families-tanf",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "financial-assistance"
+            ],
+            "program_type": "benefit",
+            "summary": "A federal block-grant program that helps states and tribes run programs for families with children who have low income, with the goal of economic security and stability.",
+            "audience": "Families with children experiencing low income.",
+            "administering_agency": "Administration for Children and Families (ACF), U.S. Department of Health and Human Services",
+            "amount_description": "Cash assistance from the state or tribal program; the amount varies.",
+            "payment_frequency": null,
+            "eligibility_summary": "States and tribes design and run their own TANF programs within federal requirements, so eligibility rules differ by jurisdiction.",
+            "required_documents": [],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Apply through your state or tribal TANF program; the federal page lists contact information for state programs.",
+            "official_url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf",
+            "application_url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 90
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "family_status",
+                "condition_description": "The program is designed for families with children who are experiencing low income.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Specific income and other eligibility rules are set by each state or tribal TANF program, so they vary by jurisdiction.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Find your state TANF program",
+                "description": "Use the federal TANF page to reach contact information for your state or tribal program.",
+                "external_url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf"
+            },
+            {
+                "step_number": 2,
+                "title": "Read your state's rules",
+                "description": "Check your state or tribal program's own eligibility rules and required information, since they differ by jurisdiction.",
+                "external_url": null
+            },
+            {
+                "step_number": 3,
+                "title": "Apply with your state or tribal agency",
+                "description": "Submit your application through the channel your state or tribal TANF program offers.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Administration for Children and Families - Temporary Assistance for Needy Families (TANF)",
+                "source_url": "https://acf.gov/ofa/programs/temporary-assistance-needy-families-tanf",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "Candidate URL acf.hhs.gov/ofa/programs/tanf was blocked by bot detection (also acf.gov/ofa/programs/tanf/about returned only a search snippet, not opened). The program page now lives on acf.gov, which I opened. The page gives no income limits, amounts, payment frequency or a direct application link, so those are null or generic. No legislation page opened. Existing-slug list not supplied, so duplicates not checked."
+    },
+    {
+        "benefit": {
+            "title": "Unemployment Insurance Benefits",
+            "slug": "unemployment-insurance-benefit-payments",
+            "previous_slug": "unemployment-insurance-benefits",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "employment-unemployment"
+            ],
+            "program_type": "benefit",
+            "summary": "A joint federal-state program that provides temporary cash benefits to eligible workers who are unemployed through no fault of their own.",
+            "audience": "Workers who have lost their job through no fault of their own and meet their state's work and wage requirements.",
+            "administering_agency": "U.S. Department of Labor (programs are run by state unemployment insurance agencies)",
+            "amount_description": "Varies by state; each state determines eligibility and benefit amounts.",
+            "payment_frequency": null,
+            "eligibility_summary": "Each state sets its own guidelines within federal rules. The state agency decides eligibility after a person applies.",
+            "required_documents": [
+                "Information to verify your identity",
+                "Names and addresses of recent employers",
+                "Dates of employment",
+                "Reason for separation"
+            ],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "File a claim with the unemployment insurance program of the state where you worked; there is no single national application.",
+            "official_url": "https://www.unemployment.gov/",
+            "application_url": "https://www.unemployment.gov/form/state-routing-questionnaire",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 60
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "employment",
+                "condition_description": "The person is unemployed through no fault of their own.",
+                "is_required": true
+            },
+            {
+                "condition_type": "employment",
+                "condition_description": "The person meets the state's work and wage requirements to establish a claim.",
+                "is_required": true
+            },
+            {
+                "condition_type": "residency",
+                "condition_description": "Claims are generally filed with the state where the person worked; if work was in several states, a state where they worked gives guidance.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Benefits can be collected from only one state at a time, and each state sets any additional requirements.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Find the right state",
+                "description": "Use the official routing questionnaire to be directed to the state unemployment website that matches your situation.",
+                "external_url": "https://www.unemployment.gov/form/state-routing-questionnaire"
+            },
+            {
+                "step_number": 2,
+                "title": "Gather your work history",
+                "description": "Have ready information to verify your identity, recent employers' names and addresses, dates of employment and reason for separation.",
+                "external_url": null
+            },
+            {
+                "step_number": 3,
+                "title": "File your claim with the state",
+                "description": "Submit the claim through your state unemployment insurance agency's own application process.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "U.S. Department of Labor - Unemployment.gov",
+                "source_url": "https://www.unemployment.gov/",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "U.S. Department of Labor - How unemployment insurance programs are administered",
+                "source_url": "https://www.unemployment.gov/learning/how-unemployment-insurance-programs-are-managed",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "Candidate URL dol.gov/general/unemployment-benefits returned a client error. unemployment.gov is the Department of Labor's own portal and is used instead. Payment frequency, processing time and amounts are not on the opened pages, so they are null or 'varies'. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Social Security Retirement Benefits",
+            "slug": "social-security-retirement-benefits",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "seniors-retirement"
+            ],
+            "program_type": "benefit",
+            "summary": "Monthly Social Security Retirement benefits for people who have worked and paid Social Security taxes, generally starting at age 62.",
+            "audience": "People age 62 or older with enough work history.",
+            "administering_agency": "Social Security Administration",
+            "amount_description": "A monthly payment; the amount varies and can be estimated with SSA's retirement planning tools.",
+            "payment_frequency": "monthly",
+            "eligibility_summary": "Monthly benefits are typically available from age 62 for people who worked and paid Social Security taxes for 10 years or more. In most cases a person can apply while still working.",
+            "required_documents": [],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Apply through SSA's online application; SSA's page links to how to apply.",
+            "official_url": "https://www.ssa.gov/retirement",
+            "application_url": "https://www.ssa.gov/apply?benefits=retirement&age=adult",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 180
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "age",
+                "condition_description": "Monthly Retirement benefits typically start at age 62.",
+                "is_required": true
+            },
+            {
+                "condition_type": "employment",
+                "condition_description": "The person has worked and paid Social Security taxes for 10 years or more.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Plan for retirement",
+                "description": "Estimate your benefit amount and decide when to apply using SSA's planning page.",
+                "external_url": "https://www.ssa.gov/retirement/plan-for-retirement"
+            },
+            {
+                "step_number": 2,
+                "title": "Time your first payment",
+                "description": "Review how the timing of your application affects when your first payment arrives.",
+                "external_url": "https://www.ssa.gov/retirement/timing-first-payment"
+            },
+            {
+                "step_number": 3,
+                "title": "Apply with SSA",
+                "description": "Submit your Retirement benefit application through SSA.",
+                "external_url": "https://www.ssa.gov/apply?benefits=retirement&age=adult"
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Social Security Administration - Retirement benefits",
+                "source_url": "https://www.ssa.gov/retirement",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "Candidate URL ssa.gov/benefits/retirement redirects to ssa.gov/retirement (canonical), which is recorded. The page gives no processing time or document list. Only the retirement landing page was opened, not the apply page itself. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Head Start",
+            "slug": "head-start-early-childhood-program",
+            "previous_slug": "head-start",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "family-childcare"
+            ],
+            "program_type": "service",
+            "summary": "Head Start and Early Head Start provide early childhood services for pregnant women and children from birth to age 5 and their families, delivered through local programs.",
+            "audience": "Pregnant women and children ages 0-5 and their families, mainly families with income at or below the federal poverty level.",
+            "administering_agency": "Office of Head Start, Administration for Children and Families (ACF), U.S. Department of Health and Human Services",
+            "amount_description": "Services provided by local Head Start and Early Head Start programs; no dollar amount is stated on the pages checked.",
+            "payment_frequency": null,
+            "eligibility_summary": "Local program staff determine eligibility. Family income at or below the federal poverty level is a main route, and some other circumstances can also qualify a child.",
+            "required_documents": [],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Contact the Head Start or Early Head Start program nearest you; the local program provides forms and says which documents to bring.",
+            "official_url": "https://www.acf.hhs.gov/ohs",
+            "application_url": "https://eclkc.ohs.acf.hhs.gov/hslc/HeadStartOffices",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 180
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "age",
+                "condition_description": "Services are for pregnant women and children ages 0-5 and their families.",
+                "is_required": true
+            },
+            {
+                "condition_type": "income",
+                "condition_description": "Family income is at or below the federal poverty level.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Other circumstances that may qualify a child include experiencing homelessness, having children in foster care, or receiving TANF or SSI.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Programs may enroll some children from families with incomes above the poverty level if they meet other requirements.",
+                "is_required": false
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Find a program near you",
+                "description": "Use the Head Start Center Locator, or call 1-866-763-6481 (toll-free, 8 a.m.-6 p.m. ET, Monday-Friday).",
+                "external_url": "https://eclkc.ohs.acf.hhs.gov/hslc/HeadStartOffices"
+            },
+            {
+                "step_number": 2,
+                "title": "Ask about documents",
+                "description": "The local program will tell you what documents to bring with you to apply.",
+                "external_url": null
+            },
+            {
+                "step_number": 3,
+                "title": "Apply with the local program",
+                "description": "Complete the forms provided by your local Head Start or Early Head Start program.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Office of Head Start - ACF",
+                "source_url": "https://www.acf.hhs.gov/ohs",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "U.S. Department of Health and Human Services - How can I get my child into Head Start?",
+                "source_url": "https://www.hhs.gov/answers/programs-for-families-and-children/how-can-i-get-my-child-into-head-start/index.html",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "acf.hhs.gov/ohs opened but is thin (apply links and contact only). acf.gov/headstart and acf.gov/ohs/programs-services/apply-services were blocked by bot detection, so eligibility wording comes from the HHS FAQ page (content last reviewed May 10, 2023). No income figures are stated because none appear on the opened pages. The locator link appeared on the opened HHS page. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Lifeline Program",
+            "slug": "lifeline-free-phone-internet-program",
+            "previous_slug": "lifeline-program",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "internet-mobile"
+            ],
+            "program_type": "discount",
+            "summary": "The FCC's program that makes phone and internet service more affordable for low-income consumers through a monthly discount from participating providers.",
+            "audience": "Low-income consumers in every state, territory and on Tribal lands.",
+            "administering_agency": "Federal Communications Commission (administered by the Universal Service Administrative Company)",
+            "amount_description": "Up to $9.25 per month for qualifying broadband or bundled service, or up to $5.25 per month for voice-only service; up to $34.25 per month on Tribal lands.",
+            "payment_frequency": "monthly",
+            "eligibility_summary": "A consumer qualifies through income at or below 135% of the Federal Poverty Guidelines or participation in certain federal assistance programs. Only one Lifeline benefit is allowed per household.",
+            "required_documents": [
+                "Statement of benefits or notice letter from a qualifying program, dated within the past 12 months",
+                "Prior year tax return or current paycheck stub, for income-based eligibility"
+            ],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Apply through the National Verifier online portal, by mailing a paper form, or through a participating Lifeline provider; California (except broadband-only), Texas and Oregon use their own state application processes.",
+            "official_url": "https://www.fcc.gov/lifeline-consumers",
+            "application_url": "https://www.fcc.gov/lifeline-consumers",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 90
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "income",
+                "condition_description": "Household income is at or below 135% of the Federal Poverty Guidelines.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Alternatively, the person participates in a qualifying program such as SNAP, Medicaid, Federal Public Housing Assistance, SSI, the Veterans and Survivors Pension Benefit, or certain Tribal programs.",
+                "is_required": false
+            },
+            {
+                "condition_type": "family_status",
+                "condition_description": "Only one Lifeline service is permitted per household.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Eligibility must be recertified every year.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Review the FCC program rules",
+                "description": "Read how Lifeline works, who can qualify and what limits apply.",
+                "external_url": "https://www.fcc.gov/lifeline-consumers"
+            },
+            {
+                "step_number": 2,
+                "title": "Prepare proof of eligibility",
+                "description": "If the National Verifier cannot confirm eligibility automatically, you may need benefit or income documents.",
+                "external_url": null
+            },
+            {
+                "step_number": 3,
+                "title": "Apply",
+                "description": "Apply through the National Verifier online portal or paper form, or through a participating Lifeline provider.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Federal Communications Commission - Lifeline Support for Affordable Communications",
+                "source_url": "https://www.fcc.gov/sites/default/files/lifeline%5Fsupport%5Ffor%5Faffordable%5Fcommunications.pdf",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "Federal Communications Commission - Lifeline for consumers",
+                "source_url": "https://www.fcc.gov/lifeline-consumers",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "The web page I opened showed outdated text (a 2020 review date, a single $9.25 amount and COVID waivers). The FCC-hosted PDF (last reviewed Nov 1, 2024) shows the current $9.25 / $5.25 split, so amounts follow the PDF. The National Verifier portal (lifelinesupport.org) and USAC are not on an allowed domain, so application_url points to the FCC page. The PDF also mentions a six-month benefit for qualifying survivors under the Safe Connections Act, not included in the conditions. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Small Business Innovation Research (SBIR)",
+            "slug": "small-business-innovation-research-sbir",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "business-grants"
+            ],
+            "program_type": "grant",
+            "summary": "SBIR and STTR, known as America's Seed Fund, give small businesses non-dilutive funding to develop technology and move toward commercialization.",
+            "audience": "For-profit U.S. small businesses with fewer than 500 employees that are owned and controlled by U.S. citizens or permanent residents.",
+            "administering_agency": "U.S. Small Business Administration (awards are made by participating federal agencies)",
+            "amount_description": "Varies by participating agency and phase; see the official site for current ranges.",
+            "payment_frequency": null,
+            "eligibility_summary": "Applicants must be for-profit U.S. businesses that meet size and ownership rules. Nonprofits cannot receive awards directly.",
+            "required_documents": [],
+            "processing_time": "Review times vary by agency.",
+            "application_deadline": null,
+            "application_method": "Read the agency solicitation, then submit a proposal to the participating agency's SBIR or STTR program before its closing date.",
+            "official_url": "https://www.sbir.gov",
+            "application_url": "https://www.sbir.gov/apply",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 90
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "other",
+                "condition_description": "The company is a for-profit entity located in the U.S.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "The company has fewer than 500 employees.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "The company is owned and controlled by U.S. citizens or permanent residents; additional restrictions apply for venture capital ownership.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "A nonprofit organization cannot directly receive an SBIR or STTR award; STTR requires a formal partnership with a research institution.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Check the eligibility guidelines",
+                "description": "Confirm your company meets the size, ownership and location requirements.",
+                "external_url": "https://www.sbir.gov/apply"
+            },
+            {
+                "step_number": 2,
+                "title": "Find an opportunity",
+                "description": "Browse participating agencies and topics to find a solicitation that fits your idea.",
+                "external_url": "https://www.sbir.gov/participating-agencies"
+            },
+            {
+                "step_number": 3,
+                "title": "Read the full solicitation",
+                "description": "Read the entire solicitation and note the submission closing date before you start your proposal.",
+                "external_url": null
+            },
+            {
+                "step_number": 4,
+                "title": "Submit a proposal to the agency",
+                "description": "Apply through the participating agency's SBIR or STTR program before the closing date.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "SBIR.gov - How to Apply",
+                "source_url": "https://www.sbir.gov/apply",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "SBIR.gov - America's Seed Fund",
+                "source_url": "https://www.sbir.gov",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "CONFLICT: the homepage lists Phase I $50,000-$275,000 and Phase II $750,000-$1.8 million, while the Apply page lists Phase I $50,000-$323,000 and Phase II $650,000-$2.2 million. Amounts are therefore left as 'varies'. The opened pages do not say whether the program is currently authorized or accepting solicitations; my background knowledge is that its statutory authority was due to lapse on Sept 30, 2025, which I could not confirm either way here. Verify on sbir.gov news or the legislation before publishing. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "FEMA Individual Assistance",
+            "slug": "fema-individual-disaster-assistance",
+            "previous_slug": "fema-individual-assistance",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "emergency-disaster"
+            ],
+            "program_type": "benefit",
+            "summary": "FEMA's Individuals and Households Program provides financial assistance and direct services to eligible people affected by a disaster who have uninsured or underinsured necessary expenses and serious needs.",
+            "audience": "Individuals and households affected by a federally declared major disaster.",
+            "administering_agency": "Federal Emergency Management Agency (FEMA)",
+            "amount_description": "Varies; the determination letter states the amount a person is eligible for. Disaster assistance is not a substitute for insurance and cannot cover all losses.",
+            "payment_frequency": null,
+            "eligibility_summary": "FEMA checks general conditions such as citizenship status, identity, home ownership or occupancy for certain assistance types, and whether needs are already covered by insurance or other sources.",
+            "required_documents": [
+                "Proof of identity",
+                "Proof of ownership or occupancy of the damaged primary residence",
+                "Insurance settlement documents, if applicable"
+            ],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Apply online at DisasterAssistance.gov, through the FEMA App, by phone at 800-621-3362, or in person at a Disaster Recovery Center.",
+            "official_url": "https://www.fema.gov/assistance/individual",
+            "application_url": "https://www.disasterassistance.gov/",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 90
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "other",
+                "condition_description": "The person has uninsured or underinsured necessary expenses and serious needs caused by a disaster.",
+                "is_required": true
+            },
+            {
+                "condition_type": "residency",
+                "condition_description": "Only U.S. citizens, non-citizen nationals or qualified non-citizens are eligible; a parent or guardian can apply for a qualifying minor child.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Identity must be verified, and for certain assistance FEMA must confirm the damaged home was the primary residence (and owned, for repair or replacement help).",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "FEMA cannot provide assistance for needs already met by insurance or other sources.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Review FEMA's Individual Assistance page",
+                "description": "Read what help is available and what to do for immediate needs.",
+                "external_url": "https://www.fema.gov/assistance/individual"
+            },
+            {
+                "step_number": 2,
+                "title": "Gather identity and home documents",
+                "description": "Collect documents that show who you are and that the damaged home was your primary residence.",
+                "external_url": null
+            },
+            {
+                "step_number": 3,
+                "title": "Register with FEMA",
+                "description": "Apply online at DisasterAssistance.gov, through the FEMA App, by calling 800-621-3362, or at a Disaster Recovery Center.",
+                "external_url": "https://www.disasterassistance.gov/"
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "FEMA - Individual Assistance",
+                "source_url": "https://www.fema.gov/assistance/individual",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "FEMA - Individuals and Households Program: Application, Eligibility, Registration and Appeals",
+                "source_url": "https://www.fema.gov/fr/print/pdf/node/686989",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "The main page says reforms apply to disasters declared on or after March 22, 2024, and gives no deadlines or amounts. Application channels and eligibility conditions come from a FEMA Region 3 release dated Oct 23, 2024 (about a specific disaster), so recheck them against a current FEMA page. Assistance depends on a declared disaster, so deadlines are set per disaster and left null. The application form asks for a Social Security number; it is not requested or stored here. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Earned Income Tax Credit (EITC)",
+            "slug": "earned-income-tax-credit-eitc",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "tax-credits-rebates"
+            ],
+            "program_type": "benefit",
+            "summary": "A tax credit for low- to moderate-income workers and families that can reduce the taxes owed and may increase a refund.",
+            "audience": "Low- to moderate-income workers and families.",
+            "administering_agency": "Internal Revenue Service",
+            "amount_description": "Varies; the amount may change if the person has children or dependents, is disabled or meets other criteria. The IRS publishes income limits and credit tables.",
+            "payment_frequency": "annual",
+            "eligibility_summary": "The credit is for people with low to moderate income. The IRS offers a qualification assistant, and special rules apply to military and clergy.",
+            "required_documents": [],
+            "processing_time": "By law, the IRS cannot issue refunds to people claiming the EITC until mid-February.",
+            "application_deadline": null,
+            "application_method": "Claim the credit when you file your federal tax return.",
+            "official_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+            "application_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/how-to-claim-the-earned-income-tax-credit-eitc",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 90
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "income",
+                "condition_description": "The person has low to moderate income; the IRS publishes income limits and credit tables.",
+                "is_required": true
+            },
+            {
+                "condition_type": "family_status",
+                "condition_description": "The credit amount may change depending on whether the person has children or dependents.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Military and clergy have special EITC rules, and using the credit may affect other government benefits.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Beginning with tax year 2026, claimants may have to complete Schedule 3-A, Federal Public Benefit.",
+                "is_required": false
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Use the EITC Assistant",
+                "description": "Check the IRS tool to see whether you may qualify.",
+                "external_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/use-the-eitc-assistant"
+            },
+            {
+                "step_number": 2,
+                "title": "Review income limits and credit tables",
+                "description": "Compare your earned income and family situation with the IRS tables.",
+                "external_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables"
+            },
+            {
+                "step_number": 3,
+                "title": "Read how to claim the credit",
+                "description": "Follow the IRS instructions for claiming the EITC.",
+                "external_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/how-to-claim-the-earned-income-tax-credit-eitc"
+            },
+            {
+                "step_number": 4,
+                "title": "File your tax return",
+                "description": "Claim the credit on your federal tax return.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Internal Revenue Service - Earned Income Tax Credit (EITC)",
+                "source_url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "The IRS page shows 'Page Last Reviewed or Updated: 16-Nov-2026'. Payment frequency 'annual' is inferred from the credit being claimed on an annual tax return; the page does not state it. No credit amounts or income limits are copied because they sit on linked table pages I did not open. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Social Security Disability Insurance (SSDI)",
+            "slug": "social-security-disability-insurance-ssdi",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "disability-support"
+            ],
+            "program_type": "benefit",
+            "summary": "Social Security Disability Insurance (SSDI) provides monthly payments to people who have a disability that stops or limits their ability to work.",
+            "audience": "People with a disability or blindness and enough work history.",
+            "administering_agency": "Social Security Administration",
+            "amount_description": "A monthly payment based on work history before the disability began; benefits may also include Medicare.",
+            "payment_frequency": "monthly",
+            "eligibility_summary": "A person needs a disability or blindness plus enough work history. If the person continues to work, their condition must also limit earnings above the substantial gainful activity amount.",
+            "required_documents": [],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Apply through SSA's online application.",
+            "official_url": "https://www.ssa.gov/disability",
+            "application_url": "https://www.ssa.gov/apply?benefits=disability&age=adult",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 180
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "disability",
+                "condition_description": "The person has a disability that affects their ability to work for a year or more or will result in death, or has blindness.",
+                "is_required": true
+            },
+            {
+                "condition_type": "income",
+                "condition_description": "If the person keeps working, the condition must limit earnings above substantial gainful activity, which SSA lists as $1,690 per month in 2026 ($2,830 for people considered blind).",
+                "is_required": true
+            },
+            {
+                "condition_type": "employment",
+                "condition_description": "Generally, the person must have worked at least 5 of the last 10 years; people under 24 may not need to have worked as long.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Check who can get Disability",
+                "description": "Review SSA's eligibility rules on disability and work history.",
+                "external_url": "https://www.ssa.gov/disability/eligibility"
+            },
+            {
+                "step_number": 2,
+                "title": "See what you could get",
+                "description": "Read how the payment amount is based on your work history.",
+                "external_url": "https://www.ssa.gov/disability/amount"
+            },
+            {
+                "step_number": 3,
+                "title": "Apply with SSA",
+                "description": "Submit your Disability benefit application through SSA.",
+                "external_url": "https://www.ssa.gov/apply?benefits=disability&age=adult"
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Social Security Administration - Disability",
+                "source_url": "https://www.ssa.gov/disability",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "Social Security Administration - Who can get Disability",
+                "source_url": "https://www.ssa.gov/disability/eligibility",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "Candidate URL ssa.gov/benefits/disability redirects to ssa.gov/disability. The 2026 SGA figures come from the eligibility page (modified Jan 26, 2026) and change yearly, so recheck at each review. The amount page was linked but not opened, so no formula or payment figures are stated. No processing time on the opened pages. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Medicare",
+            "slug": "medicare-federal-health-insurance",
+            "previous_slug": "medicare",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "healthcare-medical"
+            ],
+            "program_type": "benefit",
+            "summary": "Medicare is health insurance for people 65 or older who meet citizenship or residency requirements, and for some younger people with certain conditions.",
+            "audience": "People 65 or older, and people who qualify earlier because of a disability, End-Stage Renal Disease (ESRD) or ALS.",
+            "administering_agency": "Centers for Medicare & Medicaid Services (CMS)",
+            "amount_description": "Health insurance coverage rather than a cash payment; see Medicare's official cost information for current amounts.",
+            "payment_frequency": null,
+            "eligibility_summary": "Eligibility depends on age and on citizenship or residency, with earlier eligibility for some disabilities. Some people are enrolled automatically and others must sign up, depending on whether they get Social Security benefits before turning 65.",
+            "required_documents": [],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Some people get Medicare automatically; others sign up through Medicare's step-by-step guidance for their situation.",
+            "official_url": "https://www.medicare.gov",
+            "application_url": "https://www.medicare.gov/basics/get-started-with-medicare",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 180
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "age",
+                "condition_description": "The person is 65 or older.",
+                "is_required": false
+            },
+            {
+                "condition_type": "residency",
+                "condition_description": "The person meets Medicare's citizenship or residency requirements.",
+                "is_required": true
+            },
+            {
+                "condition_type": "disability",
+                "condition_description": "A person under 65 may be eligible earlier with a disability, End-Stage Renal Disease (ESRD) or ALS.",
+                "is_required": false
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "Whether Medicare starts automatically depends on whether the person gets retirement or disability benefits from Social Security before turning 65.",
+                "is_required": false
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Read Medicare basics",
+                "description": "Start with what Medicare is and how Social Security benefits affect enrollment.",
+                "external_url": "https://www.medicare.gov/basics/get-started-with-medicare"
+            },
+            {
+                "step_number": 2,
+                "title": "Choose your path",
+                "description": "Follow the path for getting Social Security benefits before 65, after 65, or another situation.",
+                "external_url": "https://www.medicare.gov/basics/get-started-with-medicare/before-65"
+            },
+            {
+                "step_number": 3,
+                "title": "Check when you can sign up",
+                "description": "Review Medicare's guidance on sign-up timing.",
+                "external_url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-can-i-sign-up-for-medicare"
+            },
+            {
+                "step_number": 4,
+                "title": "Sign up for Medicare",
+                "description": "Follow Medicare's instructions on how to sign up.",
+                "external_url": "https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare"
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "Medicare.gov - Get started with Medicare",
+                "source_url": "https://www.medicare.gov/basics/get-started-with-medicare",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "Medicare.gov - Welcome to Medicare",
+                "source_url": "https://www.medicare.gov",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "The homepage is mostly navigation, so eligibility wording comes from the Get started page. The homepage banner about Open Enrollment ending Dec 7 concerns choosing plans for 2027, not a deadline to join Medicare, so application_deadline is null. Sign-up windows and costs are on linked pages I did not open. The 'before 65' and 'sign up' steps link to pages that appeared on the opened page but were not themselves opened. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Special Supplemental Nutrition Program for Women, Infants, and Children (WIC)",
+            "slug": "wic-women-infants-and-children",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "food-nutrition"
+            ],
+            "program_type": "benefit",
+            "summary": "WIC provides healthy foods, nutrition education, breastfeeding support and referrals to other services for pregnant, postpartum and breastfeeding women, infants and children up to age 5.",
+            "audience": "Women who are pregnant, recently pregnant or breastfeeding, and infants and children under 5.",
+            "administering_agency": "U.S. Department of Agriculture, Food and Nutrition Administration",
+            "amount_description": "Healthy foods obtained with an eWIC card, plus nutrition education and breastfeeding support, at no cost to the participant.",
+            "payment_frequency": null,
+            "eligibility_summary": "WIC is for pregnant, postpartum or breastfeeding women, infants and children up to age 5 who meet income rules and complete a nutrition assessment. People already on Medicaid, SNAP or TANF may already be income eligible.",
+            "required_documents": [],
+            "processing_time": null,
+            "application_deadline": null,
+            "application_method": "Apply through a WIC agency in your area; options may include applying online.",
+            "official_url": "https://www.fna.usda.gov/wic",
+            "application_url": "https://www.fna.usda.gov/wic/apply",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 60
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "family_status",
+                "condition_description": "WIC serves women who are pregnant, postpartum (up to 6 months after the end of pregnancy) or breastfeeding (up to the infant's first birthday), infants, and children up to their fifth birthday.",
+                "is_required": true
+            },
+            {
+                "condition_type": "income",
+                "condition_description": "Household income is at or below the WIC income limits, unless the person or child in their care receives Medicaid, SNAP or TANF, in which case they may already be income eligible.",
+                "is_required": true
+            },
+            {
+                "condition_type": "residency",
+                "condition_description": "The person must apply through a WIC agency in their area.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "All applicants must receive a free health check (nutrition assessment) from WIC staff before enrolling.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Check WIC eligibility",
+                "description": "Use the WIC eligibility tool to see whether you might be eligible.",
+                "external_url": "https://www.fna.usda.gov/wic/eligibility-tool"
+            },
+            {
+                "step_number": 2,
+                "title": "Find your local WIC agency",
+                "description": "Locate the WIC office in your state or tribe.",
+                "external_url": "https://www.fna.usda.gov/wic/locator"
+            },
+            {
+                "step_number": 3,
+                "title": "Learn how to apply",
+                "description": "Read USDA's guidance on the application process.",
+                "external_url": "https://www.fna.usda.gov/wic/apply"
+            },
+            {
+                "step_number": 4,
+                "title": "Apply and complete the nutrition assessment",
+                "description": "Apply through your WIC agency and complete the free health check before enrolling.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "USDA Food and Nutrition Administration - WIC",
+                "source_url": "https://www.fna.usda.gov/wic",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            },
+            {
+                "source_name": "USDA Food and Nutrition Administration - WIC Eligibility",
+                "source_url": "https://www.fna.usda.gov/wic/eligibility",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": false,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "Candidate URL fns.usda.gov/wic redirects to fna.usda.gov/wic, and the site now names the agency the Food and Nutrition Administration (the table said FNS), so the agency name follows the page. The income table on the eligibility page is interactive and rendered empty, so no income figures are given. The apply and locator pages were linked but not opened. No legislation page opened. Existing-slug list not supplied."
+    },
+    {
+        "benefit": {
+            "title": "Public Housing Program",
+            "slug": "hud-public-housing-assistance",
+            "previous_slug": "hud-public-housing",
+            "country_code": "US",
+            "regions": [],
+            "categories": [
+                "housing-rental"
+            ],
+            "program_type": "benefit",
+            "summary": "Public housing provides decent and safe rental housing for eligible low-income families, the elderly and persons with disabilities, managed by local housing agencies with HUD funding.",
+            "audience": "Low-income families, elderly people and persons with disabilities.",
+            "administering_agency": "U.S. Department of Housing and Urban Development (HUD), through local public housing agencies",
+            "amount_description": "A subsidized rental home. Rent is the highest of 30% of monthly adjusted income, 10% of monthly income, welfare rent if applicable, or a minimum rent of $25 (or a higher amount up to $50 set by the housing agency).",
+            "payment_frequency": "ongoing",
+            "eligibility_summary": "The local housing agency decides eligibility based on annual gross income, whether the person qualifies as elderly, a person with a disability or a family, and U.S. citizenship or eligible immigration status.",
+            "required_documents": [
+                "Names, birth dates and relationships of everyone who would live in the unit",
+                "Proof of income and deductions, such as tax returns",
+                "Birth certificates or other documents the agency requests",
+                "Names and addresses of current and previous landlords",
+                "Employer and bank details so the agency can verify income"
+            ],
+            "processing_time": "Varies; long waiting periods are common.",
+            "application_deadline": null,
+            "application_method": "Contact your local public housing agency and complete its written application.",
+            "official_url": "https://www.hud.gov/helping-americans/public-housing",
+            "application_url": "https://www.hud.gov/contactus/public-housing-contacts",
+            "last_verified_at": "2026-12-04",
+            "review_interval_days": 90
+        },
+        "eligibility_conditions": [
+            {
+                "condition_type": "income",
+                "condition_description": "Income must be within the limits HUD sets for the area: 80% of area median income for lower income and 50% for very low income; limits vary by area and family size.",
+                "is_required": true
+            },
+            {
+                "condition_type": "family_status",
+                "condition_description": "The person qualifies as elderly, a person with a disability, or a family.",
+                "is_required": true
+            },
+            {
+                "condition_type": "residency",
+                "condition_description": "The applicant has U.S. citizenship or eligible immigration status.",
+                "is_required": true
+            },
+            {
+                "condition_type": "other",
+                "condition_description": "The housing agency checks references and may deny admission to applicants whose habits and practices may be expected to harm other tenants or the property.",
+                "is_required": true
+            }
+        ],
+        "application_steps": [
+            {
+                "step_number": 1,
+                "title": "Find your local housing agency",
+                "description": "Use HUD's directory of public housing agencies; if you cannot reach the agency, contact the local HUD Field Office.",
+                "external_url": "https://www.hud.gov/contactus/public-housing-contacts"
+            },
+            {
+                "step_number": 2,
+                "title": "Check income limits",
+                "description": "Look up the income limits for your area and family size.",
+                "external_url": "https://www.huduser.gov/portal/datasets/il.html"
+            },
+            {
+                "step_number": 3,
+                "title": "Gather household information",
+                "description": "Collect household member details, address history, expected income and employer and bank details.",
+                "external_url": null
+            },
+            {
+                "step_number": 4,
+                "title": "Submit a written application",
+                "description": "Complete the written application with the housing agency, then wait for written notification and placement on its waiting list.",
+                "external_url": null
+            }
+        ],
+        "sources": [
+            {
+                "source_name": "U.S. Department of Housing and Urban Development - Public Housing Program",
+                "source_url": "https://www.hud.gov/helping-americans/public-housing",
+                "source_type": "government",
+                "published_date": null,
+                "is_primary": true,
+                "checked_at": "2026-12-04"
+            }
+        ],
+        "research_notes": "Candidate URL hud.gov/topics/public-housing returned a client error; the working page is hud.gov/helping-americans/public-housing, which I opened. The page gives no processing time beyond saying long waits are common, and agencies may close waiting lists. The income-limits and agency-directory pages were linked but not opened. The 30%/10%/$25 rent formula and the $480 and $400 allowances appear on the page; only the rent formula is used. No legislation page opened. Existing-slug list not supplied."
+    }
+]

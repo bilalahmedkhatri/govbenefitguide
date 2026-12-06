@@ -4,7 +4,7 @@ import Typography from "@mui/material/Typography";
 import Link from "next/link";
 import { formatDate } from "@/lib/format";
 import type { BenefitListItem } from "@/types/content";
-import CategoryArt from "@/components/media/category-art";
+import ProgramArt from "@/components/benefits/program-art";
 
 export default function BenefitCard({ benefit }: { benefit: BenefitListItem }) {
   const verified = formatDate(benefit.last_verified_at);
@@ -17,7 +17,12 @@ export default function BenefitCard({ benefit }: { benefit: BenefitListItem }) {
       style={{ textDecoration: "none", color: "inherit", display: "block", height: "100%" }}
     >
       <Card variant="outlined" sx={{ height: "100%", display: "flex", flexDirection: "column" }}>
-        <CategoryArt slug={category?.slug} height={132} />
+        <ProgramArt
+          slug={benefit.slug}
+          categorySlug={category?.slug}
+          height={250}
+          sizes="(min-width: 900px) 300px, 100vw"
+        />
         <CardContent sx={{ flexGrow: 1 }}>
           <Typography variant="h3" component="h2" gutterBottom>
             {benefit.title}

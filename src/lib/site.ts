@@ -11,6 +11,13 @@ export const SITE_DESCRIPTION =
 
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const;
 
+// Object storage base (Backblaze B2). Empty means assets come from /public.
+export const ASSET_BASE = (process.env.NEXT_PUBLIC_ASSET_BASE_URL ?? "").replace(/\/+$/, "");
+
+export function assetUrl(path: string) {
+  return `${ASSET_BASE}${path.startsWith("/") ? path : `/${path}`}`;
+}
+
 export function absoluteUrl(path: string) {
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }

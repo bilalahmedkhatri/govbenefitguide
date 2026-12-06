@@ -77,7 +77,7 @@ export default async function BenefitsPage({ searchParams }: Props) {
       {benefits.length ? (
         <Grid container spacing={3}>
           {benefits.map((benefit) => (
-            <Grid key={benefit.id} size={{ xs: 12, md: 6 }}>
+            <Grid key={benefit.id} size={{ xs: 12, md: 4 }}>
               <BenefitCard benefit={benefit} />
             </Grid>
           ))}

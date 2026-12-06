@@ -9,8 +9,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BenefitCard from "@/components/benefits/benefit-card";
+import ProgramArt from "@/components/benefits/program-art";
+import TiptapContent, { type TiptapNode } from "@/components/content/tiptap-content";
 import Breadcrumbs from "@/components/layout/breadcrumbs";
-import CategoryArt from "@/components/media/category-art";
 import BreadcrumbJsonLd from "@/components/seo/breadcrumb-json-ld";
 import JsonLd from "@/components/seo/json-ld";
 import {
@@ -132,6 +133,14 @@ export default async function BenefitPage({ params }: Props) {
         </Typography>
       )}
 
+      <Box sx={{ mb: 4, borderRadius: 1, overflow: "hidden" }}>
+        <ProgramArt
+          slug={benefit.slug}
+          categorySlug={benefit.categories[0]?.category.slug}
+          height={320}
+        />
+      </Box>
+
       <Grid container spacing={4}>
         <Grid size={{ xs: 12, md: 8 }}>
           {(benefit.amount_description || benefit.administering_agency || benefit.application_method) && (
@@ -166,6 +175,12 @@ export default async function BenefitPage({ params }: Props) {
               </Stack>
             </Box>
           )}
+
+          {benefit.content ? (
+            <Box component="section" sx={{ mb: 4 }}>
+              <TiptapContent doc={benefit.content as TiptapNode} />
+            </Box>
+          ) : null}
 
           {(benefit.eligibility_summary || benefit.eligibility_conditions.length > 0) && (
             <Box component="section" sx={{ mb: 4 }}>
@@ -249,17 +264,12 @@ export default async function BenefitPage({ params }: Props) {
         </Grid>
 
         <Grid size={{ xs: 12, md: 4 }}>
-          <CategoryArt
-            slug={benefit.categories[0]?.category.slug}
-            height={150}
-          />
           <Box
             sx={{
               border: 1,
               borderColor: "divider",
               borderRadius: 1,
               p: 3,
-              mt: 2,
               position: { md: "sticky" },
               top: { md: 96 },
             }}
@@ -296,6 +306,11 @@ export default async function BenefitPage({ params }: Props) {
               Gov Benefit Guide is independent and not affiliated with any
               government. Confirm details with the administering agency before
               applying.
+            </Typography>
+            <Typography variant="body2" sx={{ mt: 2 }}>
+              New to a program? Read the{" "}
+              <Link href="/guides">guide to applying safely</Link> or the{" "}
+              <Link href="/disclaimer">disclaimer</Link>.
             </Typography>
           </Box>
         </Grid>

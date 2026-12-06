@@ -44,6 +44,7 @@ export default function ContentPage({
   title,
   description,
   showUpdated = false,
+  lastUpdated = LAST_UPDATED,
   showContactCallout = false,
   relatedLinks,
   children,
@@ -51,6 +52,7 @@ export default function ContentPage({
   title: string;
   description: string;
   showUpdated?: boolean;
+  lastUpdated?: string;
   showContactCallout?: boolean;
   relatedLinks?: RelatedLink[];
   children: ReactNode;
@@ -76,7 +78,7 @@ export default function ContentPage({
             </Typography>
             {showUpdated && (
               <Typography variant="caption" color="text.secondary" component="p" sx={{ mt: 2 }}>
-                Last updated {LAST_UPDATED}
+                Last updated {lastUpdated}
               </Typography>
             )}
           </Box>

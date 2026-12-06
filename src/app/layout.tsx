@@ -5,7 +5,7 @@ import Footer from "@/components/layout/footer";
 import Header from "@/components/layout/header";
 import Providers from "@/components/providers";
 import JsonLd from "@/components/seo/json-ld";
-import { getCountries } from "@/lib/data/reference";
+import { getCategories, getCountries } from "@/lib/data/reference";
 import {
   OG_IMAGE_SIZE,
   SITE_DESCRIPTION,
@@ -62,6 +62,7 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const countries = await getCountries();
   const navCountries = countries.map(({ name, slug }) => ({ name, slug }));
+  const navCategories = (await getCategories()).map(({ name, slug }) => ({ name, slug }));
 
   return (
     <html lang="en" className={geistSans.variable}>
@@ -108,7 +109,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           >
             Skip to content
           </Box>
-          <Header countries={navCountries} />
+          <Header countries={navCountries} categories={navCategories} />
           <Box component="main" id="main-content">
             {children}
           </Box>

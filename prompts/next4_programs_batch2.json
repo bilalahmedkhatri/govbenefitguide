@@ -1,0 +1,98 @@
+{
+  "batch": 2,
+  "prepared_on": "2026-12-04",
+  "note": "Assignment list for the master prompt. Each candidate_url was returned by an official-domain search on 2026-12-04; the researcher must still open it and record the exact page used. None of these slugs overlap with batch 1; compare with your existing-slug list before sending.",
+  "programs": [
+    {
+      "n": 1,
+      "program": "Supplemental Nutrition Assistance Program (SNAP)",
+      "country_code": "US",
+      "suggested_slug": "supplemental-nutrition-assistance-program-snap",
+      "administering_agency": "US Department of Agriculture (Food and Nutrition Administration; formerly Food and Nutrition Service)",
+      "categories": ["food-nutrition"],
+      "program_type": "benefit",
+      "review_interval_days": 60,
+      "regions": [],
+      "candidate_url": "https://www.fna.usda.gov/snap/recipient/eligibility",
+      "also_check": ["https://www.fna.usda.gov/snap/recipient/apply-for-benefits", "https://www.fna.usda.gov/snap/eligibility/elderly-disabled-special-rules"],
+      "researcher_flags": [
+        "USDA search results show the site now brands itself FNA (fna.usda.gov); older fns.usda.gov pages still exist. Use the current host and say so.",
+        "A USDA page states the One Big Beautiful Bill Act of 2025 changes SNAP work requirements and non-citizen eligibility. Read the current rules; do not use older pages.",
+        "States run applications, so create a federal record and flag that state records are needed for application steps."
+      ]
+    },
+    {
+      "n": 2,
+      "program": "Canada Child Benefit (CCB)",
+      "country_code": "CA",
+      "suggested_slug": "canada-child-benefit-ccb",
+      "administering_agency": "Canada Revenue Agency",
+      "categories": ["family-childcare"],
+      "program_type": "benefit",
+      "review_interval_days": 90,
+      "regions": [],
+      "candidate_url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit.html",
+      "also_check": ["https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html", "https://www.canada.ca/en/revenue-agency/services/child-family-benefits.html"],
+      "researcher_flags": [
+        "The canonical overview page may be canada-child-benefit-overview.html; confirm which page is current.",
+        "Payment amounts depend on the benefit year (July to June) and adjusted family net income; record the year and state 'varies' where amounts are not on the page.",
+        "Provincial and territorial child benefits have their own pages and need separate records."
+      ]
+    },
+    {
+      "n": 3,
+      "program": "Universal Credit",
+      "country_code": "GB",
+      "suggested_slug": "universal-credit",
+      "administering_agency": "Department for Work and Pensions",
+      "categories": ["financial-assistance"],
+      "program_type": "benefit",
+      "review_interval_days": 60,
+      "regions": [],
+      "candidate_url": "https://www.gov.uk/universal-credit",
+      "also_check": ["https://www.gov.uk/universal-credit/eligibility", "https://www.gov.uk/universal-credit/overview"],
+      "researcher_flags": [
+        "Use country code GB, not UK.",
+        "Rates and the £16,000 capital limit change; read them from the gov.uk pages opened today, not from third-party sites such as Which?.",
+        "Northern Ireland has nidirect.gov.uk pages; keep one record per official page and note NI separately.",
+        "Pages mention the Migration Notice process for people on older benefits; describe it only as written."
+      ]
+    },
+    {
+      "n": 4,
+      "program": "JobSeeker Payment",
+      "country_code": "AU",
+      "suggested_slug": "jobseeker-payment",
+      "administering_agency": "Services Australia (Centrelink)",
+      "categories": ["employment-unemployment"],
+      "program_type": "benefit",
+      "review_interval_days": 60,
+      "regions": [],
+      "candidate_url": "https://www.servicesaustralia.gov.au/jobseeker-payment",
+      "also_check": ["https://www.servicesaustralia.gov.au/who-can-get-jobseeker-payment", "https://www.servicesaustralia.gov.au/individuals/services/centrelink/jobseeker-payment/who-can-get-it/residence-rules", "https://my.gov.au/en/services/work/recently-unemployed/payments-to-help-if-you-ve-lost-your-job/payments-to-help-job-seekers/JobSeeker-payment"],
+      "researcher_flags": [
+        "Payment is made every 2 weeks per a Services Australia page; rates and income/assets test thresholds update regularly, so record only what the page shows today.",
+        "Residence rules include a newly arrived resident's waiting period (2 or 4 years, with exemptions); read the residence-rules page in full.",
+        "Youth Allowance (job seeker) is a separate program with its own page; do not merge."
+      ]
+    },
+    {
+      "n": 5,
+      "program": "Old Age Security (OAS) pension",
+      "country_code": "CA",
+      "suggested_slug": "old-age-security-oas-pension",
+      "administering_agency": "Employment and Social Development Canada (Service Canada)",
+      "categories": ["seniors-retirement"],
+      "program_type": "benefit",
+      "review_interval_days": 90,
+      "regions": [],
+      "candidate_url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security.html",
+      "also_check": ["https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html", "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html", "https://www.canada.ca/en/employment-social-development/programs/old-age-security/reports/oas-toolkit.html"],
+      "researcher_flags": [
+        "Maximum amounts change every quarter (the page shows different figures for different quarters); record the quarter shown on the day you open it and say the maximums are not guaranteed.",
+        "The Guaranteed Income Supplement, Allowance and Allowance for the Survivor are related but separate programs; give each its own record if they have their own pages.",
+        "Legislation: the Old Age Security Act can be added as a second source only if you open the Justice Laws page."
+      ]
+    }
+  ]
+}

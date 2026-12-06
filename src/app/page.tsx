@@ -9,10 +9,14 @@ import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import Link from "next/link";
 import BenefitCard from "@/components/benefits/benefit-card";
-import CategoryArt from "@/components/media/category-art";
+import BenefitRowCard from "@/components/benefits/benefit-row-card";
+import BenefitSpotlightCard from "@/components/benefits/benefit-spotlight-card";
+import ProgramDetailCard from "@/components/benefits/program-detail-card";
+import ProgramMarquee from "@/components/benefits/program-marquee";
 import CountryFlag from "@/components/media/country-flag";
 import HeroArt from "@/components/media/hero-art";
 import { getPublishedBenefits } from "@/lib/data/benefits";
+import { programLogos } from "@/lib/program-logos";
 import { getCategories, getCountries } from "@/lib/data/reference";
 import { FINDER_NEEDS } from "@/lib/finder-needs";
 import { formatDate } from "@/lib/format";
@@ -42,18 +46,11 @@ export default async function Home() {
   ]);
 
   const programsByCountry = new Map<string, number>();
-  const programsByCategory = new Map<string, number>();
   for (const benefit of benefits) {
     programsByCountry.set(
       benefit.country.slug,
       (programsByCountry.get(benefit.country.slug) ?? 0) + 1,
     );
-    for (const entry of benefit.categories) {
-      programsByCategory.set(
-        entry.category.slug,
-        (programsByCategory.get(entry.category.slug) ?? 0) + 1,
-      );
-    }
   }
 
   const regionCount = countries.reduce(
@@ -61,6 +58,20 @@ export default async function Home() {
     0,
   );
   const latest = benefits.slice(0, 6);
+  const logos = programLogos();
+
+  // One program per category, skipping the ones already shown as "recently added".
+  const latestIds = new Set(latest.map((benefit) => benefit.id));
+  const featuredCategories = new Set<string>();
+  const featured = benefits
+    .filter((benefit) => !latestIds.has(benefit.id))
+    .filter((benefit) => {
+      const slug = benefit.categories[0]?.category.slug;
+      if (!slug || featuredCategories.has(slug)) return false;
+      featuredCategories.add(slug);
+      return true;
+    })
+    .slice(0, 8);
 
   const situationNeeds = SITUATION_NEEDS.flatMap((value) => {
     const need = FINDER_NEEDS.find((entry) => entry.value === value);
@@ -157,6 +168,14 @@ export default async function Home() {
         ))}
       </Grid>
 
+      <ProgramMarquee
+        programs={benefits.map((benefit) => ({
+          title: benefit.title,
+          slug: benefit.slug,
+          logo: logos.get(benefit.slug) ?? null,
+        }))}
+      />
+
       <Box component="section" sx={{ mt: { xs: 8, md: 10 } }}>
         <Stack
           direction={{ xs: "column", sm: "row" }}
@@ -201,46 +220,49 @@ export default async function Home() {
         </Grid>
       </Box>
 
-      <Box component="section" sx={{ mt: { xs: 8, md: 10 } }}>
-        <Stack
-          direction={{ xs: "column", sm: "row" }}
-          justifyContent="space-between"
-          alignItems={{ sm: "baseline" }}
-          spacing={1}
-          sx={{ mb: 3 }}
-        >
-          <Typography variant="h2" component="h2">
-            Browse by category
-          </Typography>
-          <Link href="/categories" style={{ color: "inherit" }}>
-            <Typography variant="body2" color="primary">
-              View all categories
+      {featured.length > 0 && (
+        <Box component="section" sx={{ mt: { xs: 8, md: 10 } }}>
+          <Stack
+            direction={{ xs: "column", sm: "row" }}
+            justifyContent="space-between"
+            alignItems={{ sm: "baseline" }}
+            spacing={1}
+            sx={{ mb: 1 }}
+          >
+            <Typography variant="h2" component="h2">
+              Programs you can check right now
             </Typography>
-          </Link>
-        </Stack>
-        <Grid container spacing={2}>
-          {categories.map((category) => (
-            <Grid key={category.id} size={{ xs: 6, sm: 4, md: 3 }}>
-              <Link
-                href={`/categories/${category.slug}`}
-                style={{ textDecoration: "none", color: "inherit", display: "block", height: "100%" }}
-              >
-                <Card variant="outlined" sx={{ height: "100%" }}>
-                  <CategoryArt slug={category.slug} height={96} />
-                  <CardContent sx={{ py: 1.5 }}>
-                    <Typography variant="subtitle2" component="h3">
-                      {category.name}
-                    </Typography>
-                    <Typography variant="caption" color="text.secondary">
-                      {programsByCategory.get(category.slug) ?? 0} published
-                    </Typography>
-                  </CardContent>
-                </Card>
-              </Link>
+            <Link href="/benefits" style={{ color: "inherit" }}>
+              <Typography variant="body2" color="primary">
+                Browse all {benefits.length} programs
+              </Typography>
+            </Link>
+          </Stack>
+          <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
+            Published listings with the administering agency, what the program
+            provides, and the date an editor last checked the official source.
+          </Typography>
+          <Grid container spacing={3}>
+            <Grid size={{ xs: 12 }}>
+              <Stack spacing={3}>
+                <BenefitRowCard benefit={featured[0]} imagePosition="left" />
+                {featured[1] && <BenefitRowCard benefit={featured[1]} imagePosition="center" />}
+                {featured[2] && <BenefitRowCard benefit={featured[2]} imagePosition="right" />}
+              </Stack>
             </Grid>
-          ))}
-        </Grid>
-      </Box>
+            {featured.slice(3, 5).map((benefit) => (
+              <Grid key={benefit.id} size={{ xs: 12, sm: 6 }}>
+                <BenefitSpotlightCard benefit={benefit} />
+              </Grid>
+            ))}
+            {featured.slice(5).map((benefit) => (
+              <Grid key={benefit.id} size={{ xs: 12, md: 4 }}>
+                <ProgramDetailCard benefit={benefit} />
+              </Grid>
+            ))}
+          </Grid>
+        </Box>
+      )}
 
       {latest.length > 0 && (
         <Box component="section" sx={{ mt: { xs: 8, md: 10 } }}>
