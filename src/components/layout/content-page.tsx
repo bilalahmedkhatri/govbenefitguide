@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import Container from "@mui/material/Container";
@@ -18,7 +19,7 @@ const CONTENT_ID = "page-content";
 
 type RelatedLink = { label: string; href: string; description?: string };
 
-export function ContentSection({ title, children }: { title: string; children: ReactNode }) {
+export function ContentSection({ title, id, children }: { title: string; id?: string; children: ReactNode }) {
   return (
     <Paper
       component="section"
@@ -32,7 +33,7 @@ export function ContentSection({ title, children }: { title: string; children: R
         "& > :last-child": { mb: 0 },
       }}
     >
-      <Typography variant="h2" component="h2">
+      <Typography variant="h2" component="h2" id={id}>
         {title}
       </Typography>
       {children}
@@ -64,7 +65,7 @@ export default function ContentPage({
         <Container sx={{ pt: { xs: 2, md: 3 }, pb: { xs: 4, md: 5 } }}>
           <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: title }]} />
 
-          <Box sx={{ maxWidth: "70ch" }}>
+          <Box sx={{ maxWidth: "78ch" }}>
             <Typography variant="h1" component="h1" sx={{ mt: 1.5 }}>
               {title}
             </Typography>
@@ -87,26 +88,27 @@ export default function ContentPage({
 
       <Container sx={{ py: { xs: 4, md: 6 } }}>
         <Grid container spacing={{ xs: 3, md: 4 }}>
-          <Grid size={{ xs: 12, md: 8, lg: 9 }} sx={{ order: { xs: 1, md: 1 } }}>
+          <Grid size={{ xs: 12, md: 8, lg: 9 }} sx={{ minWidth: 0 }}>
             <Paper variant="outlined" sx={{ p: { xs: 2.5, sm: 3.5, md: 4 }, borderRadius: 2 }}>
               <Box
                 id={CONTENT_ID}
                 sx={{
-                  maxWidth: "70ch",
+                  maxWidth: "100%",
+                  "& > h2, & section > h2": { scrollMarginTop: 110 },
+                  "& p, & ul, & ol": { maxWidth: "78ch" },
                   "& > h2": {
                     mt: 4,
                     mb: 1.5,
                     pt: 3,
                     borderTop: 1,
                     borderColor: "divider",
-                    scrollMarginTop: 96,
                     "&:first-of-type": { mt: 0, pt: 0, borderTop: 0 },
                   },
                   "& h3": { mt: 3, mb: 1 },
                   "& p": { mb: 2 },
                   "& ul, & ol": { pl: 3, mb: 2 },
                   "& li": { mb: 1 },
-                  "& a": { color: "primary.main" },
+                  "& a": { color: "primary.main", overflowWrap: "anywhere" },
                   "& > :last-child": { mb: 0 },
                 }}
               >
@@ -130,11 +132,11 @@ export default function ContentPage({
                 </Typography>
                 <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
                   Report a correction or ask a question at{" "}
-                  <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+                  <a href={contactHref()}>{CONTACT_EMAIL}</a>.
                   Do not send Social Security, National Insurance, or bank details.
                 </Typography>
                 <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
-                  <Button href="mailto:contact@govbenefitguide.com" variant="contained" size="small">
+                  <Button href={contactHref()} variant="contained" size="small">
                     Email us
                   </Button>
                   <Button href="/corrections-policy" variant="text" size="small">

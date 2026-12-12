@@ -1,14 +1,16 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Button from "@mui/material/Button";
 import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage, { ContentSection } from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact",
+  title: "Contact us",
   description:
     "Contact Gov Benefit Guide about a listing correction, an accessibility barrier, a privacy question, or a security issue. Email is the only support channel.",
   path: "/contact",
@@ -17,10 +19,10 @@ export const metadata: Metadata = pageMetadata({
 export default function ContactPage() {
   return (
     <ContentPage
-      title="Contact"
-      description="Questions about a listing, a correction, or this website."
+      title="Contact us"
+      description="Find the right contact for a listing correction, an accessibility barrier, a privacy question, or an issue with your benefit application."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       relatedLinks={[
         {
           label: "Corrections policy",
@@ -53,14 +55,14 @@ export default function ContactPage() {
           Email the directory
         </Typography>
         <Typography variant="body1" sx={{ mb: 1 }}>
-          <Link href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</Link>
+          <Link href={contactHref()}>{CONTACT_EMAIL}</Link>
         </Typography>
         <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
           Reporting a correction? Include the page URL, what is incorrect, and a
           link to the official source that shows the correct information.
         </Typography>
         <Stack direction={{ xs: "column", sm: "row" }} spacing={1.5}>
-          <Button href="mailto:contact@govbenefitguide.com" variant="contained" size="small">
+          <Button href={contactHref()} variant="contained" size="small">
             Send an email
           </Button>
           <Button href="/corrections-policy" variant="text" size="small">
@@ -69,64 +71,27 @@ export default function ContactPage() {
         </Stack>
       </Paper>
 
-      <ContentSection title="The only support channel">
+      <ContentSection title="Who to contact">
+      <ContentTable
+        caption="Choose the right contact"
+        columns={["Issue","What to include","Where to go"]}
+        rows={[
+          ["Wrong information or a broken link", "Send the listing URL, describe what is wrong, and share an official source if you have one.", <Link key="Listing correction" href={contactHref("Listing correction")}>Listing correction</Link>],
+          ["Missing program", "Send the program name, country or region, and official government link. A suggestion does not guarantee a listing.", <Link key="Program suggestion" href={contactHref("Program suggestion")}>Program suggestion</Link>],
+          ["Accessibility barrier", "Send the page URL, what you tried, and your browser or assistive technology if relevant.", <Link key="Accessibility" href={contactHref("Accessibility")}>Accessibility</Link>],
+          ["Privacy request", "Describe the request without sending identity documents. If it concerns a message, use the same email address if possible.", <Link key="Privacy request" href={contactHref("Privacy request")}>Privacy request</Link>],
+          ["Site security issue", "Send the affected URL and a short description. Do not include credentials or other people's information.", <Link key="Security" href={contactHref("Security")}>Security</Link>],
+          ["Eligibility, application, payment, or appeal", "Use the agency's secure portal and follow the instructions in your official notice. Do not send case documents to us.", <Link key="/guides#official-benefit-portals" href="/guides#official-benefit-portals">Find the official agency</Link>],
+        ]}
+      />
         <Typography variant="body1" component="p">
-          Email is the only way to reach Gov Benefit Guide. There is no phone
-          line, live chat, postal address, or in-person service, and the site does
-          not offer casework or application help. Using email also gives you a
-          written record of what you reported and what changed.
-        </Typography>
-        <Typography variant="body1" component="p">
-          We do not promise a fixed response time. The directory is small, and
-          checking a correction against an official source can take more than one
-          exchange. Reports that identify a specific page, a specific error, and
-          an official source are the quickest to resolve.
-        </Typography>
-      </ContentSection>
-
-      <ContentSection title="What we can help with">
-        <Typography variant="body1" component="p">
-          We can explain how a listing was sourced, correct a description, fix a
-          broken or redirected official link, update a country or topic label,
-          address an accessibility barrier on this site, answer a question about
-          the privacy policy, and look into a security report. We can also tell
-          you which agency to contact when a program page points to the wrong
-          office.
-        </Typography>
-        <Typography variant="body1" component="p">
-          For a listing correction, include the page URL, what is wrong, and the
-          official source that shows the correct information. The{" "}
-          <Link href="/corrections-policy">corrections policy</Link> explains what
-          happens next.
-        </Typography>
-      </ContentSection>
-
-      <ContentSection title="What we cannot help with">
-        <Typography variant="body1" component="p">
-          We cannot confirm your eligibility, calculate an amount, check or
-          complete an application, comment on a decision, chase a payment, or
-          contact an agency on your behalf. We cannot give legal, financial, tax,
-          immigration, or medical advice. Those questions must go to the
-          administering agency named on the program page, or to a qualified
-          adviser in the relevant country.
-        </Typography>
-        <Typography variant="body1" component="p">
-          A complaint about a government office, a delay, or a decision is outside
-          our control. The agency’s own complaints or review process is the right
-          route, and the official page linked from the listing should explain it.
+          Email is the directory&apos;s only support channel. We do not have a phone line or live chat and cannot check applications or make decisions. We do not promise a fixed reply time.
         </Typography>
       </ContentSection>
 
       <ContentSection title="Before you email">
         <Typography variant="body1" component="p">
-          Many questions are already answered on the site. The{" "}
-          <Link href="/guides">guides</Link> explain how to read a listing and
-          apply safely, the <Link href="/disclaimer">disclaimer</Link> explains
-          the limits of the information, and the{" "}
-          <Link href="/editorial-policy">editorial policy</Link> explains how
-          listings are sourced and reviewed. If you are looking for a program,
-          start with the <Link href="/finder">benefit finder</Link> or{" "}
-          <Link href="/categories">browse by topic</Link>.
+          Use the <Link href="/finder">benefit finder</Link> if you are looking for a program. For a case already in progress, contact the agency named in your notice or on the program page.
         </Typography>
       </ContentSection>
 
@@ -149,7 +114,7 @@ export default function ContactPage() {
       <ContentSection title="Security reports">
         <Typography variant="body1" component="p">
           If you believe you have found a security problem on this site, email{" "}
-          <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
+          <a href={contactHref()}>{CONTACT_EMAIL}</a>{" "}
           with “Security” in the subject and enough detail to reproduce the issue.
           Please do not access, change, or download other people’s data, and do
           not run disruptive tests against the live site. We will investigate and

@@ -1,8 +1,10 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -31,7 +33,7 @@ export default function PrivacyPage() {
       title="Privacy policy"
       description="What this website collects, what it never asks for, and how the small amount of data it handles is protected."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
     >
       <Typography variant="h2" component="h2">
         Overview
@@ -60,6 +62,16 @@ export default function PrivacyPage() {
         it links to.
       </Typography>
 
+      <ContentTable
+        caption="Data used by the directory"
+        columns={["Item","Why it is used","What visitors should know"]}
+        rows={[
+          ["Page requests and technical details", "Deliver pages, troubleshoot errors, and prevent abuse.", "Hosting or delivery providers may log request data."],
+          ["Search terms and filters", "Find matching listings.", "Terms can appear in the page URL, browser history, and request logs. Do not type personal information."],
+          ["Email you send", "Respond to your message or investigate an issue.", "Your address and message reach our email provider. Do not include documents, account credentials, or benefit identifiers."],
+        ]}
+      />
+
       <Typography variant="h2" component="h2">
         Information we collect
       </Typography>
@@ -70,7 +82,7 @@ export default function PrivacyPage() {
       <Typography variant="body1" component="p">
         There are no contact forms, newsletters, accounts, or saved-benefit features
         on the public site. If you email{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>,
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>,
         we receive your email address, your name if you sign the message, and
         whatever you write, including any attachments. We use that only to answer
         you, correct a listing, or fix an accessibility or technical problem.
@@ -90,7 +102,7 @@ export default function PrivacyPage() {
         When you use the search box or the benefit finder, the words you type and the
         country or topic you select are placed in the page address, for example{" "}
         <code>/search?q=housing</code> or{" "}
-        <code>/finder?country=us&amp;need=disability-support</code>. They are used to
+        <code>/finder?country=united-states&amp;need=disability-support</code>. They are used to
         fetch and display matching listings. They are not saved to an account or a
         visitor profile, because the site has neither.
       </Typography>
@@ -98,8 +110,7 @@ export default function PrivacyPage() {
         Two things follow from this. First, because the terms are in the address,
         they may be saved in your browser history and may be visible to anyone with
         access to your device. Second, the address is part of the request our hosting
-        provider receives, so search and filter terms may appear in short-lived
-        server or content-delivery logs alongside your IP address. Some topics can
+        provider receives, so search and filter terms may appear in server or content-delivery logs alongside your IP address. Some topics can
         imply something sensitive, such as a disability, low income, or housing
         difficulty. We do not use those terms to infer anything about you, build a
         profile, or target advertising, but you may prefer to use a private window
@@ -211,20 +222,10 @@ export default function PrivacyPage() {
         Service providers and international transfers
       </Typography>
       <Typography variant="body1" component="p">
-        The site is hosted on Vercel, and directory content is stored in Supabase.
-        A content-delivery network may sit in front of the site, and email sent to
-        our contact address is handled by our email provider. These providers have
-        their own privacy policies and process data under their own terms. We choose
-        providers that offer data-processing terms and, where required, standard
-        contractual clauses for international transfers.
+        Directory content is served from Supabase. Hosting, content delivery, and email providers may also process the data needed to deliver pages or respond to messages. When you open a government site, its own privacy notice applies.
       </Typography>
       <Typography variant="body1" component="p">
-        The hosting and database providers are global companies, so technical data
-        may be processed in the United States and other countries where they operate.
-        Where the law requires safeguards for a transfer out of the UK, the EU,
-        Canada, or Australia, we rely on those provider safeguards. Links to
-        government websites are not service providers; once you follow one, that
-        website’s own privacy policy applies.
+        Depending on which providers and regions are used, request or email data may be processed outside your country. You can contact us to ask about the providers and handling relevant to your request.
       </Typography>
 
       <Typography variant="h2" component="h2">
@@ -316,7 +317,7 @@ export default function PrivacyPage() {
         Text messages and phone numbers
       </Typography>
       <Typography variant="body1" component="p">
-        We do not collect mobile phone numbers and do not send text messages,
+        The public site does not ask for phone numbers or send text messages,
         marketing calls, or automated calls. There is no SMS opt-in on this site. If
         that changes, we will add a separate notice explaining the program, the
         message frequency, and how to stop, and we will honour STOP and HELP
@@ -358,62 +359,35 @@ export default function PrivacyPage() {
         exercising these rights.
       </Typography>
       <Typography variant="body1" component="p">
-        To make a request, email{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
-        with “Privacy request” in the subject line. Because the site does not have
-        accounts or visitor profiles, we may hold little or nothing that can be
-        linked to you. If we do hold an email you sent, we may ask you to confirm that
-        you can receive mail at that address before we act. We respond within the
-        time required by applicable law, generally within 30 days, and we will explain
-        if we need more time or cannot locate any data.
+        To make a request, email{" "} <Link href={contactHref("Privacy request")}>{CONTACT_EMAIL}</Link>{" "} with &quot;Privacy request&quot; in the subject. We may ask you to confirm access to the email address involved. We handle requests within the timeframe required by applicable law.
       </Typography>
 
       <Typography variant="h3" component="h3">
         California (CCPA/CPRA)
       </Typography>
       <Typography variant="body1" component="p">
-        If you are a California resident, you have the right to know what personal
-        information we collect, request deletion or correction, and opt out of the
-        sale or sharing of personal information. We do not sell or share personal
-        information as those terms are defined by the CCPA/CPRA, and we have not done
-        so in the past 12 months, so there is no sale or sharing to opt out of. We do
-        not collect sensitive personal information for the purpose of inferring
-        characteristics. We will not discriminate against you for making a request.
-        You may use an authorised agent, and we will respond within 45 days, with one
-        45-day extension where allowed.
+        If the California Consumer Privacy Act applies, it provides rights including access, deletion, correction, and opting out of sale or sharing. See the <a href="https://oag.ca.gov/privacy/ccpa" rel="noreferrer" referrerPolicy="no-referrer">California Attorney General&apos;s CCPA guidance</a>.
       </Typography>
 
       <Typography variant="h3" component="h3">
         United Kingdom and European Union
       </Typography>
       <Typography variant="body1" component="p">
-        If you are in the UK or the EU, you have the rights described above under the
-        UK GDPR or GDPR, including access, rectification, erasure, restriction,
-        objection, portability, and withdrawal of consent. You may lodge a complaint
-        with the UK Information Commissioner’s Office (ICO) or your local supervisory
-        authority. We do not carry out automated decision-making or profiling, and we
-        do not use non-essential cookies without consent.
+        Where UK or EU data protection law applies, you may have rights to access, correct, or delete data, among others. See the <a href="https://ico.org.uk/for-the-public/" rel="noreferrer" referrerPolicy="no-referrer">UK Information Commissioner&apos;s Office</a> or your local supervisory authority.
       </Typography>
 
       <Typography variant="h3" component="h3">
         Canada
       </Typography>
       <Typography variant="body1" component="p">
-        If you are in Canada, the Personal Information Protection and Electronic
-        Documents Act (PIPEDA) gives you the right to access and correct personal
-        information and to challenge our compliance. You may contact the Office of
-        the Privacy Commissioner of Canada. Quebec residents may have additional
-        rights under provincial privacy law.
+        Rights depend on the organisation and law that apply. See the <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/" rel="noreferrer" referrerPolicy="no-referrer">Office of the Privacy Commissioner of Canada</a> for guidance on access, correction, and complaints.
       </Typography>
 
       <Typography variant="h3" component="h3">
         Australia
       </Typography>
       <Typography variant="body1" component="p">
-        If you are in Australia, the Privacy Act 1988 (Cth) and the Australian
-        Privacy Principles give you the right to access and correct personal
-        information and to complain about how we handle it. You may contact the
-        Office of the Australian Information Commissioner (OAIC).
+        Where the Australian Privacy Principles apply, they cover access and correction, among other matters. See the <a href="https://www.oaic.gov.au/privacy/australian-privacy-principles" rel="noreferrer" referrerPolicy="no-referrer">Office of the Australian Information Commissioner</a>.
       </Typography>
 
       <Typography variant="h2" component="h2">
@@ -433,7 +407,7 @@ export default function PrivacyPage() {
       </Typography>
       <Typography variant="body1" component="p">
         Questions about this policy or how the site handles data can go to{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
         For a correction to a listing, include the page URL, what is wrong, and a
         link to the official source that shows the correct information; see the{" "}
         <Link href="/corrections-policy">corrections policy</Link>. For how listings

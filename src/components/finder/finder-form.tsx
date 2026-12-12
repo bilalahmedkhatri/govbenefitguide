@@ -28,7 +28,7 @@ export default function FinderForm({
 
   return (
     <Stack direction={{ xs: "column", md: "row" }} spacing={2} alignItems={{ md: "center" }}>
-      <FormControl size="small" sx={{ minWidth: 240 }}>
+      <FormControl size="small" sx={{ width: { xs: "100%", md: 240 }, minWidth: 0 }}>
         <InputLabel id="finder-country">Country</InputLabel>
         <Select
           labelId="finder-country"
@@ -45,7 +45,7 @@ export default function FinderForm({
         </Select>
       </FormControl>
 
-      <FormControl size="small" sx={{ minWidth: 320 }}>
+      <FormControl size="small" sx={{ width: { xs: "100%", md: 320 }, minWidth: 0 }}>
         <InputLabel id="finder-need">What do you need help with?</InputLabel>
         <Select
           labelId="finder-need"

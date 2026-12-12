@@ -1,6 +1,8 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -17,7 +19,7 @@ export default function AccessibilityPage() {
       title="Accessibility"
       description="Our approach to making the directory usable for everyone."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       relatedLinks={[
         {
           label: "Contact",
@@ -57,10 +59,7 @@ export default function AccessibilityPage() {
         Standard we aim for
       </Typography>
       <Typography variant="body1" component="p">
-        The site is designed against the Web Content Accessibility Guidelines
-        (WCAG) 2.2 level AA. We have not commissioned a formal third-party
-        accessibility audit, so we describe what is implemented and invite you to
-        report what is not working rather than claim certified conformance.
+        We aim toward the <a href="https://www.w3.org/TR/WCAG22/" rel="noreferrer" referrerPolicy="no-referrer">Web Content Accessibility Guidelines (WCAG) 2.2</a> at Level AA. We do not claim full conformance or independent certification.
       </Typography>
 
       <Typography variant="h2" component="h2">
@@ -96,8 +95,7 @@ export default function AccessibilityPage() {
           sense out of context.
         </Typography>
         <Typography component="li" variant="body1">
-          No animation that flashes, no autoplay, and no content that moves on its
-          own.
+          The home page program strip scrolls by default. Use its Pause button to stop it, or enable reduced motion in your device settings.
         </Typography>
       </Typography>
 
@@ -105,12 +103,7 @@ export default function AccessibilityPage() {
         How the site is tested
       </Typography>
       <Typography variant="body1" component="p">
-        Pages are checked with keyboard-only navigation, browser zoom, a narrow
-        viewport, and common screen readers. The checks cover the main journey:
-        opening the home page, browsing categories, opening a country page,
-        reading a benefit page, using the benefit finder, and using search and
-        filters. Heading order, focus order, link text, and form labels are
-        reviewed during those checks.
+        Prelaunch checks cover headings, keyboard navigation, visible focus, and layout at narrow screen sizes. This does not replace a complete assistive-technology or conformance evaluation.
       </Typography>
       <Typography variant="body1" component="p">
         Automated checks can catch missing labels or low contrast, but they cannot
@@ -118,6 +111,16 @@ export default function AccessibilityPage() {
         reader reports are the more useful signal, which is why the reporting
         route below matters.
       </Typography>
+
+      <ContentTable
+        caption="If you run into a barrier"
+        columns={["Barrier","What to try or report"]}
+        rows={[
+          ["Keyboard or focus problem", "Tell us which page and control were affected and what happened after you pressed Tab or Enter."],
+          ["Table or text hard to read", "Tell us your browser, zoom or text size, and the page. Wide tables can be scrolled within their own region."],
+          ["Government form or PDF is inaccessible", "Ask the agency for an accessible version. We can help locate the public agency contact."],
+        ]}
+      />
 
       <Typography variant="h2" component="h2">
         Known limitations
@@ -141,7 +144,7 @@ export default function AccessibilityPage() {
       </Typography>
       <Typography variant="body1" component="p">
         If something on this site is difficult to use, email{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>{" "}
         with “Accessibility” in the subject. Please include:
       </Typography>
       <Typography component="ul" variant="body1">
@@ -183,7 +186,7 @@ export default function AccessibilityPage() {
         reports are handled, and the{" "}
         <Link href="/privacy">privacy policy</Link> explains what data the site
         does and does not collect. Questions about this page can go to{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
       </Typography>
     </ContentPage>
   );

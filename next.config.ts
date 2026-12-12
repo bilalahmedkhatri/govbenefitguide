@@ -12,7 +12,15 @@ const renamedBenefitSlugs: Record<string, string> = {
   "hud-public-housing-assistance": "hud-public-housing",
 };
 
+const indexingEnabled = process.env.GBG_ALLOW_INDEXING === "true";
+
 const nextConfig: NextConfig = {
+  async headers() {
+    return indexingEnabled ? [] : [{
+      source: "/:path*",
+      headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+    }];
+  },
   cacheComponents: true,
   // Left off so unlisted dynamic params (e.g. an unknown benefit slug) must
   // finish rendering before a response starts, which keeps notFound() at 404.

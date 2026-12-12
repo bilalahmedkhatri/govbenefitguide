@@ -1,6 +1,8 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -17,7 +19,7 @@ export default function DisclaimerPage() {
       title="Disclaimer"
       description="The limits of the information in this directory, and why the official source always controls."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       relatedLinks={[
         {
           label: "Editorial policy",
@@ -144,7 +146,7 @@ export default function DisclaimerPage() {
         for benefit information or for help applying, do not pay. Use the
         official source listed on the program page and report the message to us
         at{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
       </Typography>
 
       <Typography variant="h2" component="h2">
@@ -178,12 +180,22 @@ export default function DisclaimerPage() {
       <Typography variant="body1" component="p">
         If a listing is wrong, out of date, or links to a page that has moved,
         email{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>{" "}
         with the page URL, what is incorrect, and the official source that shows
         the correct information. The{" "}
         <Link href="/corrections-policy">corrections policy</Link> explains what
         happens next, including when a listing is corrected or removed.
       </Typography>
+
+      <ContentTable
+        caption="Who can answer your question?"
+        columns={["Question","Go to"]}
+        rows={[
+          ["Do I qualify, how much can I receive, or is this program open?", "The official agency or its current program page."],
+          ["How do I apply, check a payment, or challenge a decision?", "The official application channel or the contact details in your notice."],
+          ["A listing here looks wrong or outdated.", <Link key="/corrections-policy" href="/corrections-policy">Report a correction to Gov Benefit Guide</Link>],
+        ]}
+      />
 
       <Typography variant="h2" component="h2">
         Limitation and contact
@@ -200,7 +212,7 @@ export default function DisclaimerPage() {
       </Typography>
       <Typography variant="body1" component="p">
         Questions about this disclaimer can go to{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
         Please do not send sensitive identifiers or documents to that address.
       </Typography>
     </ContentPage>

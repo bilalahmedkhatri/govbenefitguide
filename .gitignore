@@ -49,3 +49,8 @@ Thumbs.db
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local exports and unpublished research (keep reviewed source files tracked)
+/prompts/gsc-exports/
+/prompts/next_programs_us_batch4.json
+/test-json

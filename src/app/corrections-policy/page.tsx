@@ -1,6 +1,8 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -17,7 +19,7 @@ export default function CorrectionsPolicyPage() {
       title="Corrections policy"
       description="How we handle errors, outdated information, and missing programs."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       relatedLinks={[
         {
           label: "Editorial policy",
@@ -54,7 +56,7 @@ export default function CorrectionsPolicyPage() {
       </Typography>
       <Typography variant="body1" component="p">
         Email{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>{" "}
         with the subject “Correction”. Include:
       </Typography>
       <Typography component="ul" variant="body1">
@@ -131,6 +133,16 @@ export default function CorrectionsPolicyPage() {
         described from official material and has a source and verification date.
       </Typography>
 
+      <ContentTable
+        caption="How to report common issues"
+        columns={["Problem","Helpful evidence"]}
+        rows={[
+          ["Broken or redirected link", "The page URL, the link that failed, and the replacement agency link if known."],
+          ["Eligibility, amount, or deadline looks wrong", "Name the claim and link the official rules that contradict it. Please do not send a notice with personal details."],
+          ["Program is missing or closed", "Provide the program name, country or region, and the official page showing its status."],
+        ]}
+      />
+
       <Typography variant="h2" component="h2">
         What we cannot change
       </Typography>
@@ -176,7 +188,7 @@ export default function CorrectionsPolicyPage() {
         listings are sourced and reviewed, and the{" "}
         <Link href="/disclaimer">disclaimer</Link> explains the limits of the
         information. Questions about this policy can go to{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
       </Typography>
     </ContentPage>
   );

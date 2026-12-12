@@ -60,7 +60,7 @@ export default function BenefitFilters({
         </Stack>
       )}
 
-      <FormControl size="small" sx={{ minWidth: 220 }}>
+      <FormControl size="small" sx={{ width: { xs: "100%", md: 220 }, minWidth: 0 }}>
         <InputLabel id="country-filter">Country</InputLabel>
         <Select
           labelId="country-filter"
@@ -77,7 +77,7 @@ export default function BenefitFilters({
         </Select>
       </FormControl>
 
-      <FormControl size="small" sx={{ minWidth: 260 }}>
+      <FormControl size="small" sx={{ width: { xs: "100%", md: 260 }, minWidth: 0 }}>
         <InputLabel id="category-filter">Category</InputLabel>
         <Select
           labelId="category-filter"

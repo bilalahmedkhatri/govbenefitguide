@@ -19,7 +19,7 @@ export const instant = false;
 export const metadata: Metadata = pageMetadata({
   title: "Benefit Finder",
   description:
-    "Describe what you need help with and see published government programs that may be relevant in the United States, Canada, the United Kingdom, and Australia.",
+    "Choose a country and topic to see published government programs that may be relevant in the United States, Canada, the United Kingdom, and Australia.",
   path: "/finder",
 });
 

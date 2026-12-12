@@ -1,6 +1,8 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -17,7 +19,7 @@ export default function EditorialPolicyPage() {
       title="Editorial policy"
       description="The sourcing and review rules every published listing must meet."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       relatedLinks={[
         {
           label: "Corrections policy",
@@ -146,11 +148,19 @@ export default function EditorialPolicyPage() {
         both cannot go live.
       </Typography>
       <Typography variant="body1" component="p">
-        Changes to a published listing go through the same review, and the
-        previous version is kept in the revision history so a correction can be
-        traced. A reviewer checks the official source, the description, the
-        country and topic, and the application link before a change is published.
+        Material changes should be reviewed against the same checklist. The verification date moves forward only when the source has actually been checked. A working link by itself does not confirm the program rules.
       </Typography>
+
+      <ContentTable
+        caption="Publication checks"
+        columns={["Check","What reviewers look for"]}
+        rows={[
+          ["Source and coverage", "An official agency page that applies to the country or region shown."],
+          ["Claims and dates", "Eligibility, amounts and deadlines only to the extent the source supports them. Record the actual date checked."],
+          ["Application links", "A working official route that matches the program and its administering agency."],
+          ["Unverified material", "Keep drafts and automated summaries unpublished until a person checks the claims."],
+        ]}
+      />
 
       <Typography variant="h2" component="h2">
         Automated assistance
@@ -209,7 +219,7 @@ export default function EditorialPolicyPage() {
       <Typography variant="body1" component="p">
         Questions about this policy, or about how a particular listing was
         sourced, can go to{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
         Include the page URL so the right listing can be found. Please do not send
         Social Security, National Insurance, Social Insurance, or Tax File numbers,
         bank details, identity documents, or government account credentials.

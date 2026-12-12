@@ -21,7 +21,12 @@ const theme = createTheme({
   shape: { borderRadius: 8 },
   components: {
     MuiButtonBase: { defaultProps: { disableRipple: false } },
-    MuiContainer: { defaultProps: { maxWidth: "lg" } },
+    MuiContainer: {
+      defaultProps: { maxWidth: "lg" },
+      styleOverrides: {
+        maxWidthLg: { "@media (min-width: 1200px)": { maxWidth: 1440 } },
+      },
+    },
     MuiPaper: {
       styleOverrides: {
         root: { backgroundImage: "none" },

@@ -84,7 +84,7 @@ export default async function Home() {
   }));
 
   return (
-    <Container sx={{ py: { xs: 6, md: 8 } }}>
+    <Container sx={{ py: { xs: 6, md: 8, lg: 12 } }}>
       <Grid container spacing={{ xs: 4, md: 6 }} alignItems="center">
         <Grid size={{ xs: 12, md: 6 }}>
           <Typography variant="h1" component="h1" gutterBottom>
@@ -96,11 +96,11 @@ export default async function Home() {
             government source and shows when it was last verified.
           </Typography>
           <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
-            <Button variant="contained" size="large" href="/benefits">
-              Browse all programs
+            <Button variant="contained" size="large" href="/finder">
+              Find benefits
             </Button>
-            <Button variant="outlined" size="large" href="/finder">
-              Find benefits for your situation
+            <Button variant="outlined" size="large" href="/benefits">
+              Browse the directory
             </Button>
           </Stack>
           <Typography variant="caption" color="text.secondary" component="p" sx={{ mt: 2 }}>
@@ -147,6 +147,28 @@ export default async function Home() {
           ))}
         </Stack>
       </Box>
+
+      <Paper component="section" variant="outlined" aria-labelledby="getting-started"
+        sx={{ mt: { xs: 5, md: 7 }, p: { xs: 2.5, md: 4 } }}>
+        <Typography id="getting-started" variant="h2" component="h2" gutterBottom>
+          Start with the help you need
+        </Typography>
+        <Grid container spacing={{ xs: 2, md: 4 }}>
+          {[
+            ["1. Choose a country and topic", "Find programs for needs such as groceries, rent, or childcare."],
+            ["2. Open a program", "See what it offers, who runs it, and where to find the official rules."],
+            ["3. Apply with the agency", "Use the linked government service, not this directory, to confirm eligibility and apply."],
+          ].map(([title, description]) => (
+            <Grid key={title} size={{ xs: 12, md: 4 }}>
+              <Typography component="h3" variant="h3">{title}</Typography>
+              <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+                {description}
+              </Typography>
+            </Grid>
+          ))}
+        </Grid>
+        <Button href="/guides" sx={{ mt: 1.5 }}>How to use the directory</Button>
+      </Paper>
 
       <Grid container spacing={3} sx={{ mt: { xs: 6, md: 8 } }}>
         {[

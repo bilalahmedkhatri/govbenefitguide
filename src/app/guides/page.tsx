@@ -1,6 +1,9 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { officialBenefitResources } from "@/lib/official-benefit-resources";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage, { ContentSection } from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -17,13 +20,13 @@ export default function GuidesPage() {
       title="Guides"
       description="Practical notes on finding a program and applying safely."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       showContactCallout
       relatedLinks={[
         {
           label: "Benefit finder",
           href: "/finder",
-          description: "Describe your situation and see related programs.",
+          description: "Choose a country and topic to see related programs.",
         },
         {
           label: "Categories",
@@ -60,46 +63,30 @@ export default function GuidesPage() {
         </Typography>
       </ContentSection>
 
-      <ContentSection title="Start with your country">
+      <ContentSection title="Official benefit portals" id="official-benefit-portals">
         <Typography variant="body1" component="p">
-          Open the country page, then choose the topic that best matches what you
-          need. If you are unsure where a program belongs, try two or three
-          related topics rather than one narrow label.
+          Start with the country you live in. These government tools can help you find the right agency. For eligibility, deadlines, or a case in progress, follow the agency that administers the program.
         </Typography>
-        <Typography component="ul" variant="body1">
-          <Typography component="li" variant="body1">
-            <Link href="/country/united-states">United States</Link> — federal
-            programs plus state-level support.
-          </Typography>
-          <Typography component="li" variant="body1">
-            <Link href="/country/canada">Canada</Link> — federal programs plus
-            provincial and territorial support.
-          </Typography>
-          <Typography component="li" variant="body1">
-            <Link href="/country/united-kingdom">United Kingdom</Link> — reserved
-            and devolved support across England, Scotland, Wales, and Northern
-            Ireland.
-          </Typography>
-          <Typography component="li" variant="body1">
-            <Link href="/country/australia">Australia</Link> — federal payments
-            plus state and territory concessions.
-          </Typography>
-        </Typography>
+        <ContentTable caption="Where to start in each country" columns={["Country", "Government resource", "What it can help with"]}
+          rows={officialBenefitResources.map(([country, path, url, name, description]) => [
+            <Link key={path} href={path}>{country}</Link>,
+            <a key={url} href={url} rel="noreferrer" referrerPolicy="no-referrer">{name}</a>,
+            description,
+          ])}
+        />
       </ContentSection>
 
       <ContentSection title="Use a plain-language topic">
         <Typography variant="body1" component="p">
-          The <Link href="/finder">benefit finder</Link> takes a short description
-          such as “rent help”, “food”, “heating bill”, or “child benefit” and
+          The <Link href="/finder">benefit finder</Link> lets you pick a category such as “rent help”, “food”, “heating bill”, or “child benefit” and
           shows published programs related to that topic and country. It is a
           discovery tool: it does not score you, rank programs by your chance of
           success, or produce a decision. The order of results is not a judgment
           about you.
         </Typography>
         <Typography variant="body1" component="p">
-          If the finder returns little, try a broader word. “Help with bills” will
-          usually surface more than a very specific phrase, and you can narrow the
-          results by topic afterwards on <Link href="/categories">categories</Link>.
+          If you get few results, try a related topic or use <Link href="/search">search</Link> to look up a program by name.
+          A missing listing does not mean help is unavailable. Check the official agency for your area.
         </Typography>
       </ContentSection>
 
@@ -258,7 +245,7 @@ export default function GuidesPage() {
           Verify the program on the official source linked from the listing. If a
           message claims to come from this site and asks for payment or sensitive
           data, it is not from us; report it to{" "}
-          <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+          <a href={contactHref()}>{CONTACT_EMAIL}</a>.
         </Typography>
       </ContentSection>
 

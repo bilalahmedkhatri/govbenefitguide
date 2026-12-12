@@ -56,7 +56,9 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [defaultImage],
   },
-  robots: { index: true, follow: true },
+  robots: process.env.GBG_ALLOW_INDEXING === "true"
+    ? { index: true, follow: true }
+    : { index: false, follow: false },
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
@@ -110,7 +112,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             Skip to content
           </Box>
           <Header countries={navCountries} categories={navCategories} />
-          <Box component="main" id="main-content">
+          <Box component="main" id="main-content" tabIndex={-1}>
             {children}
           </Box>
           <Footer countries={navCountries} />

@@ -1,8 +1,10 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -31,7 +33,7 @@ export default function TermsPage() {
       title="Terms of service"
       description="The rules for using this independent directory, and the limits of what it can tell you."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
     >
       <Typography variant="h2" component="h2">
         Acceptance of these terms
@@ -110,7 +112,7 @@ export default function TermsPage() {
       <Typography variant="body1" component="p">
         We may correct, update, or remove a listing when a source changes or a
         program closes. If you find an error, email{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>{" "}
         with the page URL, what is wrong, and a link to the official source. The{" "}
         <Link href="/corrections-policy">corrections policy</Link> explains what
         happens next.
@@ -275,12 +277,22 @@ export default function TermsPage() {
         Text messages and phone numbers
       </Typography>
       <Typography variant="body1" component="p">
-        We do not collect mobile phone numbers and do not operate an SMS, marketing
+        The public site does not ask for a phone number or operate an SMS, marketing
         call, or automated call programme. There is no texting opt-in on this site,
         so the STOP, HELP, message-frequency, and carrier terms that apply to SMS
         campaigns do not currently apply. If we launch a text programme, we will
         publish its terms, including how to stop, before any message is sent.
       </Typography>
+
+      <ContentTable
+        caption="Using the site safely"
+        columns={["If you are…","What to do"]}
+        rows={[
+          ["Browsing listings", "Use them for general information and check current rules with the agency."],
+          ["Applying or appealing", "Follow the agency\'s instructions, use its secure channel and check any deadline on the official notice."],
+          ["Reporting an error", <>Use <Link key="/contact" href="/contact">Contact us</Link> and share the page URL without identity or case documents.</>],
+        ]}
+      />
 
       <Typography variant="h2" component="h2">
         Changes to these terms
@@ -297,13 +309,7 @@ export default function TermsPage() {
         Governing law and consumer rights
       </Typography>
       <Typography variant="body1" component="p">
-        These terms are governed by the laws of the jurisdiction in which the
-        operator of Gov Benefit Guide is established, without regard to
-        conflict-of-law rules. If you are a consumer resident in the United States,
-        Canada, the United Kingdom, Australia, or the European Union, this choice
-        does not remove any mandatory protection you have under the consumer law of
-        your country of residence, and you may bring a claim in a court that your
-        local law allows.
+        Applicable law determines which consumer protections and courts are available to you. These terms do not take away protections or remedies that cannot lawfully be waived.
       </Typography>
       <Typography variant="body1" component="p">
         Nothing in these terms excludes or limits liability or rights that cannot
@@ -328,7 +334,7 @@ export default function TermsPage() {
       </Typography>
       <Typography variant="body1" component="p">
         Questions about these terms can go to{" "}
-        <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>.
+        <a href={contactHref()}>{CONTACT_EMAIL}</a>.
         For a listing correction, include the page URL, what is wrong, and the
         official source that shows the correct information. For accessibility
         problems, see the{" "}

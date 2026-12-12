@@ -1,6 +1,8 @@
+import { CONTACT_EMAIL, contactHref } from "@/lib/contact";
 import Typography from "@mui/material/Typography";
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentTable from "@/components/layout/content-table";
 import ContentPage, { ContentSection } from "@/components/layout/content-page";
 import { pageMetadata } from "@/lib/seo";
 
@@ -17,7 +19,7 @@ export default function AboutPage() {
       title="About us"
       description="An independent directory of government benefits, grants, and public support programs."
       showUpdated
-      lastUpdated="4 December 2026"
+      lastUpdated="12 December 2026"
       showContactCallout
       relatedLinks={[
         {
@@ -82,6 +84,17 @@ export default function AboutPage() {
           <Link href="/guides">guides</Link> before you apply.
         </Typography>
       </ContentSection>
+
+      <ContentTable
+        caption="What you can do here"
+        columns={["Goal","Where to start"]}
+        rows={[
+          ["Browse by country or subject", <><Link key="/benefits" href="/benefits">Browse the directory</Link> or <Link key="/categories" href="/categories">choose a topic</Link>.</>],
+          ["Find programs matching a situation", <><Link key="/finder" href="/finder">Use the Benefit Finder</Link> to choose a country and topic. It does not assess eligibility.</>],
+          ["Start an application or ask about a case", <>Use the program&apos;s official source, or <Link key="/guides#official-benefit-portals" href="/guides#official-benefit-portals">find the right agency</Link>.</>],
+          ["Report a wrong or missing listing", <Link key="/contact" href="/contact">See what to include in a correction or suggestion</Link>],
+        ]}
+      />
 
       <ContentSection title="How listings are sourced and reviewed">
         <Typography variant="body1" component="p">
@@ -152,13 +165,12 @@ export default function AboutPage() {
       <ContentSection title="Keeping information current">
         <Typography variant="body1" component="p">
           Program rules, payment amounts, and deadlines change frequently, so
-          listings are rechecked and the verification date is refreshed when the
-          source changes. If a program closes or can no longer be verified, the
+          check the official source before you act. We update the verification date when a listing is rechecked. If a program closes or can no longer be verified, the
           listing is corrected or removed from the published directory.
         </Typography>
         <Typography variant="body1" component="p">
           If you find an error, email{" "}
-          <a href="mailto:contact@govbenefitguide.com">contact@govbenefitguide.com</a>{" "}
+          <a href={contactHref()}>{CONTACT_EMAIL}</a>{" "}
           with the page URL, what is wrong, and a link to the official source.
           Reports with an official link are the fastest to resolve.
         </Typography>
